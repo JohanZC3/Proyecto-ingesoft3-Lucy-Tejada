@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titulo %}Encuesta de satisfacción{% endblock %}
+{% block contenido %}
+<div class="row justify-content-center" id="pagina-encuesta" data-encuesta-id="{{ encuesta_id }}">
+  <div class="col-12 col-lg-8">
+    <h1 class="h3" id="titulo-encuesta">Encuesta de satisfacción</h1>
+    <p id="descripcion-encuesta" class="text-body-secondary"></p>
+    <p class="small">Sus respuestas son anónimas. Los campos marcados con * son obligatorios.</p>
+    <div id="mensaje" aria-live="polite"></div>
+    <form id="form-encuesta" novalidate></form>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/biblioteca/responder_encuesta.js') }}"></script>
+{% endblock %}

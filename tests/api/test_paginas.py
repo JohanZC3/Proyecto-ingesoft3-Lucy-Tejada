@@ -7,7 +7,18 @@ from sqlmodel import Session
 from app.modulos.usuarios.modelos import Rol
 from tests.fabricas import CLAVE, crear_usuario
 
+PAGINAS_BIBLIOTECA = [
+    "/biblioteca/prestamos",
+    "/biblioteca/lectores",
+    "/biblioteca/inventario",
+    "/biblioteca/actividades",
+    "/biblioteca/referencia",
+    "/biblioteca/encuestas",
+    "/biblioteca/informes",
+]
+
 PAGINAS_POR_ROL = {
+    Rol.bibliotecario: PAGINAS_BIBLIOTECA,
     Rol.administrador: [
         "/admin/estudiantes",
         "/admin/educadores",
@@ -73,6 +84,7 @@ def test_clave_temporal_redirige_a_cambiar_clave(cliente: TestClient, sesion: Se
         (Rol.administrador, "/admin/dashboard"),
         (Rol.educador, "/educador/grupos"),
         (Rol.estudiante, "/estudiante/inscripcion"),
+        (Rol.bibliotecario, "/biblioteca/prestamos"),
     ],
 )
 def test_panel_lleva_a_la_pagina_del_rol(
@@ -83,5 +95,28 @@ def test_panel_lleva_a_la_pagina_del_rol(
 
 
 def test_login_y_publicas_sin_sesion(cliente: TestClient) -> None:
-    for ruta in ("/", "/login", "/estado"):
-        assert cliente.get(ruta).status_code == 200
+    for ruta in (
+        "/",
+        "/login",
+        "/estado",
+        "/biblioteca/catalogo",
+        "/biblioteca/encuestas/1/responder",
+    ):
+        assert cliente.get(ruta).status_code == 200, ruta
+    # las de gestión de la biblioteca sí exigen sesión
+    assert cliente.get("/biblioteca/prestamos", follow_redirects=False).status_code == 303
+    assert cliente.get("/biblioteca/inexistente", follow_redirects=False).status_code == 303
+
+
+def test_roles_academicos_no_ven_la_biblioteca(cliente: TestClient, sesion: Session) -> None:
+    for rol in (Rol.estudiante, Rol.educador):
+        cliente.cookies.clear()
+        ingresar(cliente, crear_usuario(sesion, rol).email)
+        for ruta in PAGINAS_BIBLIOTECA:
+            assert cliente.get(ruta).status_code == 403, (rol, ruta)
+
+
+def test_administrador_ve_la_biblioteca(cliente: TestClient, sesion: Session) -> None:
+    ingresar(cliente, crear_usuario(sesion, Rol.administrador).email)
+    for ruta in PAGINAS_BIBLIOTECA:
+        assert cliente.get(ruta).status_code == 200, ruta

@@ -1,0 +1,48 @@
+[
+ {
+  "id": 1,
+  "encuesta_id": 1,
+  "texto": "¿Qué tan satisfecho está con la atención del personal?",
+  "tipo": "escala_1_5",
+  "opciones": null,
+  "orden": 1
+ },
+ {
+  "id": 2,
+  "encuesta_id": 1,
+  "texto": "¿Qué tan satisfecho está con la colección disponible?",
+  "tipo": "escala_1_5",
+  "opciones": null,
+  "orden": 2
+ },
+ {
+  "id": 3,
+  "encuesta_id": 1,
+  "texto": "¿Qué tan cómodos le parecen los espacios?",
+  "tipo": "escala_1_5",
+  "opciones": null,
+  "orden": 3
+ },
+ {
+  "id": 4,
+  "encuesta_id": 1,
+  "texto": "¿Qué servicio usa con más frecuencia?",
+  "tipo": "opcion_unica",
+  "opciones": [
+   "Préstamo de libros",
+   "Sala de lectura",
+   "Actividades y talleres",
+   "Sala Conectando Sentidos",
+   "Internet"
+  ],
+  "orden": 4
+ },
+ {
+  "id": 5,
+  "encuesta_id": 1,
+  "texto": "¿Qué le gustaría que mejoráramos?",
+  "tipo": "texto_libre",
+  "opciones": null,
+  "orden": 5
+ }
+]

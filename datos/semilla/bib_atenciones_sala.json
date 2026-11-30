@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "bib_usuario_id": 32,
+  "fecha": "2026-06-15T20:20:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 2,
+  "bib_usuario_id": 56,
+  "fecha": "2026-11-21T21:21:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 3,
+  "bib_usuario_id": 48,
+  "fecha": "2026-10-17T15:53:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 4,
+  "bib_usuario_id": 24,
+  "fecha": "2026-08-16T21:21:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 5,
+  "bib_usuario_id": 32,
+  "fecha": "2026-06-26T19:59:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 6,
+  "bib_usuario_id": 40,
+  "fecha": "2026-06-26T20:02:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 7,
+  "bib_usuario_id": 16,
+  "fecha": "2026-10-03T18:12:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 8,
+  "bib_usuario_id": 16,
+  "fecha": "2026-09-18T21:13:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 9,
+  "bib_usuario_id": 24,
+  "fecha": "2026-10-01T15:20:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 10,
+  "bib_usuario_id": 24,
+  "fecha": "2026-10-10T15:16:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 11,
+  "bib_usuario_id": 16,
+  "fecha": "2026-09-20T21:34:00+00:00",
+  "tipo_atencion": "tecnologia_adaptada",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 12,
+  "bib_usuario_id": 40,
+  "fecha": "2026-07-24T21:28:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 13,
+  "bib_usuario_id": 24,
+  "fecha": "2026-06-17T21:27:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 14,
+  "bib_usuario_id": 40,
+  "fecha": "2026-07-09T13:19:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 15,
+  "bib_usuario_id": 56,
+  "fecha": "2026-11-16T21:32:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 16,
+  "bib_usuario_id": 16,
+  "fecha": "2026-10-22T19:16:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 17,
+  "bib_usuario_id": 32,
+  "fecha": "2026-10-06T21:17:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 18,
+  "bib_usuario_id": 8,
+  "fecha": "2026-11-02T16:44:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 19,
+  "bib_usuario_id": 24,
+  "fecha": "2026-11-23T22:40:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 20,
+  "bib_usuario_id": 48,
+  "fecha": "2026-07-19T15:30:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 21,
+  "bib_usuario_id": 40,
+  "fecha": "2026-10-28T22:09:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 22,
+  "bib_usuario_id": 56,
+  "fecha": "2026-08-15T13:16:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 23,
+  "bib_usuario_id": 16,
+  "fecha": "2026-08-12T17:47:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 24,
+  "bib_usuario_id": 40,
+  "fecha": "2026-09-23T19:54:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 25,
+  "bib_usuario_id": 16,
+  "fecha": "2026-11-10T14:49:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 26,
+  "bib_usuario_id": 8,
+  "fecha": "2026-07-02T18:44:00+00:00",
+  "tipo_atencion": "tecnologia_adaptada",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 27,
+  "bib_usuario_id": 40,
+  "fecha": "2026-06-30T22:12:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 28,
+  "bib_usuario_id": 56,
+  "fecha": "2026-07-03T19:36:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 29,
+  "bib_usuario_id": 40,
+  "fecha": "2026-06-16T13:10:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": "Acompañamiento en lectura",
+  "atendido_por": 160
+ },
+ {
+  "id": 30,
+  "bib_usuario_id": 24,
+  "fecha": "2026-11-01T18:01:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 31,
+  "bib_usuario_id": 40,
+  "fecha": "2026-07-16T19:03:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 32,
+  "bib_usuario_id": 32,
+  "fecha": "2026-08-21T13:15:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 33,
+  "bib_usuario_id": 56,
+  "fecha": "2026-08-28T13:49:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 34,
+  "bib_usuario_id": 56,
+  "fecha": "2026-07-14T22:07:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 35,
+  "bib_usuario_id": 56,
+  "fecha": "2026-11-24T21:42:00+00:00",
+  "tipo_atencion": "braille",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 36,
+  "bib_usuario_id": 48,
+  "fecha": "2026-06-16T13:27:00+00:00",
+  "tipo_atencion": "tecnologia_adaptada",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 37,
+  "bib_usuario_id": 8,
+  "fecha": "2026-07-03T19:33:00+00:00",
+  "tipo_atencion": "tecnologia_adaptada",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 38,
+  "bib_usuario_id": 40,
+  "fecha": "2026-08-04T15:59:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 39,
+  "bib_usuario_id": 16,
+  "fecha": "2026-11-25T14:55:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 40,
+  "bib_usuario_id": 48,
+  "fecha": "2026-11-25T22:29:00+00:00",
+  "tipo_atencion": "lectura_asistida",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 41,
+  "bib_usuario_id": 8,
+  "fecha": "2026-08-01T17:55:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ },
+ {
+  "id": 42,
+  "bib_usuario_id": 40,
+  "fecha": "2026-07-10T21:32:00+00:00",
+  "tipo_atencion": "tecnologia_adaptada",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 43,
+  "bib_usuario_id": 56,
+  "fecha": "2026-10-22T21:24:00+00:00",
+  "tipo_atencion": "audiolibro",
+  "observaciones": null,
+  "atendido_por": 160
+ },
+ {
+  "id": 44,
+  "bib_usuario_id": 24,
+  "fecha": "2026-10-12T17:57:00+00:00",
+  "tipo_atencion": "otra",
+  "observaciones": "Préstamo de audiolibro",
+  "atendido_por": 160
+ },
+ {
+  "id": 45,
+  "bib_usuario_id": 56,
+  "fecha": "2026-10-07T22:01:00+00:00",
+  "tipo_atencion": "orientacion",
+  "observaciones": "Uso del lector de pantalla",
+  "atendido_por": 160
+ }
+]

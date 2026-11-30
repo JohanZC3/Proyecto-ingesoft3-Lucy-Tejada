@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-26T19:07:00+00:00"
+ },
+ {
+  "id": 2,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-08T17:54:00+00:00"
+ },
+ {
+  "id": 3,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-05T18:36:00+00:00"
+ },
+ {
+  "id": 4,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-03T21:46:00+00:00"
+ },
+ {
+  "id": 5,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-20T15:49:00+00:00"
+ },
+ {
+  "id": 6,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-03T21:36:00+00:00"
+ },
+ {
+  "id": 7,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-20T15:50:00+00:00"
+ },
+ {
+  "id": 8,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-22T19:12:00+00:00"
+ },
+ {
+  "id": 9,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-07T22:43:00+00:00"
+ },
+ {
+  "id": 10,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-20T13:02:00+00:00"
+ },
+ {
+  "id": 11,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-02T16:53:00+00:00"
+ },
+ {
+  "id": 12,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-14T16:46:00+00:00"
+ },
+ {
+  "id": 13,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-16T17:44:00+00:00"
+ },
+ {
+  "id": 14,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-18T19:20:00+00:00"
+ },
+ {
+  "id": 15,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-02T18:13:00+00:00"
+ },
+ {
+  "id": 16,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-21T21:29:00+00:00"
+ },
+ {
+  "id": 17,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-10T13:22:00+00:00"
+ },
+ {
+  "id": 18,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-12T15:20:00+00:00"
+ },
+ {
+  "id": 19,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-18T15:54:00+00:00"
+ },
+ {
+  "id": 20,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-04T20:23:00+00:00"
+ },
+ {
+  "id": 21,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-31T22:23:00+00:00"
+ },
+ {
+  "id": 22,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-30T16:57:00+00:00"
+ },
+ {
+  "id": 23,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-15T22:23:00+00:00"
+ },
+ {
+  "id": 24,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-26T22:14:00+00:00"
+ },
+ {
+  "id": 25,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-02T14:54:00+00:00"
+ },
+ {
+  "id": 26,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-16T16:45:00+00:00"
+ },
+ {
+  "id": 27,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-15T16:17:00+00:00"
+ },
+ {
+  "id": 28,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-18T20:16:00+00:00"
+ },
+ {
+  "id": 29,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-27T15:05:00+00:00"
+ },
+ {
+  "id": 30,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-22T22:16:00+00:00"
+ },
+ {
+  "id": 31,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-12T15:21:00+00:00"
+ },
+ {
+  "id": 32,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-09T16:54:00+00:00"
+ },
+ {
+  "id": 33,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-08-18T19:40:00+00:00"
+ },
+ {
+  "id": 34,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-07-15T20:52:00+00:00"
+ },
+ {
+  "id": 35,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-09-02T14:50:00+00:00"
+ },
+ {
+  "id": 36,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-30T19:32:00+00:00"
+ },
+ {
+  "id": 37,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-07T22:08:00+00:00"
+ },
+ {
+  "id": 38,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-30T19:55:00+00:00"
+ },
+ {
+  "id": 39,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-10-26T15:45:00+00:00"
+ },
+ {
+  "id": 40,
+  "encuesta_id": 1,
+  "bib_usuario_id": null,
+  "fecha": "2026-11-28T18:41:00+00:00"
+ }
+]

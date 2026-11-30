@@ -7,9 +7,10 @@ Sistema web del Centro Cultural Lucy Tejada (Pereira) con el módulo de la
 - **Base de datos:** SQLite (modo WAL) con SQLModel; compatible con PostgreSQL cambiando `DATABASE_URL`.
 - Plan de trabajo: [plan_implementacion_lucy_tejada.md](plan_implementacion_lucy_tejada.md) · Visión: [vision_alcance_lucy_tejada_biblioteca.md](vision_alcance_lucy_tejada_biblioteca.md)
 
-**Estado actual:** Release 2.0 — núcleo académico (CAR-01 a CAR-06, CAR-09) más reportes exportables,
-dashboards, auditoría completa, integración CSV con la Alcaldía, prueba de carga y diseño responsivo
-(CAR-07, CAR-08, CAR-10, CAR-11, CAR-12).
+**Estado actual:** Release 3.0 — las 19 características del documento de visión implementadas:
+núcleo académico (CAR-01 a 06, 09), reportes, dashboards, auditoría, carga y responsividad
+(CAR-07, 08, 10, 11, 12) y el módulo de Biblioteca (CAR-13 a 19). Pendiente: fase final de
+aceptación, manuales y despliegue.
 
 ---
 
@@ -57,6 +58,9 @@ Abra:
 | Educador | `educador1@lucytejada.test` … `educador8@…` | `Educador2026` |
 | Estudiante | `estudiante001@lucytejada.test` … `estudiante149@…` | `Estudiante2026` |
 | Estudiante nuevo (primer ingreso, debe cambiar la clave) | `estudiante150@lucytejada.test` | `Temporal2026` |
+| Bibliotecario | `bibliotecario@lucytejada.test` | `Biblioteca2026` |
+
+El catálogo de la biblioteca es público: http://localhost:8000/biblioteca/catalogo
 
 La semilla (`datos/semilla/*.json`) se regenera con `python scripts/generar_semilla.py` y se carga con
 `python scripts/reiniciar_bd.py`. **Son datos ficticios solo para pruebas y demostración.**

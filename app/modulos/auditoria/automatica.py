@@ -31,6 +31,7 @@ CAMPOS_IGNORADOS = {
     "ultimo_login",
     "intentos_fallidos",
     "bloqueado_hasta",
+    "texto_busqueda",
 }
 # Nunca se copian a la auditoría (sección 11: sin secretos en registros).
 CAMPOS_SECRETOS = {"password_hash", "token_hash"}

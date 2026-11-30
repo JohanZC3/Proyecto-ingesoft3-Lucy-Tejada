@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block titulo %}Préstamos{% endblock %}
+{% block contenido %}
+<h1 class="h3">Préstamos y devoluciones</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<div class="row g-3 mb-4">
+  <section class="col-12 col-lg-7" aria-labelledby="titulo-prestar">
+    <form id="form-prestar" class="card card-body h-100" novalidate>
+      <h2 class="h5" id="titulo-prestar">Nuevo préstamo</h2>
+      <div id="selector-lector" class="mb-3"></div>
+      <div class="mb-3">
+        <label for="codigo" class="form-label">Código de inventario del ejemplar *</label>
+        <input id="codigo" class="form-control" placeholder="BRCM-000123" autocomplete="off" required>
+      </div>
+      <p class="small text-body-secondary" id="reglas-prestamo"></p>
+      <button type="submit" class="btn btn-primary">Registrar préstamo</button>
+    </form>
+  </section>
+  <section class="col-12 col-lg-5" aria-labelledby="titulo-devolver">
+    <form id="form-devolver" class="card card-body h-100" novalidate>
+      <h2 class="h5" id="titulo-devolver">Devolución rápida</h2>
+      <label for="codigo-devolucion" class="form-label">Código de inventario *</label>
+      <input id="codigo-devolucion" class="form-control mb-3" placeholder="BRCM-000123" autocomplete="off" required>
+      <button type="submit" class="btn btn-success">Registrar devolución</button>
+    </form>
+  </section>
+</div>
+
+<section aria-labelledby="titulo-listado">
+  <h2 class="h5" id="titulo-listado">Préstamos</h2>
+  <form id="filtros" class="row g-2 align-items-end mb-2" role="search">
+    <div class="col-6 col-md-3"><label class="form-label" for="f-estado">Estado</label>
+      <select id="f-estado" class="form-select">
+        <option value="activo">Activos (sin devolver)</option><option value="vencido">Vencidos</option>
+        <option value="devuelto">Devueltos</option><option value="">Todos</option></select></div>
+    <div class="col-6 col-md-5"><label class="form-label" for="f-buscar">Buscar (título, código, lector)</label>
+      <input type="search" id="f-buscar" class="form-control"></div>
+    <div class="col-12 col-md-2"><button class="btn btn-outline-primary w-100" type="submit">Filtrar</button></div>
+  </form>
+  <div class="table-responsive">
+    <table class="table table-sm table-striped align-middle">
+      <caption class="visually-hidden">Listado de préstamos</caption>
+      <thead><tr><th scope="col">Código</th><th scope="col">Título</th><th scope="col">Lector</th>
+        <th scope="col">Prestado</th><th scope="col">Vence</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+      <tbody id="tabla"></tbody>
+    </table>
+  </div>
+  <div id="paginador"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/biblioteca/prestamos.js') }}"></script>
+{% endblock %}

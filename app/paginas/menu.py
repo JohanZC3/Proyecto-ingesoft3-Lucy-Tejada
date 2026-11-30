@@ -14,8 +14,21 @@ class ItemMenu(NamedTuple):
 
 MENU_PUBLICO: list[ItemMenu] = [
     ItemMenu("Inicio", "/"),
+    ItemMenu("Catálogo de la biblioteca", "/biblioteca/catalogo"),
     ItemMenu("Ingresar", "/login"),
 ]
+
+# Módulo Biblioteca (Release 3.0): lo usan el bibliotecario y el administrador.
+ITEMS_BIBLIOTECA = (
+    ItemMenu("Préstamos y devoluciones", "/biblioteca/prestamos"),
+    ItemMenu("Lectores y sala Conectando Sentidos", "/biblioteca/lectores"),
+    ItemMenu("Inventario y donaciones", "/biblioteca/inventario"),
+    ItemMenu("Actividades", "/biblioteca/actividades"),
+    ItemMenu("Servicio de referencia", "/biblioteca/referencia"),
+    ItemMenu("Encuestas", "/biblioteca/encuestas"),
+    ItemMenu("Informes e indicadores", "/biblioteca/informes"),
+    ItemMenu("Catálogo público", "/biblioteca/catalogo"),
+)
 
 MENU_POR_ROL: dict[str, list[ItemMenu]] = {
     "estudiante": [
@@ -52,16 +65,30 @@ MENU_POR_ROL: dict[str, list[ItemMenu]] = {
                 ItemMenu("Integración Alcaldía", "/admin/integracion"),
             ),
         ),
+        ItemMenu("Biblioteca", hijos=ITEMS_BIBLIOTECA),
     ],
-    # Release 3.0
-    "bibliotecario": [],
+    "bibliotecario": [
+        ItemMenu("Préstamos", "/biblioteca/prestamos"),
+        ItemMenu("Lectores", "/biblioteca/lectores"),
+        ItemMenu("Inventario", "/biblioteca/inventario"),
+        ItemMenu("Actividades", "/biblioteca/actividades"),
+        ItemMenu(
+            "Más",
+            hijos=(
+                ItemMenu("Servicio de referencia", "/biblioteca/referencia"),
+                ItemMenu("Encuestas", "/biblioteca/encuestas"),
+                ItemMenu("Informes e indicadores", "/biblioteca/informes"),
+                ItemMenu("Catálogo público", "/biblioteca/catalogo"),
+            ),
+        ),
+    ],
 }
 
 PAGINA_INICIAL_POR_ROL: dict[str, str] = {
     "estudiante": "/estudiante/inscripcion",
     "educador": "/educador/grupos",
     "administrador": "/admin/dashboard",
-    "bibliotecario": "/",
+    "bibliotecario": "/biblioteca/prestamos",
 }
 
 

@@ -1348,5 +1348,545 @@
   "aceptado": true,
   "otorgado_por_acudiente": false,
   "fecha": "2026-01-20T09:00:00+00:00"
+ },
+ {
+  "id": 151,
+  "tipo_titular": "lector",
+  "titular_id": 1,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-05T17:49:00+00:00"
+ },
+ {
+  "id": 152,
+  "tipo_titular": "lector",
+  "titular_id": 2,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-30T13:31:00+00:00"
+ },
+ {
+  "id": 153,
+  "tipo_titular": "lector",
+  "titular_id": 3,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-06T18:55:00+00:00"
+ },
+ {
+  "id": 154,
+  "tipo_titular": "lector",
+  "titular_id": 4,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-14T15:20:00+00:00"
+ },
+ {
+  "id": 155,
+  "tipo_titular": "lector",
+  "titular_id": 5,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-30T19:39:00+00:00"
+ },
+ {
+  "id": 156,
+  "tipo_titular": "lector",
+  "titular_id": 6,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-08T13:12:00+00:00"
+ },
+ {
+  "id": 157,
+  "tipo_titular": "lector",
+  "titular_id": 7,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-06-22T18:27:00+00:00"
+ },
+ {
+  "id": 158,
+  "tipo_titular": "lector",
+  "titular_id": 8,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-11-24T20:38:00+00:00"
+ },
+ {
+  "id": 159,
+  "tipo_titular": "lector",
+  "titular_id": 9,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-22T20:11:00+00:00"
+ },
+ {
+  "id": 160,
+  "tipo_titular": "lector",
+  "titular_id": 10,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-08-16T19:42:00+00:00"
+ },
+ {
+  "id": 161,
+  "tipo_titular": "lector",
+  "titular_id": 11,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-07-16T18:52:00+00:00"
+ },
+ {
+  "id": 162,
+  "tipo_titular": "lector",
+  "titular_id": 12,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-03T20:10:00+00:00"
+ },
+ {
+  "id": 163,
+  "tipo_titular": "lector",
+  "titular_id": 13,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-06-28T22:18:00+00:00"
+ },
+ {
+  "id": 164,
+  "tipo_titular": "lector",
+  "titular_id": 14,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-09-08T13:55:00+00:00"
+ },
+ {
+  "id": 165,
+  "tipo_titular": "lector",
+  "titular_id": 15,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-07-23T21:32:00+00:00"
+ },
+ {
+  "id": 166,
+  "tipo_titular": "lector",
+  "titular_id": 16,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-10-20T16:22:00+00:00"
+ },
+ {
+  "id": 167,
+  "tipo_titular": "lector",
+  "titular_id": 17,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-07-23T22:09:00+00:00"
+ },
+ {
+  "id": 168,
+  "tipo_titular": "lector",
+  "titular_id": 18,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-30T22:27:00+00:00"
+ },
+ {
+  "id": 169,
+  "tipo_titular": "lector",
+  "titular_id": 19,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-14T19:35:00+00:00"
+ },
+ {
+  "id": 170,
+  "tipo_titular": "lector",
+  "titular_id": 20,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-06-30T22:56:00+00:00"
+ },
+ {
+  "id": 171,
+  "tipo_titular": "lector",
+  "titular_id": 21,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-27T21:51:00+00:00"
+ },
+ {
+  "id": 172,
+  "tipo_titular": "lector",
+  "titular_id": 22,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-10-09T17:15:00+00:00"
+ },
+ {
+  "id": 173,
+  "tipo_titular": "lector",
+  "titular_id": 23,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-26T22:19:00+00:00"
+ },
+ {
+  "id": 174,
+  "tipo_titular": "lector",
+  "titular_id": 24,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-07-29T19:59:00+00:00"
+ },
+ {
+  "id": 175,
+  "tipo_titular": "lector",
+  "titular_id": 25,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-11-07T21:37:00+00:00"
+ },
+ {
+  "id": 176,
+  "tipo_titular": "lector",
+  "titular_id": 26,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-08-05T21:17:00+00:00"
+ },
+ {
+  "id": 177,
+  "tipo_titular": "lector",
+  "titular_id": 27,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-06-27T17:57:00+00:00"
+ },
+ {
+  "id": 178,
+  "tipo_titular": "lector",
+  "titular_id": 28,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-02T15:40:00+00:00"
+ },
+ {
+  "id": 179,
+  "tipo_titular": "lector",
+  "titular_id": 29,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-10-31T18:35:00+00:00"
+ },
+ {
+  "id": 180,
+  "tipo_titular": "lector",
+  "titular_id": 30,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-09-15T20:08:00+00:00"
+ },
+ {
+  "id": 181,
+  "tipo_titular": "lector",
+  "titular_id": 31,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-08-13T13:02:00+00:00"
+ },
+ {
+  "id": 182,
+  "tipo_titular": "lector",
+  "titular_id": 32,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-01T17:48:00+00:00"
+ },
+ {
+  "id": 183,
+  "tipo_titular": "lector",
+  "titular_id": 33,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-01T19:27:00+00:00"
+ },
+ {
+  "id": 184,
+  "tipo_titular": "lector",
+  "titular_id": 34,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-13T21:48:00+00:00"
+ },
+ {
+  "id": 185,
+  "tipo_titular": "lector",
+  "titular_id": 35,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-08-13T17:07:00+00:00"
+ },
+ {
+  "id": 186,
+  "tipo_titular": "lector",
+  "titular_id": 36,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-08-11T15:54:00+00:00"
+ },
+ {
+  "id": 187,
+  "tipo_titular": "lector",
+  "titular_id": 37,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-08-04T14:02:00+00:00"
+ },
+ {
+  "id": 188,
+  "tipo_titular": "lector",
+  "titular_id": 38,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-11-27T14:49:00+00:00"
+ },
+ {
+  "id": 189,
+  "tipo_titular": "lector",
+  "titular_id": 39,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-08-27T13:02:00+00:00"
+ },
+ {
+  "id": 190,
+  "tipo_titular": "lector",
+  "titular_id": 40,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-28T17:40:00+00:00"
+ },
+ {
+  "id": 191,
+  "tipo_titular": "lector",
+  "titular_id": 41,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-17T19:58:00+00:00"
+ },
+ {
+  "id": 192,
+  "tipo_titular": "lector",
+  "titular_id": 42,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-06T22:46:00+00:00"
+ },
+ {
+  "id": 193,
+  "tipo_titular": "lector",
+  "titular_id": 43,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-10T22:00:00+00:00"
+ },
+ {
+  "id": 194,
+  "tipo_titular": "lector",
+  "titular_id": 44,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-10-27T17:53:00+00:00"
+ },
+ {
+  "id": 195,
+  "tipo_titular": "lector",
+  "titular_id": 45,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-08-03T17:35:00+00:00"
+ },
+ {
+  "id": 196,
+  "tipo_titular": "lector",
+  "titular_id": 46,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-11-10T21:31:00+00:00"
+ },
+ {
+  "id": 197,
+  "tipo_titular": "lector",
+  "titular_id": 47,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-07-30T22:16:00+00:00"
+ },
+ {
+  "id": 198,
+  "tipo_titular": "lector",
+  "titular_id": 48,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-24T15:21:00+00:00"
+ },
+ {
+  "id": 199,
+  "tipo_titular": "lector",
+  "titular_id": 49,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-25T22:03:00+00:00"
+ },
+ {
+  "id": 200,
+  "tipo_titular": "lector",
+  "titular_id": 50,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-05T19:46:00+00:00"
+ },
+ {
+  "id": 201,
+  "tipo_titular": "lector",
+  "titular_id": 51,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-09-21T15:09:00+00:00"
+ },
+ {
+  "id": 202,
+  "tipo_titular": "lector",
+  "titular_id": 52,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-09-16T19:06:00+00:00"
+ },
+ {
+  "id": 203,
+  "tipo_titular": "lector",
+  "titular_id": 53,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-11-14T16:25:00+00:00"
+ },
+ {
+  "id": 204,
+  "tipo_titular": "lector",
+  "titular_id": 54,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-08-19T16:32:00+00:00"
+ },
+ {
+  "id": 205,
+  "tipo_titular": "lector",
+  "titular_id": 55,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-06-29T13:45:00+00:00"
+ },
+ {
+  "id": 206,
+  "tipo_titular": "lector",
+  "titular_id": 56,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-10-05T15:24:00+00:00"
+ },
+ {
+  "id": 207,
+  "tipo_titular": "lector",
+  "titular_id": 57,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-10-21T13:57:00+00:00"
+ },
+ {
+  "id": 208,
+  "tipo_titular": "lector",
+  "titular_id": 58,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-06-28T20:12:00+00:00"
+ },
+ {
+  "id": 209,
+  "tipo_titular": "lector",
+  "titular_id": 59,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": false,
+  "fecha": "2026-09-03T15:45:00+00:00"
+ },
+ {
+  "id": 210,
+  "tipo_titular": "lector",
+  "titular_id": 60,
+  "version_politica": "1.0",
+  "aceptado": true,
+  "otorgado_por_acudiente": true,
+  "fecha": "2026-07-17T21:02:00+00:00"
  }
 ]

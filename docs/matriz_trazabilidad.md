@@ -2,7 +2,7 @@
 
 CAR → ON → endpoints → pantallas → pruebas. Se actualiza al cerrar cada fase.
 
-**Última actualización:** Release 2.0 (reportes, dashboards, seguridad y desempeño).
+**Última actualización:** Release 3.0 (módulo de Biblioteca). Todas las características CAR-01 a CAR-19 implementadas.
 Endpoints con prefijo `/api/v1`. Pruebas en `tests/` (`u/` = unitarias, `api/` = API, `e2e/` = navegador).
 
 ## Release 1.0
@@ -28,11 +28,21 @@ Endpoints con prefijo `/api/v1`. Pruebas en `tests/` (`u/` = unitarias, `api/` =
 | CAR-12 Diseño responsivo | ON-1 | — | Todas; menú agrupado y hamburguesa, tablas con scroll, etiquetas abreviadas en gráficas móviles | `e2e/test_responsivo.py` (18 pantallas × 360/768/1280 px sin desborde), `e2e/test_informes.py` (menú móvil) | Implementado (falta verificación manual en Firefox, Edge y Safari) |
 | ON-1 Integración Alcaldía (stub CSV) | ON-1 | `POST /integracion-alcaldia/importar`, `GET /integracion-alcaldia/exportar`, `GET /integracion-alcaldia/plantilla` | `/admin/integracion` | `api/test_integracion_alcaldia.py` | Implementado ([documentación](integracion_alcaldia.md)) |
 
-## Releases siguientes
+## Release 3.0 — Módulo Biblioteca
 
-| CAR | ON | Release | Estado |
-|-----|----|---------|--------|
-| CAR-13 a CAR-19 Biblioteca | ON-4 | 3.0 | Pendiente |
+Endpoints con prefijo `/api/v1/biblioteca`. Rol `bibliotecario` (supuesto S-1); el administrador también accede.
+
+| CAR | ON | Endpoints | Pantallas | Pruebas | Estado |
+|-----|----|-----------|-----------|---------|--------|
+| CAR-13 Registro y atención de lectores, sala Conectando Sentidos | ON-4 | `GET/POST /usuarios`, `GET/PUT/DELETE /usuarios/{id}`, `POST/GET /usuarios/{id}/atenciones-sala` | `/biblioteca/lectores` | `u/test_biblioteca_reglas.py::test_categoria_por_edad` (RN-11), `api/test_biblioteca.py::test_registro_de_lector_y_atencion_en_sala` | Implementado |
+| CAR-14 Catálogo en línea y servicio de referencia | ON-4 | `GET /catalogo` (**público**), `GET /catalogo/{id}` (**público**), `GET /catalogo/categorias`, `POST/GET /referencia` | `/biblioteca/catalogo` (pública), `/biblioteca/referencia` | `api/test_biblioteca.py::test_catalogo_publico_sin_login_y_sin_datos_de_lectores` (RN-16), `test_busqueda_sin_tildes_ni_mayusculas`, `test_servicio_de_referencia`, `e2e/test_biblioteca.py::test_catalogo_publico_sin_login` | Implementado |
+| CAR-15 Préstamo, devolución y disponibilidad | ON-4 | `POST /prestamos`, `PATCH /prestamos/{id}/devolucion`, `GET /prestamos` (estado, lector, ejemplar) | `/biblioteca/prestamos` | `u/test_biblioteca_reglas.py` (RN-12: disponibilidad, lector inactivo, máximo, vencidos, configurable, **concurrencia**), `api/test_biblioteca.py::test_ciclo_prestamo_devolucion_e_historial`, `e2e/test_biblioteca.py::test_prestamo_y_devolucion` | Implementado |
+| CAR-16 Talleres, promoción de lectura y sala infantil | ON-4 | `GET/POST /actividades`, `GET/PUT/DELETE /actividades/{id}`, `GET/POST /actividades/{id}/inscripciones`, `DELETE /actividades/{id}/inscripciones/{lector_id}` | `/biblioteca/actividades` | `u/test_biblioteca_reglas.py` (RN-15: cupo, duplicado, sin límite), `api/test_biblioteca.py::test_actividades_inscripciones_y_asistencia_extramuros` | Implementado |
+| CAR-17 Asistencia a actividades de extensión (extramuros) | ON-4 | `POST/GET /actividades/{id}/asistencias` (identificada o por conteo); filtro `es_extramuros` | `/biblioteca/actividades` | `api/test_biblioteca.py::test_actividades_inscripciones_y_asistencia_extramuros` | Implementado |
+| CAR-18 Inventario: ingreso, clasificación, descarte, donaciones | ON-4 | `GET/POST /materiales`, `GET/PUT/DELETE /materiales/{id}`, `POST /materiales/{id}/ejemplares`, `PATCH /ejemplares/{id}/estado`, `POST /ejemplares/{id}/descarte`, `GET/POST /donaciones` | `/biblioteca/inventario` | `u/test_biblioteca_reglas.py` (RN-13 descarte, RN-14 donación todo o nada), `api/test_biblioteca.py::test_inventario_ingreso_estado_descarte_y_donacion` | Implementado |
+| CAR-19 Encuestas de satisfacción e informes de gestión | ON-4, ON-3 | `GET/POST /encuestas`, `GET /encuestas/{id}` (**público** si activa), `PATCH /encuestas/{id}/estado`, `POST /encuestas/{id}/respuestas` (público anónimo o asistido), `GET /encuestas/{id}/resultados`, `GET /informes/gestion` (+ `/exportar?formato=pdf\|xlsx\|csv`), `GET /dashboard` | `/biblioteca/encuestas`, `/biblioteca/encuestas/{id}/responder` (pública), `/biblioteca/informes` | `u/test_biblioteca_reglas.py` (RN-17 tabulación y validación), `api/test_biblioteca.py::test_encuesta_publica_anonima_y_resultados`, `test_informe_de_gestion_y_dashboard` | Implementado |
+
+Transversales de la Release 3.0: permisos por rol (`api/test_biblioteca.py::test_estudiantes_y_educadores_no_acceden…`, `test_bibliotecario_no_accede_a_gestion_academica`, `api/test_paginas.py`), auditoría de las entidades de biblioteca (`test_cambios_de_biblioteca_quedan_auditados`) y responsividad de las 9 pantallas nuevas (`e2e/test_responsivo.py`).
 
 ## Infraestructura transversal
 

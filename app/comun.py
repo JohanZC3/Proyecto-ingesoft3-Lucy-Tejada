@@ -1,8 +1,9 @@
 """Piezas compartidas por los módulos: paginación y tipos de datos validados."""
 
 import re
+import unicodedata
 from collections.abc import Callable
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from typing import Annotated, Any, Generic, TypeVar
 
 from fastapi import Query
@@ -31,6 +32,24 @@ Telefono = Annotated[str, StringConstraints(strip_whitespace=True, pattern=r"^[0
 Documento = Annotated[
     str, StringConstraints(strip_whitespace=True, pattern=r"^[A-Za-z0-9-]{4,20}$")
 ]
+
+
+# Colombia: UTC-5 todo el año (no tiene horario de verano).
+HORA_COLOMBIA = timezone(timedelta(hours=-5), "COT")
+
+
+def _con_zona(valor: datetime) -> datetime:
+    """Fecha y hora sin zona (p. ej. de un <input type="datetime-local">) = hora de Colombia."""
+    return valor.replace(tzinfo=HORA_COLOMBIA) if valor.tzinfo is None else valor
+
+
+FechaHora = Annotated[datetime, AfterValidator(_con_zona)]
+
+
+def normalizar_busqueda(texto: str | None) -> str:
+    """Minúsculas y sin tildes, para buscar "garcia" y encontrar "García" (también "GARCÍA")."""
+    descompuesto = unicodedata.normalize("NFKD", texto or "")
+    return "".join(c for c in descompuesto if not unicodedata.combining(c)).lower().strip()
 
 
 def edad_en(fecha_nacimiento: date, hoy: date | None = None) -> int:

@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block titulo %}Informes de la biblioteca{% endblock %}
+{% block contenido %}
+<h1 class="h3">Informes e indicadores de la biblioteca</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<section class="row g-3 mb-4" aria-label="Indicadores principales">
+  <div class="col-6 col-lg-3"><div class="card h-100"><div class="card-body">
+    <p class="indicador-titulo">Préstamos activos</p><p class="indicador-valor" id="kpi-activos">—</p>
+    <p class="indicador-nota" id="kpi-vencidos"></p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100"><div class="card-body">
+    <p class="indicador-titulo">Ejemplares disponibles</p><p class="indicador-valor" id="kpi-disponibles">—</p>
+    <p class="indicador-nota" id="kpi-ejemplares"></p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100"><div class="card-body">
+    <p class="indicador-titulo">Lectores activos</p><p class="indicador-valor" id="kpi-lectores">—</p>
+    <p class="indicador-nota">registrados en la biblioteca</p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100"><div class="card-body">
+    <p class="indicador-titulo">Atenciones en sala</p><p class="indicador-valor" id="kpi-atenciones">—</p>
+    <p class="indicador-nota">Conectando Sentidos (histórico)</p></div></div></div>
+</section>
+
+<div class="row g-3 mb-4">
+  {% macro tarjeta(id, titulo, ancho="col-12 col-xl-6") %}
+  <section class="{{ ancho }}" aria-labelledby="t-{{ id }}">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h6 mb-1" id="t-{{ id }}">{{ titulo }}</h2>
+      <p class="small text-body-secondary mb-2" id="s-{{ id }}"></p>
+      <div class="contenedor-grafica" id="c-{{ id }}"><canvas id="g-{{ id }}" role="img"></canvas></div>
+      <details class="mt-2"><summary class="small">Ver tabla de datos</summary>
+        <div class="table-responsive" id="tabla-{{ id }}"></div></details>
+    </div></div>
+  </section>
+  {% endmacro %}
+  {{ tarjeta("mes", "Préstamos por mes") }}
+  {{ tarjeta("categoria", "Préstamos por categoría (últimos 6 meses)") }}
+  {{ tarjeta("actividades", "Asistentes a actividades por tipo") }}
+  {{ tarjeta("atenciones", "Atenciones en sala por tipo") }}
+</div>
+
+<section class="card card-body" aria-labelledby="titulo-informe">
+  <h2 class="h5" id="titulo-informe">Informe de gestión</h2>
+  <form id="form-informe" class="row g-2 align-items-end mb-3">
+    <div class="col-6 col-md-3"><label class="form-label" for="desde">Desde</label>
+      <input class="form-control" type="date" id="desde"></div>
+    <div class="col-6 col-md-3"><label class="form-label" for="hasta">Hasta</label>
+      <input class="form-control" type="date" id="hasta"></div>
+    <div class="col-12 col-md-2"><button class="btn btn-primary w-100" type="submit">Generar</button></div>
+    <div class="col-12 col-md-4">
+      <div class="btn-group" role="group" aria-label="Exportar informe">
+        <a class="btn btn-outline-danger btn-sm" id="exp-pdf" href="#">PDF</a>
+        <a class="btn btn-outline-success btn-sm" id="exp-xlsx" href="#">Excel</a>
+        <a class="btn btn-outline-secondary btn-sm" id="exp-csv" href="#">CSV</a>
+      </div>
+    </div>
+  </form>
+  <div id="informe"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', path='vendor/chartjs/chart.umd.min.js') }}"></script>
+<script type="module" src="{{ url_for('static', path='js/biblioteca/informes.js') }}"></script>
+{% endblock %}

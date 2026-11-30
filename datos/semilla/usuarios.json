@@ -3,7 +3,7 @@
   "id": 1,
   "email": "admin@lucytejada.test",
   "rol": "administrador",
-  "password_hash": "$2b$12$ruJWSDB94Es4aWnfvPXCQud99DqcHf4bia8CAsQy6vbSwh7L1bV3K",
+  "password_hash": "$2b$12$p82aCif..oRvkpUGp.SKmOqKWYNVoovBviMItkeVXxTIrVEYWKD3m",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -11,7 +11,7 @@
   "id": 2,
   "email": "educador1@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -19,7 +19,7 @@
   "id": 3,
   "email": "educador2@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -27,7 +27,7 @@
   "id": 4,
   "email": "educador3@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -35,7 +35,7 @@
   "id": 5,
   "email": "educador4@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -43,7 +43,7 @@
   "id": 6,
   "email": "educador5@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -51,7 +51,7 @@
   "id": 7,
   "email": "educador6@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -59,7 +59,7 @@
   "id": 8,
   "email": "educador7@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -67,7 +67,7 @@
   "id": 9,
   "email": "educador8@lucytejada.test",
   "rol": "educador",
-  "password_hash": "$2b$12$W4Two025yyDx3yMhRI6gOeGnBmOvxeXNQ1TWhIVuysK1CmWRibZXi",
+  "password_hash": "$2b$12$JrHS.KMo27B90kHPQDQKduspHwymUVmBUTEhIJ82Ejv7phhakVX9G",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -75,7 +75,7 @@
   "id": 10,
   "email": "estudiante001@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -83,7 +83,7 @@
   "id": 11,
   "email": "estudiante002@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -91,7 +91,7 @@
   "id": 12,
   "email": "estudiante003@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -99,7 +99,7 @@
   "id": 13,
   "email": "estudiante004@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -107,7 +107,7 @@
   "id": 14,
   "email": "estudiante005@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -115,7 +115,7 @@
   "id": 15,
   "email": "estudiante006@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -123,7 +123,7 @@
   "id": 16,
   "email": "estudiante007@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -131,7 +131,7 @@
   "id": 17,
   "email": "estudiante008@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -139,7 +139,7 @@
   "id": 18,
   "email": "estudiante009@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -147,7 +147,7 @@
   "id": 19,
   "email": "estudiante010@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -155,7 +155,7 @@
   "id": 20,
   "email": "estudiante011@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -163,7 +163,7 @@
   "id": 21,
   "email": "estudiante012@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -171,7 +171,7 @@
   "id": 22,
   "email": "estudiante013@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -179,7 +179,7 @@
   "id": 23,
   "email": "estudiante014@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -187,7 +187,7 @@
   "id": 24,
   "email": "estudiante015@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -195,7 +195,7 @@
   "id": 25,
   "email": "estudiante016@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -203,7 +203,7 @@
   "id": 26,
   "email": "estudiante017@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -211,7 +211,7 @@
   "id": 27,
   "email": "estudiante018@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -219,7 +219,7 @@
   "id": 28,
   "email": "estudiante019@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -227,7 +227,7 @@
   "id": 29,
   "email": "estudiante020@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -235,7 +235,7 @@
   "id": 30,
   "email": "estudiante021@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -243,7 +243,7 @@
   "id": 31,
   "email": "estudiante022@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -251,7 +251,7 @@
   "id": 32,
   "email": "estudiante023@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -259,7 +259,7 @@
   "id": 33,
   "email": "estudiante024@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -267,7 +267,7 @@
   "id": 34,
   "email": "estudiante025@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -275,7 +275,7 @@
   "id": 35,
   "email": "estudiante026@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -283,7 +283,7 @@
   "id": 36,
   "email": "estudiante027@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -291,7 +291,7 @@
   "id": 37,
   "email": "estudiante028@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -299,7 +299,7 @@
   "id": 38,
   "email": "estudiante029@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -307,7 +307,7 @@
   "id": 39,
   "email": "estudiante030@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -315,7 +315,7 @@
   "id": 40,
   "email": "estudiante031@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -323,7 +323,7 @@
   "id": 41,
   "email": "estudiante032@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -331,7 +331,7 @@
   "id": 42,
   "email": "estudiante033@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -339,7 +339,7 @@
   "id": 43,
   "email": "estudiante034@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -347,7 +347,7 @@
   "id": 44,
   "email": "estudiante035@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -355,7 +355,7 @@
   "id": 45,
   "email": "estudiante036@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -363,7 +363,7 @@
   "id": 46,
   "email": "estudiante037@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -371,7 +371,7 @@
   "id": 47,
   "email": "estudiante038@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -379,7 +379,7 @@
   "id": 48,
   "email": "estudiante039@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -387,7 +387,7 @@
   "id": 49,
   "email": "estudiante040@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -395,7 +395,7 @@
   "id": 50,
   "email": "estudiante041@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -403,7 +403,7 @@
   "id": 51,
   "email": "estudiante042@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -411,7 +411,7 @@
   "id": 52,
   "email": "estudiante043@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -419,7 +419,7 @@
   "id": 53,
   "email": "estudiante044@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -427,7 +427,7 @@
   "id": 54,
   "email": "estudiante045@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -435,7 +435,7 @@
   "id": 55,
   "email": "estudiante046@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -443,7 +443,7 @@
   "id": 56,
   "email": "estudiante047@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -451,7 +451,7 @@
   "id": 57,
   "email": "estudiante048@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -459,7 +459,7 @@
   "id": 58,
   "email": "estudiante049@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -467,7 +467,7 @@
   "id": 59,
   "email": "estudiante050@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -475,7 +475,7 @@
   "id": 60,
   "email": "estudiante051@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -483,7 +483,7 @@
   "id": 61,
   "email": "estudiante052@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -491,7 +491,7 @@
   "id": 62,
   "email": "estudiante053@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -499,7 +499,7 @@
   "id": 63,
   "email": "estudiante054@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -507,7 +507,7 @@
   "id": 64,
   "email": "estudiante055@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -515,7 +515,7 @@
   "id": 65,
   "email": "estudiante056@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -523,7 +523,7 @@
   "id": 66,
   "email": "estudiante057@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -531,7 +531,7 @@
   "id": 67,
   "email": "estudiante058@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -539,7 +539,7 @@
   "id": 68,
   "email": "estudiante059@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -547,7 +547,7 @@
   "id": 69,
   "email": "estudiante060@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -555,7 +555,7 @@
   "id": 70,
   "email": "estudiante061@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -563,7 +563,7 @@
   "id": 71,
   "email": "estudiante062@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -571,7 +571,7 @@
   "id": 72,
   "email": "estudiante063@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -579,7 +579,7 @@
   "id": 73,
   "email": "estudiante064@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -587,7 +587,7 @@
   "id": 74,
   "email": "estudiante065@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -595,7 +595,7 @@
   "id": 75,
   "email": "estudiante066@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -603,7 +603,7 @@
   "id": 76,
   "email": "estudiante067@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -611,7 +611,7 @@
   "id": 77,
   "email": "estudiante068@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -619,7 +619,7 @@
   "id": 78,
   "email": "estudiante069@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -627,7 +627,7 @@
   "id": 79,
   "email": "estudiante070@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -635,7 +635,7 @@
   "id": 80,
   "email": "estudiante071@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -643,7 +643,7 @@
   "id": 81,
   "email": "estudiante072@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -651,7 +651,7 @@
   "id": 82,
   "email": "estudiante073@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -659,7 +659,7 @@
   "id": 83,
   "email": "estudiante074@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -667,7 +667,7 @@
   "id": 84,
   "email": "estudiante075@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -675,7 +675,7 @@
   "id": 85,
   "email": "estudiante076@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -683,7 +683,7 @@
   "id": 86,
   "email": "estudiante077@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -691,7 +691,7 @@
   "id": 87,
   "email": "estudiante078@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -699,7 +699,7 @@
   "id": 88,
   "email": "estudiante079@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -707,7 +707,7 @@
   "id": 89,
   "email": "estudiante080@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -715,7 +715,7 @@
   "id": 90,
   "email": "estudiante081@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -723,7 +723,7 @@
   "id": 91,
   "email": "estudiante082@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -731,7 +731,7 @@
   "id": 92,
   "email": "estudiante083@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -739,7 +739,7 @@
   "id": 93,
   "email": "estudiante084@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -747,7 +747,7 @@
   "id": 94,
   "email": "estudiante085@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -755,7 +755,7 @@
   "id": 95,
   "email": "estudiante086@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -763,7 +763,7 @@
   "id": 96,
   "email": "estudiante087@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -771,7 +771,7 @@
   "id": 97,
   "email": "estudiante088@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -779,7 +779,7 @@
   "id": 98,
   "email": "estudiante089@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -787,7 +787,7 @@
   "id": 99,
   "email": "estudiante090@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -795,7 +795,7 @@
   "id": 100,
   "email": "estudiante091@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -803,7 +803,7 @@
   "id": 101,
   "email": "estudiante092@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -811,7 +811,7 @@
   "id": 102,
   "email": "estudiante093@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -819,7 +819,7 @@
   "id": 103,
   "email": "estudiante094@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -827,7 +827,7 @@
   "id": 104,
   "email": "estudiante095@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -835,7 +835,7 @@
   "id": 105,
   "email": "estudiante096@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -843,7 +843,7 @@
   "id": 106,
   "email": "estudiante097@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -851,7 +851,7 @@
   "id": 107,
   "email": "estudiante098@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -859,7 +859,7 @@
   "id": 108,
   "email": "estudiante099@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -867,7 +867,7 @@
   "id": 109,
   "email": "estudiante100@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -875,7 +875,7 @@
   "id": 110,
   "email": "estudiante101@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -883,7 +883,7 @@
   "id": 111,
   "email": "estudiante102@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -891,7 +891,7 @@
   "id": 112,
   "email": "estudiante103@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -899,7 +899,7 @@
   "id": 113,
   "email": "estudiante104@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -907,7 +907,7 @@
   "id": 114,
   "email": "estudiante105@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -915,7 +915,7 @@
   "id": 115,
   "email": "estudiante106@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -923,7 +923,7 @@
   "id": 116,
   "email": "estudiante107@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -931,7 +931,7 @@
   "id": 117,
   "email": "estudiante108@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -939,7 +939,7 @@
   "id": 118,
   "email": "estudiante109@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -947,7 +947,7 @@
   "id": 119,
   "email": "estudiante110@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -955,7 +955,7 @@
   "id": 120,
   "email": "estudiante111@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -963,7 +963,7 @@
   "id": 121,
   "email": "estudiante112@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -971,7 +971,7 @@
   "id": 122,
   "email": "estudiante113@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -979,7 +979,7 @@
   "id": 123,
   "email": "estudiante114@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -987,7 +987,7 @@
   "id": 124,
   "email": "estudiante115@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -995,7 +995,7 @@
   "id": 125,
   "email": "estudiante116@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1003,7 +1003,7 @@
   "id": 126,
   "email": "estudiante117@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1011,7 +1011,7 @@
   "id": 127,
   "email": "estudiante118@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1019,7 +1019,7 @@
   "id": 128,
   "email": "estudiante119@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1027,7 +1027,7 @@
   "id": 129,
   "email": "estudiante120@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1035,7 +1035,7 @@
   "id": 130,
   "email": "estudiante121@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1043,7 +1043,7 @@
   "id": 131,
   "email": "estudiante122@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1051,7 +1051,7 @@
   "id": 132,
   "email": "estudiante123@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1059,7 +1059,7 @@
   "id": 133,
   "email": "estudiante124@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1067,7 +1067,7 @@
   "id": 134,
   "email": "estudiante125@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1075,7 +1075,7 @@
   "id": 135,
   "email": "estudiante126@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1083,7 +1083,7 @@
   "id": 136,
   "email": "estudiante127@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1091,7 +1091,7 @@
   "id": 137,
   "email": "estudiante128@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1099,7 +1099,7 @@
   "id": 138,
   "email": "estudiante129@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1107,7 +1107,7 @@
   "id": 139,
   "email": "estudiante130@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1115,7 +1115,7 @@
   "id": 140,
   "email": "estudiante131@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1123,7 +1123,7 @@
   "id": 141,
   "email": "estudiante132@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1131,7 +1131,7 @@
   "id": 142,
   "email": "estudiante133@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1139,7 +1139,7 @@
   "id": 143,
   "email": "estudiante134@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1147,7 +1147,7 @@
   "id": 144,
   "email": "estudiante135@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1155,7 +1155,7 @@
   "id": 145,
   "email": "estudiante136@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1163,7 +1163,7 @@
   "id": 146,
   "email": "estudiante137@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1171,7 +1171,7 @@
   "id": 147,
   "email": "estudiante138@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1179,7 +1179,7 @@
   "id": 148,
   "email": "estudiante139@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1187,7 +1187,7 @@
   "id": 149,
   "email": "estudiante140@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1195,7 +1195,7 @@
   "id": 150,
   "email": "estudiante141@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1203,7 +1203,7 @@
   "id": 151,
   "email": "estudiante142@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1211,7 +1211,7 @@
   "id": 152,
   "email": "estudiante143@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1219,7 +1219,7 @@
   "id": 153,
   "email": "estudiante144@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1227,7 +1227,7 @@
   "id": 154,
   "email": "estudiante145@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1235,7 +1235,7 @@
   "id": 155,
   "email": "estudiante146@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1243,7 +1243,7 @@
   "id": 156,
   "email": "estudiante147@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1251,7 +1251,7 @@
   "id": 157,
   "email": "estudiante148@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1259,7 +1259,7 @@
   "id": 158,
   "email": "estudiante149@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$PnX2/5RJnK/WtBceP7W9mO45wu4iHYcCd7E7PBdP6czyNuD0Pwo9O",
+  "password_hash": "$2b$12$pPvRCv/YPuP5RN9K.hkAAu0MuSsigvNooYqP1HPbWoCuBZs3pA2tK",
   "debe_cambiar_clave": false,
   "activo": true
  },
@@ -1267,8 +1267,16 @@
   "id": 159,
   "email": "estudiante150@lucytejada.test",
   "rol": "estudiante",
-  "password_hash": "$2b$12$65CDpUYjLhzoFlPqBtinWutEa.lHrC0Ioidupsh7NSNiWHM11erY2",
+  "password_hash": "$2b$12$tWP68Q7Bmh7Gq2fIajlzuuFtSoYJmRR26A9SEZwN7fuKwuvExB01.",
   "debe_cambiar_clave": true,
+  "activo": true
+ },
+ {
+  "id": 160,
+  "email": "bibliotecario@lucytejada.test",
+  "rol": "bibliotecario",
+  "password_hash": "$2b$12$UJSaXkO3p.PUOeA7H6xU1OQnhuFUYDp4w7bD/jE0LcQtl2brY1HY2",
+  "debe_cambiar_clave": false,
   "activo": true
  }
 ]

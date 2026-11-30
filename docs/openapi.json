@@ -3671,10 +3671,2939 @@
           }
         ]
       }
+    },
+    "/api/v1/biblioteca/catalogo": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Buscar en el catálogo (público, sin login) [CAR-14]",
+        "description": "RN-16: solo materiales con ejemplares no descartados, con cuántos hay disponibles.",
+        "operationId": "buscar_api_v1_biblioteca_catalogo_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Título, autor o ISBN",
+              "title": "Q"
+            },
+            "description": "Título, autor o ISBN"
+          },
+          {
+            "name": "titulo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Titulo"
+            }
+          },
+          {
+            "name": "autor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Autor"
+            }
+          },
+          {
+            "name": "categoria",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Categoria"
+            }
+          },
+          {
+            "name": "isbn",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 20
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Isbn"
+            }
+          },
+          {
+            "name": "solo_disponibles",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Solo Disponibles"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_MaterialPublico_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/catalogo/categorias": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Categorías del catálogo (público)",
+        "operationId": "categorias_api_v1_biblioteca_catalogo_categorias_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array",
+                  "title": "Response Categorias Api V1 Biblioteca Catalogo Categorias Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/catalogo/{material_id}": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Detalle de un material (público) [CAR-14]",
+        "operationId": "detalle_api_v1_biblioteca_catalogo__material_id__get",
+        "parameters": [
+          {
+            "name": "material_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Material Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialPublicoDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/referencia": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar consulta de referencia [CAR-14]",
+        "operationId": "registrar_consulta_api_v1_biblioteca_referencia_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultaCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Consultas de referencia [CAR-14]",
+        "operationId": "listar_consultas_api_v1_biblioteca_referencia_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Buscar"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_ConsultaLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/usuarios": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Listar lectores [CAR-13]",
+        "operationId": "listar_api_v1_biblioteca_usuarios_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Buscar"
+            }
+          },
+          {
+            "name": "categoria",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/CategoriaLector"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Categoria"
+            }
+          },
+          {
+            "name": "atencion_especial",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Atencion Especial"
+            }
+          },
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_LectorLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar lector [CAR-13]",
+        "description": "Documento único y categoría calculada por la edad (RN-11). Registra el consentimiento.",
+        "operationId": "crear_api_v1_biblioteca_usuarios_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LectorCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LectorLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/usuarios/{lector_id}": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Consultar lector",
+        "operationId": "obtener_api_v1_biblioteca_usuarios__lector_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LectorLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Actualizar lector [CAR-13]",
+        "operationId": "actualizar_api_v1_biblioteca_usuarios__lector_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LectorActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LectorLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Desactivar lector (eliminación lógica)",
+        "operationId": "eliminar_api_v1_biblioteca_usuarios__lector_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/usuarios/{lector_id}/atenciones-sala": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar atención en la sala Conectando Sentidos [CAR-13]",
+        "operationId": "registrar_atencion_api_v1_biblioteca_usuarios__lector_id__atenciones_sala_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtencionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AtencionLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Atenciones en sala del lector [CAR-13]",
+        "operationId": "atenciones_api_v1_biblioteca_usuarios__lector_id__atenciones_sala_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AtencionLeer"
+                  },
+                  "title": "Response Atenciones Api V1 Biblioteca Usuarios  Lector Id  Atenciones Sala Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/materiales": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Listar materiales [CAR-18]",
+        "operationId": "listar_materiales_api_v1_biblioteca_materiales_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Buscar"
+            }
+          },
+          {
+            "name": "categoria",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 80
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Categoria"
+            }
+          },
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": true,
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_MaterialLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Ingresar material con sus ejemplares [CAR-18]",
+        "description": "Los ejemplares reciben un código de inventario consecutivo (BRCM-000001).",
+        "operationId": "crear_material_api_v1_biblioteca_materiales_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MaterialCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/materiales/{material_id}": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Material y ejemplares",
+        "operationId": "detalle_material_api_v1_biblioteca_materiales__material_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "material_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Material Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Actualizar datos y clasificación [CAR-18]",
+        "operationId": "actualizar_material_api_v1_biblioteca_materiales__material_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "material_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Material Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MaterialActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Retirar material del catálogo (lógico)",
+        "operationId": "eliminar_material_api_v1_biblioteca_materiales__material_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "material_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Material Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/materiales/{material_id}/ejemplares": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Agregar ejemplares (compra) [CAR-18]",
+        "operationId": "agregar_ejemplares_api_v1_biblioteca_materiales__material_id__ejemplares_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "material_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Material Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EjemplaresCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/ejemplares/{ejemplar_id}/estado": {
+      "patch": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Marcar en reparación / disponible [CAR-18]",
+        "operationId": "cambiar_estado_api_v1_biblioteca_ejemplares__ejemplar_id__estado_patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "ejemplar_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Ejemplar Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CambioEstado"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EjemplarLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/ejemplares/{ejemplar_id}/descarte": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Descartar ejemplar con motivo (RN-13) [CAR-18]",
+        "operationId": "descartar_api_v1_biblioteca_ejemplares__ejemplar_id__descarte_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "ejemplar_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Ejemplar Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DescarteCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EjemplarLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/donaciones": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Listar donaciones [CAR-18]",
+        "operationId": "listar_donaciones_api_v1_biblioteca_donaciones_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_DonacionLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar donación y sus ejemplares (RN-14) [CAR-18]",
+        "description": "Cada ítem es un material existente (`material_id`) o uno nuevo (`material`).",
+        "operationId": "registrar_donacion_api_v1_biblioteca_donaciones_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DonacionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DonacionLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/prestamos": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar préstamo (RN-12) [CAR-15]",
+        "description": "Errores 409 con `codigo`: ejemplar_no_disponible, lector_inactivo,\nprestamos_vencidos, maximo_prestamos.",
+        "operationId": "prestar_api_v1_biblioteca_prestamos_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrestamoCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PrestamoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Préstamos: activos, vencidos e historial por lector o ejemplar [CAR-15]",
+        "operationId": "listar_api_v1_biblioteca_prestamos_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "estado",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/EstadoPrestamo"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Estado"
+            }
+          },
+          {
+            "name": "lector_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Lector Id"
+            }
+          },
+          {
+            "name": "ejemplar_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ejemplar Id"
+            }
+          },
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Buscar"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_PrestamoLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/prestamos/{prestamo_id}/devolucion": {
+      "patch": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar devolución [CAR-15]",
+        "operationId": "devolver_api_v1_biblioteca_prestamos__prestamo_id__devolucion_patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "prestamo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Prestamo Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PrestamoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/actividades": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Listar actividades [CAR-16, CAR-17]",
+        "operationId": "listar_api_v1_biblioteca_actividades_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "tipo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/TipoActividad"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Tipo"
+            }
+          },
+          {
+            "name": "estado",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/EstadoActividad"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Estado"
+            }
+          },
+          {
+            "name": "es_extramuros",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Es Extramuros"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_ActividadLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Crear actividad [CAR-16, CAR-17]",
+        "operationId": "crear_api_v1_biblioteca_actividades_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActividadCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActividadLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/actividades/{actividad_id}": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Consultar actividad",
+        "operationId": "obtener_api_v1_biblioteca_actividades__actividad_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActividadLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Actualizar actividad",
+        "operationId": "actualizar_api_v1_biblioteca_actividades__actividad_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActividadActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActividadLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Cancelar actividad (eliminación lógica)",
+        "operationId": "cancelar_api_v1_biblioteca_actividades__actividad_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/actividades/{actividad_id}/inscripciones": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Inscritos [CAR-16]",
+        "operationId": "inscritos_api_v1_biblioteca_actividades__actividad_id__inscripciones_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Inscrito"
+                  },
+                  "title": "Response Inscritos Api V1 Biblioteca Actividades  Actividad Id  Inscripciones Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Inscribir lector (RN-15) [CAR-16]",
+        "description": "Valida cupo y duplicados. Errores 409: sin_cupo, inscripcion_duplicada, actividad_cerrada.",
+        "operationId": "inscribir_api_v1_biblioteca_actividades__actividad_id__inscripciones_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InscripcionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Inscrito"
+                  },
+                  "title": "Response Inscribir Api V1 Biblioteca Actividades  Actividad Id  Inscripciones Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/actividades/{actividad_id}/inscripciones/{lector_id}": {
+      "delete": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Cancelar inscripción [CAR-16]",
+        "operationId": "cancelar_inscripcion_api_v1_biblioteca_actividades__actividad_id__inscripciones__lector_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          },
+          {
+            "name": "lector_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Lector Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/actividades/{actividad_id}/asistencias": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Registrar asistencia identificada o por conteo [CAR-17]",
+        "operationId": "registrar_asistencia_api_v1_biblioteca_actividades__actividad_id__asistencias_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AsistenciaCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AsistenciaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Asistencias de la actividad [CAR-17]",
+        "operationId": "asistencias_api_v1_biblioteca_actividades__actividad_id__asistencias_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "actividad_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Actividad Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AsistenciaLeer"
+                  },
+                  "title": "Response Asistencias Api V1 Biblioteca Actividades  Actividad Id  Asistencias Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/encuestas": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Listar encuestas [CAR-19]",
+        "operationId": "listar_api_v1_biblioteca_encuestas_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_EncuestaLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Crear encuesta con sus preguntas [CAR-19]",
+        "operationId": "crear_api_v1_biblioteca_encuestas_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EncuestaCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EncuestaDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/encuestas/{encuesta_id}": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Formulario de la encuesta (público si está activa) [CAR-19]",
+        "description": "Público para poder responder por enlace (S-6); solo encuestas activas.",
+        "operationId": "formulario_api_v1_biblioteca_encuestas__encuesta_id__get",
+        "parameters": [
+          {
+            "name": "encuesta_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Encuesta Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EncuestaDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/encuestas/{encuesta_id}/estado": {
+      "patch": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Abrir o cerrar la encuesta [CAR-19]",
+        "operationId": "cambiar_estado_api_v1_biblioteca_encuestas__encuesta_id__estado_patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "encuesta_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Encuesta Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EstadoEncuesta"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EncuestaDetalle"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/encuestas/{encuesta_id}/respuestas": {
+      "post": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Responder la encuesta (público anónimo o asistido) [CAR-19]",
+        "description": "Sin sesión: respuesta anónima. Con sesión de bibliotecario: puede asociar al lector.",
+        "operationId": "responder_api_v1_biblioteca_encuestas__encuesta_id__respuestas_post",
+        "parameters": [
+          {
+            "name": "encuesta_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Encuesta Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RespuestaCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Responder Api V1 Biblioteca Encuestas  Encuesta Id  Respuestas Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/encuestas/{encuesta_id}/resultados": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Tabulación de resultados (RN-17) [CAR-19]",
+        "operationId": "resultados_api_v1_biblioteca_encuestas__encuesta_id__resultados_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "encuesta_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Encuesta Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultadosEncuesta"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/informes/gestion": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Informe de gestión de la biblioteca [CAR-19]",
+        "description": "Préstamos, material más prestado, usuarios nuevos, actividades, atenciones en sala,\ninventario y encuestas del período. Por defecto, el mes en curso.",
+        "operationId": "informe_gestion_api_v1_biblioteca_informes_gestion_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "desde",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Desde"
+            }
+          },
+          {
+            "name": "hasta",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Hasta"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Informe Gestion Api V1 Biblioteca Informes Gestion Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/informes/gestion/exportar": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Exportar el informe de gestión a Excel, PDF o CSV [CAR-19]",
+        "operationId": "exportar_informe_api_v1_biblioteca_informes_gestion_exportar_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "formato",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "xlsx",
+                "pdf",
+                "csv"
+              ],
+              "type": "string",
+              "default": "pdf",
+              "title": "Formato"
+            }
+          },
+          {
+            "name": "desde",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Desde"
+            }
+          },
+          {
+            "name": "hasta",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Hasta"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/biblioteca/dashboard": {
+      "get": {
+        "tags": [
+          "biblioteca"
+        ],
+        "summary": "Indicadores de la biblioteca [CAR-19, CAR-08]",
+        "operationId": "dashboard_api_v1_biblioteca_dashboard_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Dashboard Api V1 Biblioteca Dashboard Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
     }
   },
   "components": {
     "schemas": {
+      "ActividadActualizar": {
+        "properties": {
+          "nombre": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre"
+          },
+          "tipo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TipoActividad"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "fecha_inicio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Inicio"
+          },
+          "fecha_fin": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Fin"
+          },
+          "lugar": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lugar"
+          },
+          "es_extramuros": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Es Extramuros"
+          },
+          "cupo": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5000.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cupo"
+          },
+          "estado": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EstadoActividad"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "title": "ActividadActualizar"
+      },
+      "ActividadCrear": {
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "Club de lectura juvenil"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoActividad"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "fecha_inicio": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Inicio",
+            "description": "Sin zona horaria = hora de Colombia"
+          },
+          "fecha_fin": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Fin"
+          },
+          "lugar": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Lugar",
+            "examples": [
+              "Sala infantil"
+            ]
+          },
+          "es_extramuros": {
+            "type": "boolean",
+            "title": "Es Extramuros",
+            "description": "CAR-17: fuera de las instalaciones",
+            "default": false
+          },
+          "cupo": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5000.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cupo",
+            "description": "Vacío = sin límite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nombre",
+          "tipo",
+          "fecha_inicio",
+          "fecha_fin",
+          "lugar"
+        ],
+        "title": "ActividadCrear"
+      },
+      "ActividadLeer": {
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "Club de lectura juvenil"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoActividad"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "fecha_inicio": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Inicio",
+            "description": "Sin zona horaria = hora de Colombia"
+          },
+          "fecha_fin": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Fin"
+          },
+          "lugar": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Lugar",
+            "examples": [
+              "Sala infantil"
+            ]
+          },
+          "es_extramuros": {
+            "type": "boolean",
+            "title": "Es Extramuros",
+            "description": "CAR-17: fuera de las instalaciones",
+            "default": false
+          },
+          "cupo": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5000.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cupo",
+            "description": "Vacío = sin límite"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoActividad"
+          },
+          "inscritos": {
+            "type": "integer",
+            "title": "Inscritos",
+            "default": 0
+          },
+          "asistentes": {
+            "type": "integer",
+            "title": "Asistentes",
+            "default": 0
+          },
+          "cupos_disponibles": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cupos Disponibles"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nombre",
+          "tipo",
+          "fecha_inicio",
+          "fecha_fin",
+          "lugar",
+          "id",
+          "estado"
+        ],
+        "title": "ActividadLeer"
+      },
       "Area": {
         "type": "string",
         "enum": [
@@ -3685,6 +6614,101 @@
           "otra"
         ],
         "title": "Area"
+      },
+      "AsistenciaCrear": {
+        "properties": {
+          "bib_usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bib Usuario Id"
+          },
+          "cantidad": {
+            "type": "integer",
+            "maximum": 10000.0,
+            "minimum": 1.0,
+            "title": "Cantidad",
+            "default": 1
+          },
+          "observacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observacion"
+          }
+        },
+        "type": "object",
+        "title": "AsistenciaCrear",
+        "description": "Asistente identificado (bib_usuario_id) o conteo de público (cantidad), CAR-17."
+      },
+      "AsistenciaLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "actividad_id": {
+            "type": "integer",
+            "title": "Actividad Id"
+          },
+          "bib_usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bib Usuario Id"
+          },
+          "nombre": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre"
+          },
+          "cantidad": {
+            "type": "integer",
+            "title": "Cantidad"
+          },
+          "observacion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observacion"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "actividad_id",
+          "bib_usuario_id",
+          "cantidad",
+          "observacion"
+        ],
+        "title": "AsistenciaLeer"
       },
       "AsistenciasSesion": {
         "properties": {
@@ -3703,6 +6727,77 @@
         ],
         "title": "AsistenciasSesion"
       },
+      "AtencionCrear": {
+        "properties": {
+          "tipo_atencion": {
+            "$ref": "#/components/schemas/TipoAtencion"
+          },
+          "observaciones": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observaciones",
+            "description": "Solo observaciones operativas, sin datos de salud."
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_atencion"
+        ],
+        "title": "AtencionCrear"
+      },
+      "AtencionLeer": {
+        "properties": {
+          "tipo_atencion": {
+            "$ref": "#/components/schemas/TipoAtencion"
+          },
+          "observaciones": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observaciones",
+            "description": "Solo observaciones operativas, sin datos de salud."
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "bib_usuario_id": {
+            "type": "integer",
+            "title": "Bib Usuario Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha"
+          },
+          "atendido_por": {
+            "type": "integer",
+            "title": "Atendido Por"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_atencion",
+          "id",
+          "bib_usuario_id",
+          "fecha",
+          "atendido_por"
+        ],
+        "title": "AtencionLeer"
+      },
       "Body_importar_api_v1_integracion_alcaldia_importar_post": {
         "properties": {
           "archivo": {
@@ -3717,6 +6812,33 @@
           "archivo"
         ],
         "title": "Body_importar_api_v1_integracion_alcaldia_importar_post"
+      },
+      "CambioEstado": {
+        "properties": {
+          "estado": {
+            "type": "string",
+            "enum": [
+              "disponible",
+              "en_reparacion"
+            ],
+            "title": "Estado"
+          }
+        },
+        "type": "object",
+        "required": [
+          "estado"
+        ],
+        "title": "CambioEstado",
+        "description": "Solo cambios manuales; prestado/descartado tienen su propio flujo."
+      },
+      "CategoriaLector": {
+        "type": "string",
+        "enum": [
+          "infantil",
+          "juvenil",
+          "adulto"
+        ],
+        "title": "CategoriaLector"
       },
       "ClaveTemporal": {
         "properties": {
@@ -3745,6 +6867,119 @@
         "title": "ClaveTemporal",
         "description": "RN-02: la clave temporal se muestra UNA sola vez; solo se guarda su hash."
       },
+      "ConsultaCrear": {
+        "properties": {
+          "tema": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Tema",
+            "examples": [
+              "Bibliografía sobre la historia del Eje Cafetero"
+            ]
+          },
+          "respuesta": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Respuesta"
+          },
+          "bib_usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bib Usuario Id",
+            "description": "Opcional: lector atendido"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tema"
+        ],
+        "title": "ConsultaCrear"
+      },
+      "ConsultaLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "bib_usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bib Usuario Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha"
+          },
+          "tema": {
+            "type": "string",
+            "title": "Tema"
+          },
+          "respuesta": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Respuesta"
+          },
+          "atendido_por": {
+            "type": "integer",
+            "title": "Atendido Por"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "bib_usuario_id",
+          "fecha",
+          "tema",
+          "respuesta",
+          "atendido_por"
+        ],
+        "title": "ConsultaLeer"
+      },
+      "DescarteCrear": {
+        "properties": {
+          "motivo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Motivo",
+            "examples": [
+              "Deterioro irreparable por humedad"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "motivo"
+        ],
+        "title": "DescarteCrear"
+      },
       "DiaSemana": {
         "type": "integer",
         "enum": [
@@ -3757,6 +6992,92 @@
           7
         ],
         "title": "DiaSemana"
+      },
+      "DonacionCrear": {
+        "properties": {
+          "donante": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Donante",
+            "examples": [
+              "Fundación Leer es Volar"
+            ]
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          },
+          "observaciones": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observaciones"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ItemDonacion"
+            },
+            "type": "array",
+            "maxItems": 100,
+            "minItems": 1,
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "donante",
+          "items"
+        ],
+        "title": "DonacionCrear"
+      },
+      "DonacionLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "donante": {
+            "type": "string",
+            "title": "Donante"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          },
+          "observaciones": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observaciones"
+          },
+          "ejemplares": {
+            "type": "integer",
+            "title": "Ejemplares",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "donante",
+          "fecha",
+          "observaciones"
+        ],
+        "title": "DonacionLeer"
       },
       "EducadorActualizar": {
         "properties": {
@@ -4095,6 +7416,272 @@
         ],
         "title": "EducadorLeer"
       },
+      "EjemplarLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "material_id": {
+            "type": "integer",
+            "title": "Material Id"
+          },
+          "codigo_inventario": {
+            "type": "string",
+            "title": "Codigo Inventario"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoEjemplar"
+          },
+          "origen": {
+            "$ref": "#/components/schemas/OrigenEjemplar"
+          },
+          "donacion_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Donacion Id"
+          },
+          "ubicacion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ubicacion"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "material_id",
+          "codigo_inventario",
+          "estado",
+          "origen",
+          "donacion_id",
+          "ubicacion"
+        ],
+        "title": "EjemplarLeer"
+      },
+      "EjemplarPublico": {
+        "properties": {
+          "codigo_inventario": {
+            "type": "string",
+            "title": "Codigo Inventario"
+          },
+          "ubicacion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ubicacion"
+          },
+          "disponible": {
+            "type": "boolean",
+            "title": "Disponible"
+          }
+        },
+        "type": "object",
+        "required": [
+          "codigo_inventario",
+          "ubicacion",
+          "disponible"
+        ],
+        "title": "EjemplarPublico"
+      },
+      "EjemplaresCrear": {
+        "properties": {
+          "cantidad": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Cantidad"
+          },
+          "ubicacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ubicacion"
+          }
+        },
+        "type": "object",
+        "required": [
+          "cantidad"
+        ],
+        "title": "EjemplaresCrear"
+      },
+      "EncuestaCrear": {
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Titulo",
+            "examples": [
+              "Satisfacción con los servicios de la biblioteca"
+            ]
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activa": {
+            "type": "boolean",
+            "title": "Activa",
+            "default": true
+          },
+          "preguntas": {
+            "items": {
+              "$ref": "#/components/schemas/PreguntaCrear"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Preguntas"
+          }
+        },
+        "type": "object",
+        "required": [
+          "titulo",
+          "preguntas"
+        ],
+        "title": "EncuestaCrear"
+      },
+      "EncuestaDetalle": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activa": {
+            "type": "boolean",
+            "title": "Activa"
+          },
+          "creado_en": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Creado En"
+          },
+          "total_respuestas": {
+            "type": "integer",
+            "title": "Total Respuestas",
+            "default": 0
+          },
+          "preguntas": {
+            "items": {
+              "$ref": "#/components/schemas/PreguntaLeer"
+            },
+            "type": "array",
+            "title": "Preguntas"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "titulo",
+          "descripcion",
+          "activa",
+          "creado_en",
+          "preguntas"
+        ],
+        "title": "EncuestaDetalle"
+      },
+      "EncuestaLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activa": {
+            "type": "boolean",
+            "title": "Activa"
+          },
+          "creado_en": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Creado En"
+          },
+          "total_respuestas": {
+            "type": "integer",
+            "title": "Total Respuestas",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "titulo",
+          "descripcion",
+          "activa",
+          "creado_en"
+        ],
+        "title": "EncuestaLeer"
+      },
+      "EstadoActividad": {
+        "type": "string",
+        "enum": [
+          "programada",
+          "realizada",
+          "cancelada"
+        ],
+        "title": "EstadoActividad"
+      },
       "EstadoAsistencia": {
         "type": "string",
         "enum": [
@@ -4103,6 +7690,29 @@
           "excusa"
         ],
         "title": "EstadoAsistencia"
+      },
+      "EstadoEjemplar": {
+        "type": "string",
+        "enum": [
+          "disponible",
+          "prestado",
+          "en_reparacion",
+          "descartado"
+        ],
+        "title": "EstadoEjemplar"
+      },
+      "EstadoEncuesta": {
+        "properties": {
+          "activa": {
+            "type": "boolean",
+            "title": "Activa"
+          }
+        },
+        "type": "object",
+        "required": [
+          "activa"
+        ],
+        "title": "EstadoEncuesta"
       },
       "EstadoGrupo": {
         "type": "string",
@@ -4121,6 +7731,15 @@
           "finalizada"
         ],
         "title": "EstadoMatricula"
+      },
+      "EstadoPrestamo": {
+        "type": "string",
+        "enum": [
+          "activo",
+          "devuelto",
+          "vencido"
+        ],
+        "title": "EstadoPrestamo"
       },
       "EstudianteActualizar": {
         "properties": {
@@ -5366,6 +8985,47 @@
         ],
         "title": "HorarioLeer"
       },
+      "InscripcionCrear": {
+        "properties": {
+          "bib_usuario_id": {
+            "type": "integer",
+            "title": "Bib Usuario Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "bib_usuario_id"
+        ],
+        "title": "InscripcionCrear"
+      },
+      "Inscrito": {
+        "properties": {
+          "bib_usuario_id": {
+            "type": "integer",
+            "title": "Bib Usuario Id"
+          },
+          "nombre": {
+            "type": "string",
+            "title": "Nombre"
+          },
+          "documento": {
+            "type": "string",
+            "title": "Documento"
+          },
+          "categoria": {
+            "type": "string",
+            "title": "Categoria"
+          }
+        },
+        "type": "object",
+        "required": [
+          "bib_usuario_id",
+          "nombre",
+          "documento",
+          "categoria"
+        ],
+        "title": "Inscrito"
+      },
       "InscritoGrupo": {
         "properties": {
           "matricula_id": {
@@ -5406,6 +9066,1345 @@
           "asistencia"
         ],
         "title": "InscritoGrupo"
+      },
+      "ItemDonacion": {
+        "properties": {
+          "material_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Material Id",
+            "description": "Material existente…"
+          },
+          "material": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MaterialBase"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "…o datos de uno nuevo"
+          },
+          "cantidad": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Cantidad",
+            "default": 1
+          },
+          "ubicacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ubicacion"
+          }
+        },
+        "type": "object",
+        "title": "ItemDonacion"
+      },
+      "LectorActualizar": {
+        "properties": {
+          "tipo_documento": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TipoDocumento"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "numero_documento": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9-]{4,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Numero Documento"
+          },
+          "nombres": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Apellidos"
+          },
+          "fecha_nacimiento": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Nacimiento"
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 254
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion"
+          },
+          "estudiante_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estudiante Id"
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "requiere_atencion_especial": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Requiere Atencion Especial"
+          }
+        },
+        "type": "object",
+        "title": "LectorActualizar"
+      },
+      "LectorCrear": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "1088555666"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos"
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Nacimiento"
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 254
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion"
+          },
+          "estudiante_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estudiante Id",
+            "description": "Si también es estudiante (S-2)"
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "requiere_atencion_especial": {
+            "type": "boolean",
+            "title": "Requiere Atencion Especial",
+            "description": "Solo el indicador; NO se registran diagnósticos ni datos de salud.",
+            "default": false
+          },
+          "acepta_tratamiento_datos": {
+            "type": "boolean",
+            "title": "Acepta Tratamiento Datos",
+            "description": "Ley 1581 de 2012: debe ser true."
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_documento",
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "fecha_nacimiento",
+          "acepta_tratamiento_datos"
+        ],
+        "title": "LectorCrear"
+      },
+      "LectorLeer": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "1088555666"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos"
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Nacimiento"
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 254
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion"
+          },
+          "estudiante_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estudiante Id",
+            "description": "Si también es estudiante (S-2)"
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "requiere_atencion_especial": {
+            "type": "boolean",
+            "title": "Requiere Atencion Especial",
+            "description": "Solo el indicador; NO se registran diagnósticos ni datos de salud.",
+            "default": false
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "categoria": {
+            "$ref": "#/components/schemas/CategoriaLector"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "creado_en": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Creado En"
+          },
+          "prestamos_activos": {
+            "type": "integer",
+            "title": "Prestamos Activos",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_documento",
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "fecha_nacimiento",
+          "id",
+          "categoria",
+          "activo",
+          "creado_en"
+        ],
+        "title": "LectorLeer"
+      },
+      "MaterialActualizar": {
+        "properties": {
+          "titulo": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Titulo"
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor"
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn"
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1400.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion"
+          },
+          "categoria": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Categoria"
+          },
+          "tipo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TipoMaterial"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          }
+        },
+        "type": "object",
+        "title": "MaterialActualizar"
+      },
+      "MaterialBase": {
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Titulo",
+            "examples": [
+              "Cien años de soledad"
+            ]
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor",
+            "examples": [
+              "Gabriel García Márquez"
+            ]
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn",
+            "examples": [
+              "9789588886000"
+            ]
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1400.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion",
+            "description": "Ej. Dewey",
+            "examples": [
+              "863"
+            ]
+          },
+          "categoria": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Categoria",
+            "examples": [
+              "Literatura colombiana"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoMaterial",
+            "default": "libro"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          }
+        },
+        "type": "object",
+        "required": [
+          "titulo",
+          "categoria"
+        ],
+        "title": "MaterialBase"
+      },
+      "MaterialCrear": {
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Titulo",
+            "examples": [
+              "Cien años de soledad"
+            ]
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor",
+            "examples": [
+              "Gabriel García Márquez"
+            ]
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn",
+            "examples": [
+              "9789588886000"
+            ]
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1400.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion",
+            "description": "Ej. Dewey",
+            "examples": [
+              "863"
+            ]
+          },
+          "categoria": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Categoria",
+            "examples": [
+              "Literatura colombiana"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoMaterial",
+            "default": "libro"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "ejemplares": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 0.0,
+            "title": "Ejemplares",
+            "description": "Ejemplares a ingresar (compra)",
+            "default": 1
+          },
+          "ubicacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ubicacion",
+            "examples": [
+              "Estante 4B"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "titulo",
+          "categoria"
+        ],
+        "title": "MaterialCrear"
+      },
+      "MaterialDetalle": {
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Titulo",
+            "examples": [
+              "Cien años de soledad"
+            ]
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor",
+            "examples": [
+              "Gabriel García Márquez"
+            ]
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn",
+            "examples": [
+              "9789588886000"
+            ]
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1400.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion",
+            "description": "Ej. Dewey",
+            "examples": [
+              "863"
+            ]
+          },
+          "categoria": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Categoria",
+            "examples": [
+              "Literatura colombiana"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoMaterial",
+            "default": "libro"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "total_ejemplares": {
+            "type": "integer",
+            "title": "Total Ejemplares",
+            "default": 0
+          },
+          "disponibles": {
+            "type": "integer",
+            "title": "Disponibles",
+            "default": 0
+          },
+          "ejemplares_detalle": {
+            "items": {
+              "$ref": "#/components/schemas/EjemplarLeer"
+            },
+            "type": "array",
+            "title": "Ejemplares Detalle",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "titulo",
+          "categoria",
+          "id",
+          "activo"
+        ],
+        "title": "MaterialDetalle"
+      },
+      "MaterialLeer": {
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Titulo",
+            "examples": [
+              "Cien años de soledad"
+            ]
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor",
+            "examples": [
+              "Gabriel García Márquez"
+            ]
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn",
+            "examples": [
+              "9789588886000"
+            ]
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1400.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion",
+            "description": "Ej. Dewey",
+            "examples": [
+              "863"
+            ]
+          },
+          "categoria": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Categoria",
+            "examples": [
+              "Literatura colombiana"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoMaterial",
+            "default": "libro"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "total_ejemplares": {
+            "type": "integer",
+            "title": "Total Ejemplares",
+            "default": 0
+          },
+          "disponibles": {
+            "type": "integer",
+            "title": "Disponibles",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "titulo",
+          "categoria",
+          "id",
+          "activo"
+        ],
+        "title": "MaterialLeer"
+      },
+      "MaterialPublico": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor"
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn"
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion"
+          },
+          "categoria": {
+            "type": "string",
+            "title": "Categoria"
+          },
+          "tipo": {
+            "type": "string",
+            "title": "Tipo"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "ejemplares": {
+            "type": "integer",
+            "title": "Ejemplares"
+          },
+          "disponibles": {
+            "type": "integer",
+            "title": "Disponibles"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "titulo",
+          "autor",
+          "isbn",
+          "editorial",
+          "anio",
+          "clasificacion",
+          "categoria",
+          "tipo",
+          "descripcion",
+          "ejemplares",
+          "disponibles"
+        ],
+        "title": "MaterialPublico"
+      },
+      "MaterialPublicoDetalle": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "autor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Autor"
+          },
+          "isbn": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Isbn"
+          },
+          "editorial": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editorial"
+          },
+          "anio": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Anio"
+          },
+          "clasificacion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clasificacion"
+          },
+          "categoria": {
+            "type": "string",
+            "title": "Categoria"
+          },
+          "tipo": {
+            "type": "string",
+            "title": "Tipo"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "ejemplares": {
+            "type": "integer",
+            "title": "Ejemplares"
+          },
+          "disponibles": {
+            "type": "integer",
+            "title": "Disponibles"
+          },
+          "ejemplares_detalle": {
+            "items": {
+              "$ref": "#/components/schemas/EjemplarPublico"
+            },
+            "type": "array",
+            "title": "Ejemplares Detalle"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "titulo",
+          "autor",
+          "isbn",
+          "editorial",
+          "anio",
+          "clasificacion",
+          "categoria",
+          "tipo",
+          "descripcion",
+          "ejemplares",
+          "disponibles",
+          "ejemplares_detalle"
+        ],
+        "title": "MaterialPublicoDetalle"
       },
       "MatriculaCrear": {
         "properties": {
@@ -5563,6 +10562,107 @@
         ],
         "title": "NivelDesempeno"
       },
+      "OrigenEjemplar": {
+        "type": "string",
+        "enum": [
+          "compra",
+          "donacion"
+        ],
+        "title": "OrigenEjemplar"
+      },
+      "Pagina_ActividadLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/ActividadLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[ActividadLeer]"
+      },
+      "Pagina_ConsultaLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/ConsultaLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[ConsultaLeer]"
+      },
+      "Pagina_DonacionLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/DonacionLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[DonacionLeer]"
+      },
       "Pagina_EducadorLeer_": {
         "properties": {
           "datos": {
@@ -5593,6 +10693,37 @@
           "limite"
         ],
         "title": "Pagina[EducadorLeer]"
+      },
+      "Pagina_EncuestaLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/EncuestaLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[EncuestaLeer]"
       },
       "Pagina_EstudianteLeer_": {
         "properties": {
@@ -5656,6 +10787,99 @@
         ],
         "title": "Pagina[GrupoLeer]"
       },
+      "Pagina_LectorLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/LectorLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[LectorLeer]"
+      },
+      "Pagina_MaterialLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/MaterialLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[MaterialLeer]"
+      },
+      "Pagina_MaterialPublico_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/MaterialPublico"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[MaterialPublico]"
+      },
       "Pagina_PeriodoLeer_": {
         "properties": {
           "datos": {
@@ -5686,6 +10910,37 @@
           "limite"
         ],
         "title": "Pagina[PeriodoLeer]"
+      },
+      "Pagina_PrestamoLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/PrestamoLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[PrestamoLeer]"
       },
       "Pagina_ProgramaLeer_": {
         "properties": {
@@ -5903,6 +11158,203 @@
           "activo"
         ],
         "title": "PeriodoLeer"
+      },
+      "PreguntaCrear": {
+        "properties": {
+          "texto": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Texto",
+            "examples": [
+              "¿Qué tan satisfecho está con la atención recibida?"
+            ]
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoPregunta"
+          },
+          "opciones": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "maxLength": 120,
+                  "minLength": 1
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opciones",
+            "description": "Solo para opcion_unica"
+          }
+        },
+        "type": "object",
+        "required": [
+          "texto",
+          "tipo"
+        ],
+        "title": "PreguntaCrear"
+      },
+      "PreguntaLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "texto": {
+            "type": "string",
+            "title": "Texto"
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoPregunta"
+          },
+          "opciones": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opciones"
+          },
+          "orden": {
+            "type": "integer",
+            "title": "Orden"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "texto",
+          "tipo",
+          "opciones",
+          "orden"
+        ],
+        "title": "PreguntaLeer"
+      },
+      "PrestamoCrear": {
+        "properties": {
+          "bib_usuario_id": {
+            "type": "integer",
+            "title": "Bib Usuario Id"
+          },
+          "ejemplar_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ejemplar Id"
+          },
+          "codigo_inventario": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 30
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Codigo Inventario",
+            "examples": [
+              "BRCM-000012"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "bib_usuario_id"
+        ],
+        "title": "PrestamoCrear"
+      },
+      "PrestamoLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "ejemplar_id": {
+            "type": "integer",
+            "title": "Ejemplar Id"
+          },
+          "bib_usuario_id": {
+            "type": "integer",
+            "title": "Bib Usuario Id"
+          },
+          "fecha_prestamo": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Prestamo"
+          },
+          "fecha_vencimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Vencimiento"
+          },
+          "fecha_devolucion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Devolucion"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoPrestamo"
+          },
+          "dias_vencido": {
+            "type": "integer",
+            "title": "Dias Vencido",
+            "default": 0
+          },
+          "codigo_inventario": {
+            "type": "string",
+            "title": "Codigo Inventario"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "lector": {
+            "type": "string",
+            "title": "Lector"
+          },
+          "documento_lector": {
+            "type": "string",
+            "title": "Documento Lector"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "ejemplar_id",
+          "bib_usuario_id",
+          "fecha_prestamo",
+          "fecha_vencimiento",
+          "fecha_devolucion",
+          "estado",
+          "codigo_inventario",
+          "titulo",
+          "lector",
+          "documento_lector"
+        ],
+        "title": "PrestamoLeer"
       },
       "ProgramaActualizar": {
         "properties": {
@@ -6268,6 +11720,35 @@
         ],
         "title": "RegistroAuditoria"
       },
+      "RespuestaCrear": {
+        "properties": {
+          "respuestas": {
+            "items": {
+              "$ref": "#/components/schemas/RespuestaPregunta"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Respuestas"
+          },
+          "bib_usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bib Usuario Id",
+            "description": "Solo en aplicación asistida por el bibliotecario; si no, anónima."
+          }
+        },
+        "type": "object",
+        "required": [
+          "respuestas"
+        ],
+        "title": "RespuestaCrear"
+      },
       "RespuestaLogin": {
         "properties": {
           "usuario": {
@@ -6285,6 +11766,25 @@
           "token_acceso"
         ],
         "title": "RespuestaLogin"
+      },
+      "RespuestaPregunta": {
+        "properties": {
+          "pregunta_id": {
+            "type": "integer",
+            "title": "Pregunta Id"
+          },
+          "valor": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Valor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "pregunta_id",
+          "valor"
+        ],
+        "title": "RespuestaPregunta"
       },
       "RespuestaSalud": {
         "properties": {
@@ -6325,6 +11825,115 @@
           "base_datos"
         ],
         "title": "RespuestaSalud"
+      },
+      "ResultadoPregunta": {
+        "properties": {
+          "pregunta_id": {
+            "type": "integer",
+            "title": "Pregunta Id"
+          },
+          "texto": {
+            "type": "string",
+            "title": "Texto"
+          },
+          "tipo": {
+            "$ref": "#/components/schemas/TipoPregunta"
+          },
+          "respuestas": {
+            "type": "integer",
+            "title": "Respuestas"
+          },
+          "promedio": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Promedio"
+          },
+          "frecuencias": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "integer"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frecuencias"
+          },
+          "textos": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Textos"
+          }
+        },
+        "type": "object",
+        "required": [
+          "pregunta_id",
+          "texto",
+          "tipo",
+          "respuestas"
+        ],
+        "title": "ResultadoPregunta"
+      },
+      "ResultadosEncuesta": {
+        "properties": {
+          "encuesta_id": {
+            "type": "integer",
+            "title": "Encuesta Id"
+          },
+          "titulo": {
+            "type": "string",
+            "title": "Titulo"
+          },
+          "total_respuestas": {
+            "type": "integer",
+            "title": "Total Respuestas"
+          },
+          "preguntas": {
+            "items": {
+              "$ref": "#/components/schemas/ResultadoPregunta"
+            },
+            "type": "array",
+            "title": "Preguntas"
+          },
+          "extra": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Extra"
+          }
+        },
+        "type": "object",
+        "required": [
+          "encuesta_id",
+          "titulo",
+          "total_respuestas",
+          "preguntas"
+        ],
+        "title": "ResultadosEncuesta"
       },
       "ResumenAsistencia": {
         "properties": {
@@ -6552,6 +12161,29 @@
         ],
         "title": "SolicitudLogin"
       },
+      "TipoActividad": {
+        "type": "string",
+        "enum": [
+          "taller",
+          "promocion_lectura",
+          "sala_infantil",
+          "extension"
+        ],
+        "title": "TipoActividad"
+      },
+      "TipoAtencion": {
+        "type": "string",
+        "enum": [
+          "lectura_asistida",
+          "audiolibro",
+          "braille",
+          "tecnologia_adaptada",
+          "orientacion",
+          "otra"
+        ],
+        "title": "TipoAtencion",
+        "description": "Tipos de atención en la sala Conectando Sentidos (servicios, no condiciones de salud)."
+      },
       "TipoDocumento": {
         "type": "string",
         "enum": [
@@ -6563,6 +12195,24 @@
           "PPT"
         ],
         "title": "TipoDocumento"
+      },
+      "TipoMaterial": {
+        "type": "string",
+        "enum": [
+          "libro",
+          "revista",
+          "otro"
+        ],
+        "title": "TipoMaterial"
+      },
+      "TipoPregunta": {
+        "type": "string",
+        "enum": [
+          "escala_1_5",
+          "opcion_unica",
+          "texto_libre"
+        ],
+        "title": "TipoPregunta"
       },
       "UsuarioCrear": {
         "properties": {

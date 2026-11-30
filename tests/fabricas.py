@@ -135,3 +135,44 @@ def email_de(sesion: Session, perfil: Estudiante | Educador) -> str:
     email = sesion.get(Usuario, perfil.usuario_id).email
     sesion.rollback()  # no deja abierta una transacción de lectura (ver base_datos.py)
     return email
+
+
+# ---------------------------------------------------------------- biblioteca
+
+
+def crear_lector(
+    sesion: Session, *, fecha_nacimiento: date = date(1995, 5, 5), activo: bool = True
+):  # noqa: ANN201
+    from app.modulos.biblioteca.comun import categoria_por_edad
+    from app.modulos.biblioteca.usuarios_biblioteca.modelos import LectorBiblioteca
+
+    n = next(_secuencia)
+    lector = LectorBiblioteca(
+        tipo_documento=TipoDocumento.CC,
+        numero_documento=f"30{n:08d}",
+        nombres=f"Lector{n}",
+        apellidos="Prueba",
+        fecha_nacimiento=fecha_nacimiento,
+        categoria=categoria_por_edad(fecha_nacimiento),
+        nombre_acudiente="Acudiente",
+        telefono_acudiente="3000000000",
+        activo=activo,
+    )
+    sesion.add(lector)
+    sesion.commit()
+    return lector
+
+
+def crear_material(sesion: Session, ejemplares: int = 1, titulo: str | None = None):  # noqa: ANN201
+    """Devuelve (material, [ejemplares])."""
+    from app.modulos.biblioteca.inventario.modelos import Material
+    from app.modulos.biblioteca.inventario.servicio import crear_ejemplares
+
+    material = Material(
+        titulo=titulo or f"Libro {next(_secuencia)}", autor="Autora Prueba", categoria="Novela"
+    )
+    sesion.add(material)
+    sesion.flush()
+    copias = crear_ejemplares(sesion, material.id, ejemplares, ubicacion="Estante 1")
+    sesion.commit()
+    return material, copias

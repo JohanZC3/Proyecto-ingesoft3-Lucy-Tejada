@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block titulo %}Catálogo de la biblioteca{% endblock %}
+{% block contenido %}
+<h1 class="h3">Catálogo de la Biblioteca Pública Ramón Correa Mejía</h1>
+<p class="text-body-secondary">Consulte el material disponible. No necesita iniciar sesión.</p>
+
+<form id="buscador" class="card card-body mb-3" role="search" aria-label="Buscar en el catálogo">
+  <div class="row g-2 align-items-end">
+    <div class="col-12 col-md-5">
+      <label for="q" class="form-label">Título, autor o ISBN</label>
+      <input type="search" id="q" class="form-control" autocomplete="off">
+    </div>
+    <div class="col-12 col-sm-6 col-md-3">
+      <label for="categoria" class="form-label">Categoría</label>
+      <select id="categoria" class="form-select"><option value="">Todas</option></select>
+    </div>
+    <div class="col-12 col-sm-6 col-md-2">
+      <div class="form-check mb-2">
+        <input class="form-check-input" type="checkbox" id="disponibles">
+        <label class="form-check-label" for="disponibles">Solo disponibles</label>
+      </div>
+    </div>
+    <div class="col-12 col-md-2"><button type="submit" class="btn btn-primary w-100">Buscar</button></div>
+  </div>
+</form>
+
+<p id="resumen" role="status" aria-live="polite" class="mb-2"></p>
+<ul id="resultados" class="list-unstyled mb-3"></ul>
+<div id="paginador"></div>
+
+<dialog id="detalle" class="dialogo" aria-labelledby="detalle-titulo">
+  <div id="detalle-contenido"></div>
+  <form method="dialog" class="mt-3"><button class="btn btn-outline-secondary">Cerrar</button></form>
+</dialog>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/biblioteca/catalogo.js') }}"></script>
+{% endblock %}

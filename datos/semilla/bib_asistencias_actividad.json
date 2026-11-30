@@ -1,0 +1,583 @@
+[
+ {
+  "id": 1,
+  "actividad_id": 1,
+  "bib_usuario_id": 25,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 2,
+  "actividad_id": 1,
+  "bib_usuario_id": 33,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 3,
+  "actividad_id": 1,
+  "bib_usuario_id": 21,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 4,
+  "actividad_id": 1,
+  "bib_usuario_id": 6,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 5,
+  "actividad_id": 1,
+  "bib_usuario_id": 2,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 6,
+  "actividad_id": 1,
+  "bib_usuario_id": 24,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 7,
+  "actividad_id": 1,
+  "bib_usuario_id": 51,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 8,
+  "actividad_id": 1,
+  "bib_usuario_id": 31,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 9,
+  "actividad_id": 2,
+  "bib_usuario_id": 23,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 10,
+  "actividad_id": 2,
+  "bib_usuario_id": 45,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 11,
+  "actividad_id": 2,
+  "bib_usuario_id": 42,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 12,
+  "actividad_id": 2,
+  "bib_usuario_id": 11,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 13,
+  "actividad_id": 2,
+  "bib_usuario_id": 35,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 14,
+  "actividad_id": 2,
+  "bib_usuario_id": 34,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 15,
+  "actividad_id": 2,
+  "bib_usuario_id": 18,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 16,
+  "actividad_id": 3,
+  "bib_usuario_id": 11,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 17,
+  "actividad_id": 3,
+  "bib_usuario_id": 23,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 18,
+  "actividad_id": 3,
+  "bib_usuario_id": 48,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 19,
+  "actividad_id": 3,
+  "bib_usuario_id": 29,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 20,
+  "actividad_id": 3,
+  "bib_usuario_id": 38,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 21,
+  "actividad_id": 3,
+  "bib_usuario_id": 21,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 22,
+  "actividad_id": 3,
+  "bib_usuario_id": 9,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 23,
+  "actividad_id": 3,
+  "bib_usuario_id": 10,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 24,
+  "actividad_id": 4,
+  "bib_usuario_id": 21,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 25,
+  "actividad_id": 4,
+  "bib_usuario_id": 38,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 26,
+  "actividad_id": 4,
+  "bib_usuario_id": 12,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 27,
+  "actividad_id": 4,
+  "bib_usuario_id": 18,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 28,
+  "actividad_id": 4,
+  "bib_usuario_id": 56,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 29,
+  "actividad_id": 4,
+  "bib_usuario_id": 54,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 30,
+  "actividad_id": 5,
+  "bib_usuario_id": 17,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 31,
+  "actividad_id": 5,
+  "bib_usuario_id": 2,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 32,
+  "actividad_id": 5,
+  "bib_usuario_id": 34,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 33,
+  "actividad_id": 5,
+  "bib_usuario_id": 52,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 34,
+  "actividad_id": 5,
+  "bib_usuario_id": 39,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 35,
+  "actividad_id": 5,
+  "bib_usuario_id": 30,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 36,
+  "actividad_id": 5,
+  "bib_usuario_id": 15,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 37,
+  "actividad_id": 6,
+  "bib_usuario_id": 23,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 38,
+  "actividad_id": 6,
+  "bib_usuario_id": 3,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 39,
+  "actividad_id": 6,
+  "bib_usuario_id": 36,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 40,
+  "actividad_id": 6,
+  "bib_usuario_id": 16,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 41,
+  "actividad_id": 6,
+  "bib_usuario_id": 45,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 42,
+  "actividad_id": 6,
+  "bib_usuario_id": 39,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 43,
+  "actividad_id": 6,
+  "bib_usuario_id": null,
+  "cantidad": 66,
+  "observacion": "Conteo de público general"
+ },
+ {
+  "id": 44,
+  "actividad_id": 7,
+  "bib_usuario_id": 56,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 45,
+  "actividad_id": 7,
+  "bib_usuario_id": 40,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 46,
+  "actividad_id": 7,
+  "bib_usuario_id": 43,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 47,
+  "actividad_id": 7,
+  "bib_usuario_id": 38,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 48,
+  "actividad_id": 7,
+  "bib_usuario_id": 58,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 49,
+  "actividad_id": 7,
+  "bib_usuario_id": 21,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 50,
+  "actividad_id": 7,
+  "bib_usuario_id": 54,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 51,
+  "actividad_id": 7,
+  "bib_usuario_id": 14,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 52,
+  "actividad_id": 7,
+  "bib_usuario_id": 23,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 53,
+  "actividad_id": 7,
+  "bib_usuario_id": 16,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 54,
+  "actividad_id": 7,
+  "bib_usuario_id": 37,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 55,
+  "actividad_id": 7,
+  "bib_usuario_id": 31,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 56,
+  "actividad_id": 7,
+  "bib_usuario_id": null,
+  "cantidad": 20,
+  "observacion": "Conteo de público general"
+ },
+ {
+  "id": 57,
+  "actividad_id": 8,
+  "bib_usuario_id": 2,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 58,
+  "actividad_id": 8,
+  "bib_usuario_id": 36,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 59,
+  "actividad_id": 8,
+  "bib_usuario_id": 34,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 60,
+  "actividad_id": 8,
+  "bib_usuario_id": 53,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 61,
+  "actividad_id": 8,
+  "bib_usuario_id": 26,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 62,
+  "actividad_id": 8,
+  "bib_usuario_id": 28,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 63,
+  "actividad_id": 8,
+  "bib_usuario_id": 9,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 64,
+  "actividad_id": 8,
+  "bib_usuario_id": 30,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 65,
+  "actividad_id": 8,
+  "bib_usuario_id": 1,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 66,
+  "actividad_id": 8,
+  "bib_usuario_id": 17,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 67,
+  "actividad_id": 8,
+  "bib_usuario_id": null,
+  "cantidad": 80,
+  "observacion": "Conteo de público general"
+ },
+ {
+  "id": 68,
+  "actividad_id": 9,
+  "bib_usuario_id": 45,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 69,
+  "actividad_id": 9,
+  "bib_usuario_id": 14,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 70,
+  "actividad_id": 9,
+  "bib_usuario_id": 49,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 71,
+  "actividad_id": 9,
+  "bib_usuario_id": 38,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 72,
+  "actividad_id": 9,
+  "bib_usuario_id": 43,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 73,
+  "actividad_id": 10,
+  "bib_usuario_id": 12,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 74,
+  "actividad_id": 10,
+  "bib_usuario_id": 33,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 75,
+  "actividad_id": 10,
+  "bib_usuario_id": 20,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 76,
+  "actividad_id": 10,
+  "bib_usuario_id": 17,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 77,
+  "actividad_id": 10,
+  "bib_usuario_id": 34,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 78,
+  "actividad_id": 10,
+  "bib_usuario_id": 6,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 79,
+  "actividad_id": 10,
+  "bib_usuario_id": 56,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 80,
+  "actividad_id": 11,
+  "bib_usuario_id": 30,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 81,
+  "actividad_id": 11,
+  "bib_usuario_id": 4,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 82,
+  "actividad_id": 11,
+  "bib_usuario_id": 47,
+  "cantidad": 1,
+  "observacion": null
+ },
+ {
+  "id": 83,
+  "actividad_id": 11,
+  "bib_usuario_id": 36,
+  "cantidad": 1,
+  "observacion": null
+ }
+]

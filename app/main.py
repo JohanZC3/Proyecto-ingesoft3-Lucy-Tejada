@@ -29,6 +29,13 @@ from app.middleware.cabeceras import (
 from app.modulos.asistencia.rutas import router as router_asistencia
 from app.modulos.auditoria.rutas import router as router_auditoria
 from app.modulos.auth.rutas import router as router_auth
+from app.modulos.biblioteca.actividades.rutas import router as router_bib_actividades
+from app.modulos.biblioteca.catalogo.rutas import router as router_bib_catalogo
+from app.modulos.biblioteca.encuestas.rutas import router as router_bib_encuestas
+from app.modulos.biblioteca.informes.rutas import router as router_bib_informes
+from app.modulos.biblioteca.inventario.rutas import router as router_bib_inventario
+from app.modulos.biblioteca.prestamos.rutas import router as router_bib_prestamos
+from app.modulos.biblioteca.usuarios_biblioteca.rutas import router as router_bib_usuarios
 from app.modulos.educadores.rutas import router as router_educadores
 from app.modulos.estudiantes.rutas import router as router_estudiantes
 from app.modulos.evaluaciones.rutas import router as router_evaluaciones
@@ -106,6 +113,14 @@ ROUTERS_API: list[APIRouter] = [
     router_reportes,
     router_auditoria,
     router_integracion,
+    # Módulo Biblioteca (Release 3.0)
+    router_bib_catalogo,
+    router_bib_usuarios,
+    router_bib_inventario,
+    router_bib_prestamos,
+    router_bib_actividades,
+    router_bib_encuestas,
+    router_bib_informes,
 ]
 
 

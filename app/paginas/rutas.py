@@ -10,21 +10,13 @@ from typing import Annotated, Any
 from fastapi import APIRouter, Depends, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
 
-from app.errores import ErrorNoAutenticado, ErrorNoAutorizado
+from app.errores import ErrorNoAutenticado, ErrorNoAutorizado, ErrorNoEncontrado
 from app.modulos.usuarios.modelos import Rol, Usuario
 from app.paginas.menu import PAGINA_INICIAL_POR_ROL
 from app.paginas.plantillas import plantillas
-from app.seguridad import COOKIE_ACCESO, SesionBD, cargar_usuario
+from app.seguridad import usuario_opcional
 
 router = APIRouter(include_in_schema=False)
-
-
-def usuario_opcional(request: Request, sesion: SesionBD) -> Usuario | None:
-    """Usuario de la cookie de sesión, o None (páginas públicas)."""
-    try:
-        return cargar_usuario(sesion, request.cookies.get(COOKIE_ACCESO))
-    except ErrorNoAutenticado:
-        return None
 
 
 def pagina_para(*roles: Rol, permitir_clave_temporal: bool = False) -> Callable[..., Usuario]:
@@ -52,6 +44,7 @@ UsuarioOpcional = Annotated[Usuario | None, Depends(usuario_opcional)]
 Administrador = Annotated[Usuario, Depends(pagina_para(Rol.administrador))]
 Educador = Annotated[Usuario, Depends(pagina_para(Rol.educador))]
 Estudiante = Annotated[Usuario, Depends(pagina_para(Rol.estudiante))]
+Bibliotecario = Annotated[Usuario, Depends(pagina_para(Rol.bibliotecario))]
 
 
 def render(
@@ -177,3 +170,40 @@ def estudiante_progreso(request: Request, usuario: Estudiante) -> HTMLResponse:
 @router.get("/estudiante/datos", response_class=HTMLResponse)
 def estudiante_datos(request: Request, usuario: Estudiante) -> HTMLResponse:
     return render(request, "estudiante/datos.html", usuario)
+
+
+# ---------------------------------------------------------------- biblioteca (Release 3.0)
+
+
+@router.get("/biblioteca/catalogo", response_class=HTMLResponse)
+def biblioteca_catalogo(request: Request, usuario: UsuarioOpcional) -> HTMLResponse:
+    """Público, sin login (CAR-14)."""
+    return render(request, "biblioteca/catalogo.html", usuario)
+
+
+@router.get("/biblioteca/encuestas/{encuesta_id:int}/responder", response_class=HTMLResponse)
+def biblioteca_encuesta_publica(
+    request: Request, encuesta_id: int, usuario: UsuarioOpcional
+) -> HTMLResponse:
+    """Enlace público y anónimo para responder una encuesta (CAR-19, S-6)."""
+    return render(request, "biblioteca/responder_encuesta.html", usuario, encuesta_id=encuesta_id)
+
+
+PAGINAS_BIBLIOTECA = {
+    "prestamos": "biblioteca/prestamos.html",
+    "lectores": "biblioteca/lectores.html",
+    "inventario": "biblioteca/inventario.html",
+    "actividades": "biblioteca/actividades.html",
+    "referencia": "biblioteca/referencia.html",
+    "encuestas": "biblioteca/encuestas.html",
+    "informes": "biblioteca/informes.html",
+}
+
+
+@router.get("/biblioteca/{pagina}", response_class=HTMLResponse)
+def biblioteca_gestion(request: Request, pagina: str, usuario: Bibliotecario) -> HTMLResponse:
+    """Páginas de gestión de la biblioteca (bibliotecario o administrador)."""
+    plantilla = PAGINAS_BIBLIOTECA.get(pagina)
+    if plantilla is None:
+        raise ErrorNoEncontrado("La página no existe.")
+    return render(request, plantilla, usuario)

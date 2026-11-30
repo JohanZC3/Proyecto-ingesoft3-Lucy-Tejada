@@ -1,0 +1,72 @@
+[
+ {
+  "id": 1,
+  "ejemplar_id": 371,
+  "fecha": "2026-09-11",
+  "motivo": "Material desactualizado",
+  "autorizado_por": 160
+ },
+ {
+  "id": 2,
+  "ejemplar_id": 187,
+  "fecha": "2026-11-21",
+  "motivo": "Material desactualizado",
+  "autorizado_por": 160
+ },
+ {
+  "id": 3,
+  "ejemplar_id": 373,
+  "fecha": "2026-08-14",
+  "motivo": "Páginas faltantes",
+  "autorizado_por": 160
+ },
+ {
+  "id": 4,
+  "ejemplar_id": 188,
+  "fecha": "2026-10-23",
+  "motivo": "Deterioro por humedad",
+  "autorizado_por": 160
+ },
+ {
+  "id": 5,
+  "ejemplar_id": 230,
+  "fecha": "2026-10-19",
+  "motivo": "Deterioro por humedad",
+  "autorizado_por": 160
+ },
+ {
+  "id": 6,
+  "ejemplar_id": 387,
+  "fecha": "2026-09-25",
+  "motivo": "Material desactualizado",
+  "autorizado_por": 160
+ },
+ {
+  "id": 7,
+  "ejemplar_id": 128,
+  "fecha": "2026-08-17",
+  "motivo": "Encuadernación irreparable",
+  "autorizado_por": 160
+ },
+ {
+  "id": 8,
+  "ejemplar_id": 363,
+  "fecha": "2026-07-12",
+  "motivo": "Material desactualizado",
+  "autorizado_por": 160
+ },
+ {
+  "id": 9,
+  "ejemplar_id": 294,
+  "fecha": "2026-09-06",
+  "motivo": "Deterioro por humedad",
+  "autorizado_por": 160
+ },
+ {
+  "id": 10,
+  "ejemplar_id": 69,
+  "fecha": "2026-10-03",
+  "motivo": "Extraviado por el usuario",
+  "autorizado_por": 160
+ }
+]

@@ -156,6 +156,14 @@ def autenticar_permitiendo_cambio_clave(
     return usuario
 
 
+def usuario_opcional(request: Request, sesion: SesionBD) -> Usuario | None:
+    """Usuario de la cookie de sesión, o None (páginas y endpoints públicos)."""
+    try:
+        return cargar_usuario(sesion, request.cookies.get(COOKIE_ACCESO))
+    except ErrorNoAutenticado:
+        return None
+
+
 def autenticar(
     usuario: Annotated[Usuario, Depends(autenticar_permitiendo_cambio_clave)],
 ) -> Usuario:
@@ -179,3 +187,5 @@ def autorizar(*roles: Rol):  # noqa: ANN201 - devuelve una dependencia de FastAP
 
 UsuarioActual = Annotated[Usuario, Depends(autenticar)]
 SoloAdministrador = Annotated[Usuario, Depends(autorizar(Rol.administrador))]
+# Personal de la Biblioteca (supuesto S-1). El administrador también pasa.
+Bibliotecario = Annotated[Usuario, Depends(autorizar(Rol.bibliotecario))]

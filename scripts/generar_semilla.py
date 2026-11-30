@@ -8,6 +8,10 @@ Cuentas de demostración (dominio reservado .test):
     educador1..8@lucytejada.test        Educador2026
     estudiante001..149@lucytejada.test  Estudiante2026
     estudiante150@lucytejada.test       Temporal2026  (debe cambiar la clave: demo CAR-03)
+    bibliotecario@lucytejada.test       Biblioteca2026
+
+Release 3.0 (biblioteca): 60 lectores, ~300 materiales, ~400 ejemplares, préstamos,
+donaciones, descartes, 15 actividades, atenciones en sala, referencia y 1 encuesta.
 
 Uso:  python scripts/generar_semilla.py   (luego: python scripts/reiniciar_bd.py)
 """
@@ -22,6 +26,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 import bcrypt  # noqa: E402
+
+from scripts.semilla_biblioteca import TABLAS_BIBLIOTECA, generar_biblioteca  # noqa: E402
 
 DESTINO = RAIZ / "datos" / "semilla"
 DOMINIO = "lucytejada.test"
@@ -174,7 +180,8 @@ def hash_clave(clave: str) -> str:
 
 def generar() -> dict[str, list[dict]]:
     hashes = {
-        c: hash_clave(c) for c in ("Admin2026", "Educador2026", "Estudiante2026", "Temporal2026")
+        c: hash_clave(c)
+        for c in ("Admin2026", "Educador2026", "Estudiante2026", "Temporal2026", "Biblioteca2026")
     }
     datos: dict[str, list[dict]] = {
         k: []
@@ -191,6 +198,7 @@ def generar() -> dict[str, list[dict]]:
             "sesiones_clase",
             "asistencias",
             "evaluaciones",
+            *TABLAS_BIBLIOTECA,
         )
     }
 
@@ -431,6 +439,7 @@ def generar() -> dict[str, list[dict]]:
                     "fecha": iso(date(2026, 9 if numero == 1 else 11, 15)),
                 }
             )
+    generar_biblioteca(datos, usuario, azar, HOY)
     return datos
 
 

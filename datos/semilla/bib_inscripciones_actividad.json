@@ -1,0 +1,607 @@
+[
+ {
+  "id": 1,
+  "actividad_id": 1,
+  "bib_usuario_id": 25
+ },
+ {
+  "id": 2,
+  "actividad_id": 1,
+  "bib_usuario_id": 33
+ },
+ {
+  "id": 3,
+  "actividad_id": 1,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 4,
+  "actividad_id": 1,
+  "bib_usuario_id": 6
+ },
+ {
+  "id": 5,
+  "actividad_id": 1,
+  "bib_usuario_id": 2
+ },
+ {
+  "id": 6,
+  "actividad_id": 1,
+  "bib_usuario_id": 24
+ },
+ {
+  "id": 7,
+  "actividad_id": 1,
+  "bib_usuario_id": 51
+ },
+ {
+  "id": 8,
+  "actividad_id": 1,
+  "bib_usuario_id": 31
+ },
+ {
+  "id": 9,
+  "actividad_id": 2,
+  "bib_usuario_id": 23
+ },
+ {
+  "id": 10,
+  "actividad_id": 2,
+  "bib_usuario_id": 45
+ },
+ {
+  "id": 11,
+  "actividad_id": 2,
+  "bib_usuario_id": 42
+ },
+ {
+  "id": 12,
+  "actividad_id": 2,
+  "bib_usuario_id": 11
+ },
+ {
+  "id": 13,
+  "actividad_id": 2,
+  "bib_usuario_id": 35
+ },
+ {
+  "id": 14,
+  "actividad_id": 2,
+  "bib_usuario_id": 34
+ },
+ {
+  "id": 15,
+  "actividad_id": 2,
+  "bib_usuario_id": 18
+ },
+ {
+  "id": 16,
+  "actividad_id": 3,
+  "bib_usuario_id": 11
+ },
+ {
+  "id": 17,
+  "actividad_id": 3,
+  "bib_usuario_id": 23
+ },
+ {
+  "id": 18,
+  "actividad_id": 3,
+  "bib_usuario_id": 48
+ },
+ {
+  "id": 19,
+  "actividad_id": 3,
+  "bib_usuario_id": 29
+ },
+ {
+  "id": 20,
+  "actividad_id": 3,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 21,
+  "actividad_id": 3,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 22,
+  "actividad_id": 3,
+  "bib_usuario_id": 9
+ },
+ {
+  "id": 23,
+  "actividad_id": 3,
+  "bib_usuario_id": 10
+ },
+ {
+  "id": 24,
+  "actividad_id": 3,
+  "bib_usuario_id": 33
+ },
+ {
+  "id": 25,
+  "actividad_id": 3,
+  "bib_usuario_id": 59
+ },
+ {
+  "id": 26,
+  "actividad_id": 4,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 27,
+  "actividad_id": 4,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 28,
+  "actividad_id": 4,
+  "bib_usuario_id": 12
+ },
+ {
+  "id": 29,
+  "actividad_id": 4,
+  "bib_usuario_id": 18
+ },
+ {
+  "id": 30,
+  "actividad_id": 4,
+  "bib_usuario_id": 56
+ },
+ {
+  "id": 31,
+  "actividad_id": 4,
+  "bib_usuario_id": 54
+ },
+ {
+  "id": 32,
+  "actividad_id": 5,
+  "bib_usuario_id": 17
+ },
+ {
+  "id": 33,
+  "actividad_id": 5,
+  "bib_usuario_id": 2
+ },
+ {
+  "id": 34,
+  "actividad_id": 5,
+  "bib_usuario_id": 34
+ },
+ {
+  "id": 35,
+  "actividad_id": 5,
+  "bib_usuario_id": 52
+ },
+ {
+  "id": 36,
+  "actividad_id": 5,
+  "bib_usuario_id": 39
+ },
+ {
+  "id": 37,
+  "actividad_id": 5,
+  "bib_usuario_id": 30
+ },
+ {
+  "id": 38,
+  "actividad_id": 5,
+  "bib_usuario_id": 15
+ },
+ {
+  "id": 39,
+  "actividad_id": 5,
+  "bib_usuario_id": 51
+ },
+ {
+  "id": 40,
+  "actividad_id": 5,
+  "bib_usuario_id": 1
+ },
+ {
+  "id": 41,
+  "actividad_id": 6,
+  "bib_usuario_id": 23
+ },
+ {
+  "id": 42,
+  "actividad_id": 6,
+  "bib_usuario_id": 3
+ },
+ {
+  "id": 43,
+  "actividad_id": 6,
+  "bib_usuario_id": 36
+ },
+ {
+  "id": 44,
+  "actividad_id": 6,
+  "bib_usuario_id": 16
+ },
+ {
+  "id": 45,
+  "actividad_id": 6,
+  "bib_usuario_id": 45
+ },
+ {
+  "id": 46,
+  "actividad_id": 6,
+  "bib_usuario_id": 39
+ },
+ {
+  "id": 47,
+  "actividad_id": 6,
+  "bib_usuario_id": 59
+ },
+ {
+  "id": 48,
+  "actividad_id": 7,
+  "bib_usuario_id": 56
+ },
+ {
+  "id": 49,
+  "actividad_id": 7,
+  "bib_usuario_id": 40
+ },
+ {
+  "id": 50,
+  "actividad_id": 7,
+  "bib_usuario_id": 43
+ },
+ {
+  "id": 51,
+  "actividad_id": 7,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 52,
+  "actividad_id": 7,
+  "bib_usuario_id": 58
+ },
+ {
+  "id": 53,
+  "actividad_id": 7,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 54,
+  "actividad_id": 7,
+  "bib_usuario_id": 54
+ },
+ {
+  "id": 55,
+  "actividad_id": 7,
+  "bib_usuario_id": 14
+ },
+ {
+  "id": 56,
+  "actividad_id": 7,
+  "bib_usuario_id": 23
+ },
+ {
+  "id": 57,
+  "actividad_id": 7,
+  "bib_usuario_id": 16
+ },
+ {
+  "id": 58,
+  "actividad_id": 7,
+  "bib_usuario_id": 37
+ },
+ {
+  "id": 59,
+  "actividad_id": 7,
+  "bib_usuario_id": 31
+ },
+ {
+  "id": 60,
+  "actividad_id": 8,
+  "bib_usuario_id": 2
+ },
+ {
+  "id": 61,
+  "actividad_id": 8,
+  "bib_usuario_id": 36
+ },
+ {
+  "id": 62,
+  "actividad_id": 8,
+  "bib_usuario_id": 34
+ },
+ {
+  "id": 63,
+  "actividad_id": 8,
+  "bib_usuario_id": 53
+ },
+ {
+  "id": 64,
+  "actividad_id": 8,
+  "bib_usuario_id": 26
+ },
+ {
+  "id": 65,
+  "actividad_id": 8,
+  "bib_usuario_id": 28
+ },
+ {
+  "id": 66,
+  "actividad_id": 8,
+  "bib_usuario_id": 9
+ },
+ {
+  "id": 67,
+  "actividad_id": 8,
+  "bib_usuario_id": 30
+ },
+ {
+  "id": 68,
+  "actividad_id": 8,
+  "bib_usuario_id": 1
+ },
+ {
+  "id": 69,
+  "actividad_id": 8,
+  "bib_usuario_id": 17
+ },
+ {
+  "id": 70,
+  "actividad_id": 9,
+  "bib_usuario_id": 45
+ },
+ {
+  "id": 71,
+  "actividad_id": 9,
+  "bib_usuario_id": 14
+ },
+ {
+  "id": 72,
+  "actividad_id": 9,
+  "bib_usuario_id": 49
+ },
+ {
+  "id": 73,
+  "actividad_id": 9,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 74,
+  "actividad_id": 9,
+  "bib_usuario_id": 43
+ },
+ {
+  "id": 75,
+  "actividad_id": 9,
+  "bib_usuario_id": 3
+ },
+ {
+  "id": 76,
+  "actividad_id": 9,
+  "bib_usuario_id": 42
+ },
+ {
+  "id": 77,
+  "actividad_id": 10,
+  "bib_usuario_id": 12
+ },
+ {
+  "id": 78,
+  "actividad_id": 10,
+  "bib_usuario_id": 33
+ },
+ {
+  "id": 79,
+  "actividad_id": 10,
+  "bib_usuario_id": 20
+ },
+ {
+  "id": 80,
+  "actividad_id": 10,
+  "bib_usuario_id": 17
+ },
+ {
+  "id": 81,
+  "actividad_id": 10,
+  "bib_usuario_id": 34
+ },
+ {
+  "id": 82,
+  "actividad_id": 10,
+  "bib_usuario_id": 6
+ },
+ {
+  "id": 83,
+  "actividad_id": 10,
+  "bib_usuario_id": 56
+ },
+ {
+  "id": 84,
+  "actividad_id": 10,
+  "bib_usuario_id": 22
+ },
+ {
+  "id": 85,
+  "actividad_id": 10,
+  "bib_usuario_id": 3
+ },
+ {
+  "id": 86,
+  "actividad_id": 11,
+  "bib_usuario_id": 30
+ },
+ {
+  "id": 87,
+  "actividad_id": 11,
+  "bib_usuario_id": 4
+ },
+ {
+  "id": 88,
+  "actividad_id": 11,
+  "bib_usuario_id": 47
+ },
+ {
+  "id": 89,
+  "actividad_id": 11,
+  "bib_usuario_id": 36
+ },
+ {
+  "id": 90,
+  "actividad_id": 11,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 91,
+  "actividad_id": 11,
+  "bib_usuario_id": 40
+ },
+ {
+  "id": 92,
+  "actividad_id": 11,
+  "bib_usuario_id": 49
+ },
+ {
+  "id": 93,
+  "actividad_id": 12,
+  "bib_usuario_id": 43
+ },
+ {
+  "id": 94,
+  "actividad_id": 12,
+  "bib_usuario_id": 41
+ },
+ {
+  "id": 95,
+  "actividad_id": 12,
+  "bib_usuario_id": 16
+ },
+ {
+  "id": 96,
+  "actividad_id": 12,
+  "bib_usuario_id": 37
+ },
+ {
+  "id": 97,
+  "actividad_id": 12,
+  "bib_usuario_id": 54
+ },
+ {
+  "id": 98,
+  "actividad_id": 12,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 99,
+  "actividad_id": 12,
+  "bib_usuario_id": 20
+ },
+ {
+  "id": 100,
+  "actividad_id": 12,
+  "bib_usuario_id": 9
+ },
+ {
+  "id": 101,
+  "actividad_id": 12,
+  "bib_usuario_id": 30
+ },
+ {
+  "id": 102,
+  "actividad_id": 13,
+  "bib_usuario_id": 4
+ },
+ {
+  "id": 103,
+  "actividad_id": 13,
+  "bib_usuario_id": 19
+ },
+ {
+  "id": 104,
+  "actividad_id": 13,
+  "bib_usuario_id": 21
+ },
+ {
+  "id": 105,
+  "actividad_id": 13,
+  "bib_usuario_id": 14
+ },
+ {
+  "id": 106,
+  "actividad_id": 13,
+  "bib_usuario_id": 47
+ },
+ {
+  "id": 107,
+  "actividad_id": 13,
+  "bib_usuario_id": 5
+ },
+ {
+  "id": 108,
+  "actividad_id": 13,
+  "bib_usuario_id": 17
+ },
+ {
+  "id": 109,
+  "actividad_id": 13,
+  "bib_usuario_id": 54
+ },
+ {
+  "id": 110,
+  "actividad_id": 14,
+  "bib_usuario_id": 2
+ },
+ {
+  "id": 111,
+  "actividad_id": 14,
+  "bib_usuario_id": 41
+ },
+ {
+  "id": 112,
+  "actividad_id": 14,
+  "bib_usuario_id": 47
+ },
+ {
+  "id": 113,
+  "actividad_id": 14,
+  "bib_usuario_id": 32
+ },
+ {
+  "id": 114,
+  "actividad_id": 14,
+  "bib_usuario_id": 38
+ },
+ {
+  "id": 115,
+  "actividad_id": 15,
+  "bib_usuario_id": 39
+ },
+ {
+  "id": 116,
+  "actividad_id": 15,
+  "bib_usuario_id": 51
+ },
+ {
+  "id": 117,
+  "actividad_id": 15,
+  "bib_usuario_id": 8
+ },
+ {
+  "id": 118,
+  "actividad_id": 15,
+  "bib_usuario_id": 26
+ },
+ {
+  "id": 119,
+  "actividad_id": 15,
+  "bib_usuario_id": 4
+ },
+ {
+  "id": 120,
+  "actividad_id": 15,
+  "bib_usuario_id": 24
+ },
+ {
+  "id": 121,
+  "actividad_id": 15,
+  "bib_usuario_id": 31
+ }
+]

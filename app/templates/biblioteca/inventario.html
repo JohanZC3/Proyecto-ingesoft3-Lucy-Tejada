@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block titulo %}Inventario{% endblock %}
+{% block contenido %}
+<h1 class="h3">Inventario bibliográfico</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<ul class="nav nav-tabs" role="tablist">
+  <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-materiales" data-bs-toggle="tab"
+    data-bs-target="#panel-materiales" type="button" role="tab" aria-controls="panel-materiales" aria-selected="true">Materiales</button></li>
+  <li class="nav-item" role="presentation"><button class="nav-link" id="tab-ingreso" data-bs-toggle="tab"
+    data-bs-target="#panel-ingreso" type="button" role="tab" aria-controls="panel-ingreso" aria-selected="false">Ingresar material</button></li>
+  <li class="nav-item" role="presentation"><button class="nav-link" id="tab-donaciones" data-bs-toggle="tab"
+    data-bs-target="#panel-donaciones" type="button" role="tab" aria-controls="panel-donaciones" aria-selected="false">Donaciones</button></li>
+</ul>
+<div class="tab-content border border-top-0 rounded-bottom p-3 mb-4">
+  <section class="tab-pane fade show active" id="panel-materiales" role="tabpanel" aria-labelledby="tab-materiales">
+    <form id="buscador" class="row g-2 align-items-end mb-3" role="search">
+      <div class="col-8 col-md-6"><label class="form-label" for="buscar">Título, autor o ISBN</label>
+        <input type="search" id="buscar" class="form-control"></div>
+      <div class="col-4 col-md-2"><button type="submit" class="btn btn-outline-primary w-100">Buscar</button></div>
+    </form>
+    <div class="table-responsive"><table class="table table-sm table-striped align-middle">
+      <caption class="visually-hidden">Materiales</caption>
+      <thead><tr><th scope="col">Título</th><th scope="col">Autor</th><th scope="col">Categoría</th>
+        <th scope="col">Clasificación</th><th scope="col">Ejemplares</th><th scope="col">Disponibles</th><th scope="col">Acciones</th></tr></thead>
+      <tbody id="tabla"></tbody></table></div>
+    <div id="paginador"></div>
+  </section>
+
+  <section class="tab-pane fade" id="panel-ingreso" role="tabpanel" aria-labelledby="tab-ingreso">
+    <form id="form-material" novalidate>
+      <div class="row g-3">
+        <div class="col-12 col-md-6"><label class="form-label" for="m-titulo">Título *</label>
+          <input class="form-control" id="m-titulo" name="titulo" required></div>
+        <div class="col-12 col-md-6"><label class="form-label" for="m-autor">Autor</label>
+          <input class="form-control" id="m-autor" name="autor"></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="m-isbn">ISBN</label>
+          <input class="form-control" id="m-isbn" name="isbn"></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="m-editorial">Editorial</label>
+          <input class="form-control" id="m-editorial" name="editorial"></div>
+        <div class="col-6 col-md-2"><label class="form-label" for="m-anio">Año</label>
+          <input class="form-control" type="number" id="m-anio" name="anio" min="1400" max="2100"></div>
+        <div class="col-6 col-md-2"><label class="form-label" for="m-tipo">Tipo</label>
+          <select class="form-select" id="m-tipo" name="tipo"><option value="libro">Libro</option>
+            <option value="revista">Revista</option><option value="otro">Otro</option></select></div>
+        <div class="col-6 col-md-2"><label class="form-label" for="m-clasificacion">Clasificación</label>
+          <input class="form-control" id="m-clasificacion" name="clasificacion" placeholder="Dewey"></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="m-categoria">Categoría *</label>
+          <input class="form-control" id="m-categoria" name="categoria" list="lista-categorias" required>
+          <datalist id="lista-categorias"></datalist></div>
+        <div class="col-6 col-md-2"><label class="form-label" for="m-ejemplares">Ejemplares *</label>
+          <input class="form-control" type="number" id="m-ejemplares" name="ejemplares" min="0" max="50" value="1"></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="m-ubicacion">Ubicación</label>
+          <input class="form-control" id="m-ubicacion" name="ubicacion" placeholder="Estante 4B"></div>
+        <div class="col-12"><label class="form-label" for="m-descripcion">Descripción</label>
+          <textarea class="form-control" id="m-descripcion" name="descripcion" rows="2"></textarea></div>
+      </div>
+      <button type="submit" class="btn btn-primary mt-3">Ingresar material</button>
+    </form>
+  </section>
+
+  <section class="tab-pane fade" id="panel-donaciones" role="tabpanel" aria-labelledby="tab-donaciones">
+    <form id="form-donacion" class="mb-4" novalidate>
+      <div class="row g-2">
+        <div class="col-12 col-md-5"><label class="form-label" for="d-donante">Donante *</label>
+          <input class="form-control" id="d-donante" required></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="d-fecha">Fecha</label>
+          <input class="form-control" type="date" id="d-fecha"></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="d-observaciones">Observaciones</label>
+          <input class="form-control" id="d-observaciones"></div>
+      </div>
+      <h2 class="h6 mt-3">Material donado</h2>
+      <div class="table-responsive"><table class="table table-sm align-middle">
+        <caption class="visually-hidden">Ítems de la donación</caption>
+        <thead><tr><th scope="col">Título</th><th scope="col">Autor</th><th scope="col">Categoría</th>
+          <th scope="col">Cantidad</th><th scope="col"><span class="visually-hidden">Quitar</span></th></tr></thead>
+        <tbody id="items-donacion"></tbody></table></div>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="agregar-item">Agregar título nuevo</button>
+      <span class="small text-body-secondary ms-2">o use «Donar ejemplares» en un material existente (pestaña Materiales).</span>
+      <div class="mt-3"><button type="submit" class="btn btn-primary">Registrar donación</button></div>
+    </form>
+    <h2 class="h6">Donaciones registradas</h2>
+    <ul id="lista-donaciones" class="list-group small"></ul>
+  </section>
+</div>
+
+<dialog id="dialogo-material" class="dialogo" aria-labelledby="titulo-material">
+  <h2 class="h5" id="titulo-material"></h2>
+  <p id="info-material" class="small"></p>
+  <div class="table-responsive"><table class="table table-sm align-middle">
+    <caption class="visually-hidden">Ejemplares</caption>
+    <thead><tr><th scope="col">Código</th><th scope="col">Estado</th><th scope="col">Origen</th>
+      <th scope="col">Ubicación</th><th scope="col">Acciones</th></tr></thead>
+    <tbody id="tabla-ejemplares"></tbody></table></div>
+  <form id="form-ejemplares" class="row g-2 align-items-end">
+    <div class="col-4"><label class="form-label" for="e-cantidad">Nuevos ejemplares</label>
+      <input class="form-control" type="number" id="e-cantidad" min="1" max="50" value="1"></div>
+    <div class="col-5"><label class="form-label" for="e-ubicacion">Ubicación</label>
+      <input class="form-control" id="e-ubicacion"></div>
+    <div class="col-3"><button class="btn btn-outline-primary w-100" type="submit">Agregar</button></div>
+  </form>
+  <form method="dialog" class="mt-3"><button class="btn btn-outline-secondary">Cerrar</button></form>
+</dialog>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/biblioteca/inventario.js') }}"></script>
+{% endblock %}

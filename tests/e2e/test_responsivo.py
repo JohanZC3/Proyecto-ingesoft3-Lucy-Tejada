@@ -1,4 +1,4 @@
-"""E2E CAR-12: ninguna pantalla se desborda horizontalmente a 360, 768 y 1280 px.
+"""E2E CAR-12: ninguna pantalla (25) se desborda horizontalmente a 360, 768 y 1280 px.
 
 Las tablas anchas pueden desplazarse dentro de su contenedor (.table-responsive),
 pero la página como tal nunca debe obligar a desplazarse a los lados.
@@ -11,7 +11,16 @@ pytestmark = pytest.mark.e2e
 
 ANCHOS = (360, 768, 1280)
 PAGINAS = {
-    None: ["/", "/login", "/estado"],
+    None: ["/", "/login", "/estado", "/biblioteca/catalogo", "/biblioteca/encuestas/1/responder"],
+    ("bibliotecario@lucytejada.test", "Biblioteca2026"): [
+        "/biblioteca/prestamos",
+        "/biblioteca/lectores",
+        "/biblioteca/inventario",
+        "/biblioteca/actividades",
+        "/biblioteca/referencia",
+        "/biblioteca/encuestas",
+        "/biblioteca/informes",
+    ],
     ("admin@lucytejada.test", "Admin2026"): [
         "/admin/dashboard",
         "/admin/estudiantes",

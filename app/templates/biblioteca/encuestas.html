@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block titulo %}Encuestas{% endblock %}
+{% block contenido %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+  <h1 class="h3 mb-0">Encuestas de satisfacción</h1>
+  <button class="btn btn-primary" type="button" id="nueva">Crear encuesta</button>
+</div>
+<div id="mensaje" aria-live="polite"></div>
+
+<section id="seccion-constructor" class="card mb-4" hidden aria-labelledby="titulo-constructor">
+  <div class="card-body">
+    <h2 class="h5" id="titulo-constructor">Nueva encuesta</h2>
+    <form id="constructor" novalidate>
+      <div class="row g-2 mb-3">
+        <div class="col-12 col-md-6"><label class="form-label" for="e-titulo">Título *</label>
+          <input class="form-control" id="e-titulo" required></div>
+        <div class="col-12 col-md-6"><label class="form-label" for="e-descripcion">Descripción</label>
+          <input class="form-control" id="e-descripcion"></div>
+      </div>
+      <ol id="preguntas" class="list-unstyled"></ol>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="agregar-pregunta">Agregar pregunta</button>
+      <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar encuesta</button>
+        <button type="button" class="btn btn-outline-secondary" id="cancelar">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<div class="table-responsive">
+  <table class="table table-striped align-middle">
+    <caption class="visually-hidden">Encuestas</caption>
+    <thead><tr><th scope="col">Encuesta</th><th scope="col">Respuestas</th><th scope="col">Estado</th>
+      <th scope="col">Enlace público</th><th scope="col">Acciones</th></tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</div>
+
+<section id="seccion-resultados" class="mt-4" hidden aria-labelledby="titulo-resultados">
+  <h2 class="h5" id="titulo-resultados"></h2>
+  <div id="resultados" class="row g-3"></div>
+</section>
+
+<dialog id="dialogo-aplicar" class="dialogo" aria-labelledby="titulo-aplicar">
+  <h2 class="h5" id="titulo-aplicar">Aplicar encuesta (asistida)</h2>
+  <div id="selector-encuestado" class="mb-3"></div>
+  <form id="form-aplicar" novalidate></form>
+  <form method="dialog" class="mt-3"><button class="btn btn-outline-secondary">Cerrar</button></form>
+</dialog>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/biblioteca/encuestas.js') }}"></script>
+{% endblock %}

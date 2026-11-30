@@ -93,3 +93,14 @@ progress {
 .table-responsive {
   position: relative;
 }
+
+/* Ventanas de detalle (<dialog> nativo: accesible por teclado y con Esc). */
+.dialogo {
+  width: min(42rem, calc(100vw - 2rem));
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+.dialogo::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}

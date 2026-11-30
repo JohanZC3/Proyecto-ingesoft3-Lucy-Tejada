@@ -38,6 +38,22 @@ ORDEN_CARGA: list[str] = [
     "sesiones_clase",
     "asistencias",
     "evaluaciones",
+    # Biblioteca (Release 3.0)
+    "bib_usuarios",
+    "bib_materiales",
+    "bib_donaciones",
+    "bib_ejemplares",
+    "bib_descartes",
+    "bib_prestamos",
+    "bib_atenciones_sala",
+    "bib_consultas_referencia",
+    "bib_actividades",
+    "bib_inscripciones_actividad",
+    "bib_asistencias_actividad",
+    "bib_encuestas",
+    "bib_encuesta_preguntas",
+    "bib_encuesta_respuestas",
+    "bib_respuesta_detalle",
 ]
 
 

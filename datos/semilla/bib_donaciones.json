@@ -1,0 +1,20 @@
+[
+ {
+  "id": 1,
+  "donante": "Fundación Leer es Volar",
+  "fecha": "2026-08-02",
+  "observaciones": "Donación de libros en buen estado"
+ },
+ {
+  "id": 2,
+  "donante": "Comfamiliar Risaralda",
+  "fecha": "2026-09-11",
+  "observaciones": "Donación de libros en buen estado"
+ },
+ {
+  "id": 3,
+  "donante": "Familia Botero Arango",
+  "fecha": "2026-10-31",
+  "observaciones": "Donación de libros en buen estado"
+ }
+]
