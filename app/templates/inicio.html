@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<section class="py-3">
+  <h1 class="h2">Plataforma de Gestión del Centro Cultural Lucy Tejada</h1>
+  <p class="lead">
+    Gestión de estudiantes, educadores y programas formativos, y módulo de la
+    Biblioteca Pública Ramón Correa Mejía.
+  </p>
+  {% if panel %}
+    <a class="btn btn-primary" href="{{ panel }}">Ir a mi panel</a>
+  {% else %}
+    <a class="btn btn-primary" href="/login">Ingresar</a>
+  {% endif %}
+</section>
+
+<div class="row g-3">
+  <div class="col-12 col-md-6 col-lg-4">
+    <article class="card h-100">
+      <div class="card-body">
+        <h2 class="h5 card-title">Formación artística</h2>
+        <p class="card-text">Danza, música, teatro y artes plásticas: inscripciones, horarios, asistencia y progreso.</p>
+      </div>
+    </article>
+  </div>
+  <div class="col-12 col-md-6 col-lg-4">
+    <article class="card h-100">
+      <div class="card-body">
+        <h2 class="h5 card-title">Biblioteca</h2>
+        <p class="card-text">Catálogo, préstamos, actividades de promoción de lectura y la sala Conectando Sentidos.</p>
+      </div>
+    </article>
+  </div>
+  <div class="col-12 col-md-12 col-lg-4">
+    <article class="card h-100">
+      <div class="card-body">
+        <h2 class="h5 card-title">Información para decidir</h2>
+        <p class="card-text">Reportes exportables y tableros con indicadores en tiempo real.</p>
+      </div>
+    </article>
+  </div>
+</div>
+{% endblock %}

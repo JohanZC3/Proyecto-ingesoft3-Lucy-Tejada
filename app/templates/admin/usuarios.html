@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block titulo %}Cuentas{% endblock %}
+{% block contenido %}
+<h1 class="h3">Cuentas de usuario</h1>
+<p class="text-body-secondary">
+  Las cuentas de estudiantes y educadores se crean al registrarlos. Aquí se crean cuentas del personal
+  (administración y biblioteca) y se pueden generar claves temporales nuevas.
+</p>
+<div id="mensaje" aria-live="polite"></div>
+
+<form id="form-usuario" class="card card-body mb-4" novalidate>
+  <h2 class="h5">Nueva cuenta de personal</h2>
+  <div class="row g-2 align-items-end">
+    <div class="col-12 col-md-5"><label class="form-label" for="u-email">Correo electrónico *</label>
+      <input class="form-control" type="email" id="u-email" name="email" required></div>
+    <div class="col-8 col-md-4"><label class="form-label" for="u-rol">Rol *</label>
+      <select class="form-select" id="u-rol" name="rol">
+        <option value="administrador">Administrador</option><option value="bibliotecario">Bibliotecario</option>
+      </select></div>
+    <div class="col-4 col-md-3"><button type="submit" class="btn btn-primary w-100">Crear</button></div>
+  </div>
+</form>
+
+<form id="filtros" class="row g-2 align-items-end mb-3">
+  <div class="col-8 col-md-4"><label class="form-label" for="filtro-rol">Rol</label>
+    <select class="form-select" id="filtro-rol"><option value="">Todos</option>
+      <option value="estudiante">Estudiante</option><option value="educador">Educador</option>
+      <option value="administrador">Administrador</option><option value="bibliotecario">Bibliotecario</option></select></div>
+</form>
+<div class="table-responsive">
+  <table class="table table-striped align-middle">
+    <caption class="visually-hidden">Cuentas de usuario</caption>
+    <thead><tr><th scope="col">Correo</th><th scope="col">Rol</th><th scope="col">Estado</th>
+      <th scope="col">Último ingreso</th><th scope="col">Acciones</th></tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</div>
+<div id="paginador"></div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/usuarios.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Inicio{% endblock %} · Centro Cultural Lucy Tejada</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='vendor/bootstrap/bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', path='css/estilos.css') }}">
+  {% block estilos %}{% endblock %}
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-lucy" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="/">Centro Cultural Lucy Tejada</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu-principal" aria-controls="menu-principal"
+                aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav me-auto">
+            {% for item in menu_para(usuario) %}
+              {% if item.hijos %}
+                {% set activo = request.url.path in item.hijos | map(attribute="url") | list %}
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle{% if activo %} active{% endif %}" href="#" role="button"
+                     data-bs-toggle="dropdown" aria-expanded="false">{{ item.texto }}</a>
+                  <ul class="dropdown-menu">
+                    {% for hijo in item.hijos %}
+                      <li><a class="dropdown-item{% if request.url.path == hijo.url %} active{% endif %}" href="{{ hijo.url }}"
+                             {% if request.url.path == hijo.url %}aria-current="page"{% endif %}>{{ hijo.texto }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </li>
+              {% else %}
+                {% set activo = request.url.path == item.url %}
+                <li class="nav-item">
+                  <a class="nav-link{% if activo %} active{% endif %}" href="{{ item.url }}"
+                     {% if activo %}aria-current="page"{% endif %}>{{ item.texto }}</a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+          {% if usuario %}
+            <div class="d-flex flex-wrap align-items-center gap-2 py-2 py-lg-0">
+              <span class="navbar-text small">{{ usuario.email }} · {{ usuario.rol }}</span>
+              <button type="button" id="cerrar-sesion" class="btn btn-outline-light btn-sm">Cerrar sesión</button>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" class="container py-4 flex-grow-1" tabindex="-1">
+    {% block contenido %}{% endblock %}
+  </main>
+
+  <footer class="border-top py-3 bg-light">
+    <div class="container small text-body-secondary d-flex flex-wrap justify-content-between gap-2">
+      <span>Centro Cultural Lucy Tejada · Biblioteca Pública Ramón Correa Mejía · Pereira</span>
+      <span>Versión {{ version }}{% if entorno != "produccion" %} · entorno {{ entorno }}{% endif %}</span>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', path='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
+  {% if usuario %}<script type="module" src="{{ url_for('static', path='js/sesion.js') }}"></script>{% endif %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>

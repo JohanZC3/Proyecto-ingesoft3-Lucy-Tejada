@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block titulo %}Ingresar{% endblock %}
+{% block contenido %}
+<div class="row justify-content-center">
+  <div class="col-12 col-sm-10 col-md-7 col-lg-5">
+    <h1 class="h3 mb-3">Ingresar a la plataforma</h1>
+    <div id="mensaje" aria-live="polite"></div>
+    <form id="form-login" class="card card-body" novalidate>
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo electrónico</label>
+        <input type="email" class="form-control" id="email" name="email" autocomplete="username" required>
+      </div>
+      <div class="mb-3">
+        <label for="clave" class="form-label">Clave</label>
+        <input type="password" class="form-control" id="clave" name="clave" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+    </form>
+    <p class="small text-body-secondary mt-3">
+      Si es su primer ingreso, use la clave temporal que le entregó la administración;
+      el sistema le pedirá cambiarla. Si olvidó su clave, solicite a la administración que la restablezca.
+    </p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/login.js') }}"></script>
+{% endblock %}

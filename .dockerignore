@@ -1,0 +1,13 @@
+.venv
+venv
+.env
+.git
+.github
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+datos/*.db*
+datos/respaldos
+tests
+docs

@@ -1,0 +1,6769 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Plataforma de Gestión — Centro Cultural Lucy Tejada",
+    "description": "API REST del Centro Cultural Lucy Tejada y del módulo de la Biblioteca Pública Ramón Correa Mejía. Errores con formato `{ error: { codigo, mensaje, detalles? } }`.",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/v1/salud": {
+      "get": {
+        "tags": [
+          "sistema"
+        ],
+        "summary": "Estado de la plataforma",
+        "description": "Indica si la API está activa y si la base de datos responde.",
+        "operationId": "salud_api_v1_salud_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RespuestaSalud"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/login": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Iniciar sesión [CAR-09]",
+        "description": "Bloquea la cuenta 15 min tras 5 intentos fallidos (RN-09). Todo intento se audita.",
+        "operationId": "login_api_v1_auth_login_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SolicitudLogin"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RespuestaLogin"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/refresh": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Renovar sesión [CAR-09]",
+        "description": "Usa la cookie de refresh token (7 días) para emitir un nuevo token de acceso.",
+        "operationId": "refresh_api_v1_auth_refresh_post",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RespuestaLogin"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/logout": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Cerrar sesión [CAR-09]",
+        "operationId": "logout_api_v1_auth_logout_post",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/auth/cambiar-clave": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Cambiar clave (obligatorio en el primer ingreso) [CAR-03]",
+        "description": "Revoca las demás sesiones y emite tokens nuevos para la sesión actual.",
+        "operationId": "cambiar_clave_api_v1_auth_cambiar_clave_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SolicitudCambioClave"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/auth/me": {
+      "get": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Usuario de la sesión actual",
+        "operationId": "yo_api_v1_auth_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioSesion"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/usuarios": {
+      "get": {
+        "tags": [
+          "usuarios"
+        ],
+        "summary": "Listar cuentas [CAR-09]",
+        "operationId": "listar_api_v1_usuarios_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "rol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/Rol"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Rol"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_UsuarioLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "usuarios"
+        ],
+        "summary": "Crear cuenta de personal (administrador/bibliotecario) [CAR-03, CAR-09]",
+        "operationId": "crear_api_v1_usuarios_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClaveTemporal"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/usuarios/{usuario_id}/restablecer-clave": {
+      "post": {
+        "tags": [
+          "usuarios"
+        ],
+        "summary": "Generar nueva clave temporal [CAR-03]",
+        "operationId": "restablecer_clave_api_v1_usuarios__usuario_id__restablecer_clave_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "usuario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Usuario Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClaveTemporal"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/estudiantes/me": {
+      "get": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Mis datos [CAR-01]",
+        "operationId": "mis_datos_api_v1_estudiantes_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EstudianteLeer"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      },
+      "put": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Actualizar mis datos de contacto [CAR-01]",
+        "description": "RN-01: solo teléfono, dirección y barrio.",
+        "operationId": "actualizar_mis_datos_api_v1_estudiantes_me_put",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EstudianteActualizarPropio"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EstudianteLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/estudiantes": {
+      "get": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Listar estudiantes [CAR-01]",
+        "operationId": "listar_api_v1_estudiantes_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Nombre, documento o correo",
+              "title": "Buscar"
+            },
+            "description": "Nombre, documento o correo"
+          },
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_EstudianteLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Registrar estudiante y generar credenciales [CAR-01, CAR-03]",
+        "description": "Crea el usuario con clave temporal (RN-02), que se devuelve una única vez.",
+        "operationId": "crear_api_v1_estudiantes_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EstudianteCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EstudianteCreado"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/estudiantes/{estudiante_id}": {
+      "get": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Consultar estudiante",
+        "operationId": "obtener_api_v1_estudiantes__estudiante_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "estudiante_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Estudiante Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EstudianteLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Actualizar estudiante [CAR-01]",
+        "operationId": "actualizar_api_v1_estudiantes__estudiante_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "estudiante_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Estudiante Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EstudianteActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EstudianteLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "estudiantes"
+        ],
+        "summary": "Desactivar estudiante (eliminación lógica)",
+        "operationId": "eliminar_api_v1_estudiantes__estudiante_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "estudiante_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Estudiante Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/educadores/me/grupos": {
+      "get": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Mis grupos [CAR-05]",
+        "operationId": "mis_grupos_api_v1_educadores_me_grupos_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/GrupoLeer"
+                  },
+                  "type": "array",
+                  "title": "Response Mis Grupos Api V1 Educadores Me Grupos Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/educadores": {
+      "get": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Listar educadores",
+        "operationId": "listar_api_v1_educadores_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "buscar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Buscar"
+            }
+          },
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_EducadorLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Registrar educador y generar credenciales [CAR-03]",
+        "operationId": "crear_api_v1_educadores_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EducadorCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EducadorCreado"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/educadores/{educador_id}": {
+      "get": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Consultar educador",
+        "operationId": "obtener_api_v1_educadores__educador_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "educador_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Educador Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EducadorLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Actualizar educador",
+        "operationId": "actualizar_api_v1_educadores__educador_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "educador_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Educador Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EducadorActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EducadorLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "educadores"
+        ],
+        "summary": "Desactivar educador (eliminación lógica)",
+        "operationId": "eliminar_api_v1_educadores__educador_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "educador_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Educador Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/programas": {
+      "get": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Listar programas [CAR-02]",
+        "operationId": "listar_programas_api_v1_programas_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "area",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/Area"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Area"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_ProgramaLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Crear programa",
+        "operationId": "crear_programa_api_v1_programas_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProgramaCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProgramaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/programas/{programa_id}": {
+      "put": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Actualizar programa",
+        "operationId": "actualizar_programa_api_v1_programas__programa_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "programa_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProgramaActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProgramaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Desactivar programa (eliminación lógica)",
+        "operationId": "eliminar_programa_api_v1_programas__programa_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "programa_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/periodos": {
+      "get": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Listar períodos",
+        "operationId": "listar_periodos_api_v1_periodos_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "activo",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Activo"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_PeriodoLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Crear período",
+        "operationId": "crear_periodo_api_v1_periodos_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PeriodoCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PeriodoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/periodos/{periodo_id}": {
+      "put": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Actualizar período (agregado, supuesto S-11)",
+        "operationId": "actualizar_periodo_api_v1_periodos__periodo_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Periodo Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PeriodoActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PeriodoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Desactivar período (agregado, supuesto S-11)",
+        "operationId": "eliminar_periodo_api_v1_periodos__periodo_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Periodo Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos": {
+      "get": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Listar grupos [CAR-02, CAR-04]",
+        "description": "Incluye programa, docente, salón, horarios y cupos disponibles.",
+        "operationId": "listar_grupos_api_v1_grupos_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          },
+          {
+            "name": "educador_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Educador Id"
+            }
+          },
+          {
+            "name": "estado",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/EstadoGrupo"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Estado"
+            }
+          },
+          {
+            "name": "solo_periodos_activos",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Solo Periodos Activos"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_GrupoLeer_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Crear grupo (con horarios opcionales)",
+        "operationId": "crear_grupo_api_v1_grupos_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GrupoCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos/{grupo_id}": {
+      "get": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Consultar grupo",
+        "operationId": "obtener_grupo_api_v1_grupos__grupo_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Actualizar grupo",
+        "operationId": "actualizar_grupo_api_v1_grupos__grupo_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GrupoActualizar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Desactivar grupo (eliminación lógica)",
+        "operationId": "eliminar_grupo_api_v1_grupos__grupo_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos/{grupo_id}/horarios": {
+      "post": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Agregar horario al grupo [CAR-04]",
+        "operationId": "agregar_horario_api_v1_grupos__grupo_id__horarios_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HorarioCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos/{grupo_id}/horarios/{horario_id}": {
+      "put": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Modificar horario [CAR-04]",
+        "operationId": "actualizar_horario_api_v1_grupos__grupo_id__horarios__horario_id__put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          },
+          {
+            "name": "horario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Horario Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HorarioCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "programas"
+        ],
+        "summary": "Quitar horario [CAR-04]",
+        "operationId": "eliminar_horario_api_v1_grupos__grupo_id__horarios__horario_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          },
+          {
+            "name": "horario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Horario Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrupoLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/matriculas": {
+      "post": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Inscribirse en un grupo [CAR-02]",
+        "description": "Valida grupo abierto, período activo, cupo (RN-04), duplicado y cruce de horario (RN-05).\n\nErrores 409 con `codigo`: grupo_cerrado, periodo_inactivo, sin_cupo,\nmatricula_duplicada, horario_solapado.",
+        "operationId": "inscribir_api_v1_matriculas_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatriculaCrear"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatriculaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/matriculas/{matricula_id}/retiro": {
+      "patch": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Retirarse de un grupo [CAR-02]",
+        "operationId": "retirar_api_v1_matriculas__matricula_id__retiro_patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "matricula_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Matricula Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetiroMatricula"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatriculaLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/matriculas/me": {
+      "get": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Mis matrículas [CAR-04]",
+        "operationId": "mis_matriculas_api_v1_matriculas_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/MiMatricula"
+                  },
+                  "type": "array",
+                  "title": "Response Mis Matriculas Api V1 Matriculas Me Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/estudiantes/me/horario": {
+      "get": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Mi horario semanal [CAR-04]",
+        "operationId": "mi_horario_api_v1_estudiantes_me_horario_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/FranjaHorario"
+                  },
+                  "type": "array",
+                  "title": "Response Mi Horario Api V1 Estudiantes Me Horario Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/estudiantes/me/progreso": {
+      "get": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Mi progreso: asistencia y evaluaciones [CAR-04]",
+        "operationId": "mi_progreso_api_v1_estudiantes_me_progreso_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ProgresoMatricula"
+                  },
+                  "type": "array",
+                  "title": "Response Mi Progreso Api V1 Estudiantes Me Progreso Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/grupos/{grupo_id}/estudiantes": {
+      "get": {
+        "tags": [
+          "matriculas"
+        ],
+        "summary": "Estudiantes inscritos en el grupo [CAR-05, CAR-06]",
+        "description": "Solo el educador asignado al grupo o el administrador.",
+        "operationId": "estudiantes_del_grupo_api_v1_grupos__grupo_id__estudiantes_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          },
+          {
+            "name": "incluir_retirados",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Incluir Retirados"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/InscritoGrupo"
+                  },
+                  "title": "Response Estudiantes Del Grupo Api V1 Grupos  Grupo Id  Estudiantes Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos/{grupo_id}/sesiones": {
+      "post": {
+        "tags": [
+          "asistencia"
+        ],
+        "summary": "Crear sesión de clase [CAR-05]",
+        "description": "Una sesión por grupo y fecha. Solo el educador del grupo o el administrador (RN-06).",
+        "operationId": "crear_sesion_api_v1_grupos__grupo_id__sesiones_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SesionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SesionLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sesiones/{sesion_id}/asistencias": {
+      "put": {
+        "tags": [
+          "asistencia"
+        ],
+        "summary": "Registrar o corregir asistencia [CAR-05]",
+        "description": "Estados: presente, ausente, excusa. Si ya existía el registro, se corrige.",
+        "operationId": "registrar_asistencias_api_v1_sesiones__sesion_id__asistencias_put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "sesion_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Sesion Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AsistenciasSesion"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SesionConAsistencias"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/grupos/{grupo_id}/asistencias": {
+      "get": {
+        "tags": [
+          "asistencia"
+        ],
+        "summary": "Historial de asistencia del grupo [CAR-05]",
+        "operationId": "historial_api_v1_grupos__grupo_id__asistencias_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "grupo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Grupo Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SesionConAsistencias"
+                  },
+                  "title": "Response Historial Api V1 Grupos  Grupo Id  Asistencias Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/matriculas/{matricula_id}/evaluaciones": {
+      "post": {
+        "tags": [
+          "evaluaciones"
+        ],
+        "summary": "Registrar evaluación cualitativa [CAR-06]",
+        "description": "Solo el educador del grupo (RN-07). Una evaluación por corte.",
+        "operationId": "crear_api_v1_matriculas__matricula_id__evaluaciones_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "matricula_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Matricula Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvaluacionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvaluacionLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "evaluaciones"
+        ],
+        "summary": "Corregir evaluación de un corte [CAR-06]",
+        "operationId": "actualizar_api_v1_matriculas__matricula_id__evaluaciones_put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "matricula_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Matricula Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvaluacionCrear"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvaluacionLeer"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "evaluaciones"
+        ],
+        "summary": "Consultar evaluaciones [CAR-04, CAR-06]",
+        "description": "Educador del grupo, el estudiante dueño de la matrícula o el administrador.",
+        "operationId": "listar_api_v1_matriculas__matricula_id__evaluaciones_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "matricula_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Matricula Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EvaluacionLeer"
+                  },
+                  "title": "Response Listar Api V1 Matriculas  Matricula Id  Evaluaciones Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reportes": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Catálogo de reportes disponibles [CAR-07]",
+        "operationId": "catalogo_api_v1_reportes_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Catalogo Api V1 Reportes Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/reportes/{tipo}": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Consultar un reporte con filtros [CAR-07]",
+        "description": "Respuesta: `{titulo, columnas, datos, total, pagina, limite, resumen}`.\nEl resumen se calcula sobre todas las filas filtradas, no solo la página.",
+        "operationId": "consultar_api_v1_reportes__tipo__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "tipo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "matriculados",
+                "asistencia",
+                "evaluaciones",
+                "ocupacion",
+                "desercion"
+              ],
+              "type": "string",
+              "title": "Tipo"
+            }
+          },
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          },
+          {
+            "name": "grupo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Grupo Id"
+            }
+          },
+          {
+            "name": "educador_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Educador Id"
+            }
+          },
+          {
+            "name": "estado",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 30
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Estado"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Consultar Api V1 Reportes  Tipo  Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reportes/{tipo}/exportar": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Exportar un reporte a Excel, PDF o CSV [CAR-07]",
+        "description": "Mismos filtros que la consulta en pantalla; incluye todas las filas (máx. 20.000).",
+        "operationId": "exportar_api_v1_reportes__tipo__exportar_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "tipo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "matriculados",
+                "asistencia",
+                "evaluaciones",
+                "ocupacion",
+                "desercion"
+              ],
+              "type": "string",
+              "title": "Tipo"
+            }
+          },
+          {
+            "name": "formato",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "xlsx",
+                "pdf",
+                "csv"
+              ],
+              "type": "string",
+              "default": "xlsx",
+              "title": "Formato"
+            }
+          },
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          },
+          {
+            "name": "grupo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Grupo Id"
+            }
+          },
+          {
+            "name": "educador_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Educador Id"
+            }
+          },
+          {
+            "name": "estado",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 30
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Estado"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "text/csv; charset=utf-8": {},
+              "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": {},
+              "application/pdf": {}
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/matricula": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Matrícula por programa y período [CAR-08]",
+        "operationId": "dashboard_matricula_api_v1_dashboards_matricula_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Matricula Api V1 Dashboards Matricula Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/geografico": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Distribución geográfica [CAR-08]",
+        "description": "Por municipio, comuna o barrio, en barras (supuesto S-4: sin mapa).",
+        "operationId": "dashboard_geografico_api_v1_dashboards_geografico_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          },
+          {
+            "name": "nivel",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "municipio",
+                "comuna",
+                "barrio"
+              ],
+              "type": "string",
+              "default": "comuna",
+              "title": "Nivel"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Geografico Api V1 Dashboards Geografico Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/asistencia": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Asistencia promedio por programa [CAR-08]",
+        "operationId": "dashboard_asistencia_api_v1_dashboards_asistencia_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Asistencia Api V1 Dashboards Asistencia Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/evaluaciones": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Distribución de niveles de evaluación [CAR-08]",
+        "operationId": "dashboard_evaluaciones_api_v1_dashboards_evaluaciones_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Evaluaciones Api V1 Dashboards Evaluaciones Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/programas": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Ocupación de cupos por programa [CAR-08]",
+        "operationId": "dashboard_programas_api_v1_dashboards_programas_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Programas Api V1 Dashboards Programas Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dashboards/desercion": {
+      "get": {
+        "tags": [
+          "reportes"
+        ],
+        "summary": "Tasa de deserción (RN-08) [CAR-08]",
+        "operationId": "dashboard_desercion_api_v1_dashboards_desercion_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "periodo_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Periodo Id"
+            }
+          },
+          {
+            "name": "programa_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Programa Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Dashboard Desercion Api V1 Dashboards Desercion Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auditoria": {
+      "get": {
+        "tags": [
+          "auditoria"
+        ],
+        "summary": "Consultar auditoría [CAR-10]",
+        "description": "Inicios de sesión y modificaciones con usuario, fecha/hora, IP y datos antes/después.",
+        "operationId": "listar_api_v1_auditoria_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "usuario",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Correo (contiene)",
+              "title": "Usuario"
+            },
+            "description": "Correo (contiene)"
+          },
+          {
+            "name": "accion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "login",
+                    "login_fallido",
+                    "crear",
+                    "actualizar",
+                    "eliminar"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Accion"
+            }
+          },
+          {
+            "name": "entidad",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Tabla, p. ej. estudiantes",
+              "title": "Entidad"
+            },
+            "description": "Tabla, p. ej. estudiantes"
+          },
+          {
+            "name": "desde",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Desde"
+            }
+          },
+          {
+            "name": "hasta",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Hasta"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Número de página",
+              "default": 1,
+              "title": "Pagina"
+            },
+            "description": "Número de página"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Registros por página",
+              "default": 20,
+              "title": "Limite"
+            },
+            "description": "Registros por página"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pagina_RegistroAuditoria_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auditoria/entidades": {
+      "get": {
+        "tags": [
+          "auditoria"
+        ],
+        "summary": "Entidades con registros de auditoría",
+        "operationId": "entidades_api_v1_auditoria_entidades_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array",
+                  "title": "Response Entidades Api V1 Auditoria Entidades Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/integracion-alcaldia/importar": {
+      "post": {
+        "tags": [
+          "integracion-alcaldia"
+        ],
+        "summary": "Importar CSV de inscritos de la Alcaldía [ON-1]",
+        "description": "Crea los estudiantes nuevos con usuario y clave temporal (se muestran una sola vez).\nLos ya registrados (mismo documento o correo) se omiten. Máximo 500 filas / 2 MB.\nCon `simular=true` solo valida el archivo, sin guardar nada.",
+        "operationId": "importar_api_v1_integracion_alcaldia_importar_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "simular",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Simular"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_importar_api_v1_integracion_alcaldia_importar_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Importar Api V1 Integracion Alcaldia Importar Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/integracion-alcaldia/exportar": {
+      "get": {
+        "tags": [
+          "integracion-alcaldia"
+        ],
+        "summary": "Exportar estudiantes en CSV [ON-1]",
+        "operationId": "exportar_api_v1_integracion_alcaldia_exportar_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "solo_activos",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": true,
+              "title": "Solo Activos"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/integracion-alcaldia/plantilla": {
+      "get": {
+        "tags": [
+          "integracion-alcaldia"
+        ],
+        "summary": "Plantilla CSV de importación",
+        "operationId": "plantilla_api_v1_integracion_alcaldia_plantilla_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Area": {
+        "type": "string",
+        "enum": [
+          "danza",
+          "musica",
+          "teatro",
+          "artes_plasticas",
+          "otra"
+        ],
+        "title": "Area"
+      },
+      "AsistenciasSesion": {
+        "properties": {
+          "registros": {
+            "items": {
+              "$ref": "#/components/schemas/RegistroAsistencia"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Registros"
+          }
+        },
+        "type": "object",
+        "required": [
+          "registros"
+        ],
+        "title": "AsistenciasSesion"
+      },
+      "Body_importar_api_v1_integracion_alcaldia_importar_post": {
+        "properties": {
+          "archivo": {
+            "type": "string",
+            "contentMediaType": "application/octet-stream",
+            "title": "Archivo",
+            "description": "CSV (UTF-8 o Latin-1; separador , o ;)"
+          }
+        },
+        "type": "object",
+        "required": [
+          "archivo"
+        ],
+        "title": "Body_importar_api_v1_integracion_alcaldia_importar_post"
+      },
+      "ClaveTemporal": {
+        "properties": {
+          "usuario_id": {
+            "type": "integer",
+            "title": "Usuario Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "clave_temporal": {
+            "type": "string",
+            "title": "Clave Temporal",
+            "examples": [
+              "Xk3pQ9mLw2Rt"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "usuario_id",
+          "email",
+          "clave_temporal"
+        ],
+        "title": "ClaveTemporal",
+        "description": "RN-02: la clave temporal se muestra UNA sola vez; solo se guarda su hash."
+      },
+      "DiaSemana": {
+        "type": "integer",
+        "enum": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "title": "DiaSemana"
+      },
+      "EducadorActualizar": {
+        "properties": {
+          "tipo_documento": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TipoDocumento"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "numero_documento": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9-]{4,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Numero Documento"
+          },
+          "nombres": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Apellidos"
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "especialidad": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Especialidad"
+          }
+        },
+        "type": "object",
+        "title": "EducadorActualizar"
+      },
+      "EducadorCreado": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento",
+            "default": "CC"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "42123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "Carlos"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Restrepo Vélez"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "especialidad": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Especialidad",
+            "examples": [
+              "Danza contemporánea"
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "usuario_id": {
+            "type": "integer",
+            "title": "Usuario Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "clave_temporal": {
+            "type": "string",
+            "title": "Clave Temporal",
+            "description": "RN-02: se muestra una sola vez."
+          }
+        },
+        "type": "object",
+        "required": [
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "id",
+          "usuario_id",
+          "email",
+          "activo",
+          "clave_temporal"
+        ],
+        "title": "EducadorCreado"
+      },
+      "EducadorCrear": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento",
+            "default": "CC"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "42123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "Carlos"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Restrepo Vélez"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "especialidad": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Especialidad",
+            "examples": [
+              "Danza contemporánea"
+            ]
+          },
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "title": "Email",
+            "examples": [
+              "carlos.restrepo@lucytejada.test"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "email"
+        ],
+        "title": "EducadorCrear"
+      },
+      "EducadorLeer": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento",
+            "default": "CC"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "42123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "Carlos"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Restrepo Vélez"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "especialidad": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Especialidad",
+            "examples": [
+              "Danza contemporánea"
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "usuario_id": {
+            "type": "integer",
+            "title": "Usuario Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "id",
+          "usuario_id",
+          "email",
+          "activo"
+        ],
+        "title": "EducadorLeer"
+      },
+      "EstadoAsistencia": {
+        "type": "string",
+        "enum": [
+          "presente",
+          "ausente",
+          "excusa"
+        ],
+        "title": "EstadoAsistencia"
+      },
+      "EstadoGrupo": {
+        "type": "string",
+        "enum": [
+          "abierto",
+          "cerrado",
+          "finalizado"
+        ],
+        "title": "EstadoGrupo"
+      },
+      "EstadoMatricula": {
+        "type": "string",
+        "enum": [
+          "activa",
+          "retirada",
+          "finalizada"
+        ],
+        "title": "EstadoMatricula"
+      },
+      "EstudianteActualizar": {
+        "properties": {
+          "tipo_documento": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TipoDocumento"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "numero_documento": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9-]{4,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Numero Documento"
+          },
+          "nombres": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Apellidos"
+          },
+          "fecha_nacimiento": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Nacimiento"
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion"
+          },
+          "barrio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Barrio"
+          },
+          "comuna": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comuna"
+          },
+          "municipio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Municipio"
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          }
+        },
+        "type": "object",
+        "title": "EstudianteActualizar",
+        "description": "Edición por el administrador: todos los campos opcionales."
+      },
+      "EstudianteActualizarPropio": {
+        "properties": {
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono"
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion"
+          },
+          "barrio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Barrio"
+          }
+        },
+        "type": "object",
+        "title": "EstudianteActualizarPropio",
+        "description": "RN-01: el estudiante solo puede cambiar sus datos de contacto."
+      },
+      "EstudianteCreado": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "1088123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "María José"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Gómez Arango"
+            ]
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Nacimiento",
+            "examples": [
+              "2010-05-14"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono",
+            "examples": [
+              "3001234567"
+            ]
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion",
+            "examples": [
+              "Cra 7 # 20-15"
+            ]
+          },
+          "barrio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Barrio",
+            "examples": [
+              "Álamos"
+            ]
+          },
+          "comuna": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comuna",
+            "examples": [
+              "Universidad"
+            ]
+          },
+          "municipio": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Municipio",
+            "default": "Pereira",
+            "examples": [
+              "Pereira"
+            ]
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "usuario_id": {
+            "type": "integer",
+            "title": "Usuario Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "clave_temporal": {
+            "type": "string",
+            "title": "Clave Temporal",
+            "description": "RN-02: se muestra una sola vez."
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_documento",
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "fecha_nacimiento",
+          "id",
+          "usuario_id",
+          "email",
+          "activo",
+          "clave_temporal"
+        ],
+        "title": "EstudianteCreado"
+      },
+      "EstudianteCrear": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "1088123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "María José"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Gómez Arango"
+            ]
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Nacimiento",
+            "examples": [
+              "2010-05-14"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono",
+            "examples": [
+              "3001234567"
+            ]
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion",
+            "examples": [
+              "Cra 7 # 20-15"
+            ]
+          },
+          "barrio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Barrio",
+            "examples": [
+              "Álamos"
+            ]
+          },
+          "comuna": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comuna",
+            "examples": [
+              "Universidad"
+            ]
+          },
+          "municipio": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Municipio",
+            "default": "Pereira",
+            "examples": [
+              "Pereira"
+            ]
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "title": "Email",
+            "examples": [
+              "maria.gomez@correo.test"
+            ]
+          },
+          "acepta_tratamiento_datos": {
+            "type": "boolean",
+            "title": "Acepta Tratamiento Datos",
+            "description": "Autorización de tratamiento de datos (Ley 1581 de 2012). Debe ser true."
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_documento",
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "fecha_nacimiento",
+          "email",
+          "acepta_tratamiento_datos"
+        ],
+        "title": "EstudianteCrear"
+      },
+      "EstudianteLeer": {
+        "properties": {
+          "tipo_documento": {
+            "$ref": "#/components/schemas/TipoDocumento"
+          },
+          "numero_documento": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]{4,20}$",
+            "title": "Numero Documento",
+            "examples": [
+              "1088123456"
+            ]
+          },
+          "nombres": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombres",
+            "examples": [
+              "María José"
+            ]
+          },
+          "apellidos": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Apellidos",
+            "examples": [
+              "Gómez Arango"
+            ]
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Nacimiento",
+            "examples": [
+              "2010-05-14"
+            ]
+          },
+          "telefono": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono",
+            "examples": [
+              "3001234567"
+            ]
+          },
+          "direccion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direccion",
+            "examples": [
+              "Cra 7 # 20-15"
+            ]
+          },
+          "barrio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Barrio",
+            "examples": [
+              "Álamos"
+            ]
+          },
+          "comuna": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comuna",
+            "examples": [
+              "Universidad"
+            ]
+          },
+          "municipio": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Municipio",
+            "default": "Pereira",
+            "examples": [
+              "Pereira"
+            ]
+          },
+          "nombre_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre Acudiente"
+          },
+          "telefono_acudiente": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9+ ()-]{7,20}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telefono Acudiente"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "usuario_id": {
+            "type": "integer",
+            "title": "Usuario Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tipo_documento",
+          "numero_documento",
+          "nombres",
+          "apellidos",
+          "fecha_nacimiento",
+          "id",
+          "usuario_id",
+          "email",
+          "activo"
+        ],
+        "title": "EstudianteLeer"
+      },
+      "EvaluacionCrear": {
+        "properties": {
+          "corte": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Corte",
+            "examples": [
+              "Corte 1"
+            ]
+          },
+          "nivel_desempeno": {
+            "$ref": "#/components/schemas/NivelDesempeno"
+          },
+          "comentario": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comentario",
+            "examples": [
+              "Muy buena disposición; debe reforzar la técnica de giros."
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "corte",
+          "nivel_desempeno"
+        ],
+        "title": "EvaluacionCrear"
+      },
+      "EvaluacionLeer": {
+        "properties": {
+          "corte": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Corte",
+            "examples": [
+              "Corte 1"
+            ]
+          },
+          "nivel_desempeno": {
+            "$ref": "#/components/schemas/NivelDesempeno"
+          },
+          "comentario": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comentario",
+            "examples": [
+              "Muy buena disposición; debe reforzar la técnica de giros."
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "matricula_id": {
+            "type": "integer",
+            "title": "Matricula Id"
+          },
+          "educador_id": {
+            "type": "integer",
+            "title": "Educador Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          }
+        },
+        "type": "object",
+        "required": [
+          "corte",
+          "nivel_desempeno",
+          "id",
+          "matricula_id",
+          "educador_id",
+          "fecha"
+        ],
+        "title": "EvaluacionLeer"
+      },
+      "EvaluacionResumen": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "corte": {
+            "type": "string",
+            "title": "Corte"
+          },
+          "nivel_desempeno": {
+            "$ref": "#/components/schemas/NivelDesempeno"
+          },
+          "comentario": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comentario"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "corte",
+          "nivel_desempeno",
+          "comentario",
+          "fecha"
+        ],
+        "title": "EvaluacionResumen"
+      },
+      "FranjaHorario": {
+        "properties": {
+          "dia_semana": {
+            "$ref": "#/components/schemas/DiaSemana"
+          },
+          "hora_inicio": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Inicio"
+          },
+          "hora_fin": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Fin"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "grupo": {
+            "type": "string",
+            "title": "Grupo"
+          },
+          "programa": {
+            "type": "string",
+            "title": "Programa"
+          },
+          "salon": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Salon"
+          },
+          "educador": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador"
+          }
+        },
+        "type": "object",
+        "required": [
+          "dia_semana",
+          "hora_inicio",
+          "hora_fin",
+          "grupo_id",
+          "grupo",
+          "programa",
+          "salon",
+          "educador"
+        ],
+        "title": "FranjaHorario"
+      },
+      "GrupoActualizar": {
+        "properties": {
+          "programa_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Programa Id"
+          },
+          "periodo_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Periodo Id"
+          },
+          "educador_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador Id"
+          },
+          "nombre": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre"
+          },
+          "salon": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Salon"
+          },
+          "cupo_maximo": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 500.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cupo Maximo"
+          },
+          "estado": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EstadoGrupo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "title": "GrupoActualizar"
+      },
+      "GrupoCrear": {
+        "properties": {
+          "programa_id": {
+            "type": "integer",
+            "title": "Programa Id"
+          },
+          "periodo_id": {
+            "type": "integer",
+            "title": "Periodo Id"
+          },
+          "educador_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador Id"
+          },
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "Ballet infantil A"
+            ]
+          },
+          "salon": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Salon",
+            "examples": [
+              "Salón 3"
+            ]
+          },
+          "cupo_maximo": {
+            "type": "integer",
+            "maximum": 500.0,
+            "minimum": 1.0,
+            "title": "Cupo Maximo",
+            "examples": [
+              20
+            ]
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoGrupo",
+            "default": "abierto"
+          },
+          "horarios": {
+            "items": {
+              "$ref": "#/components/schemas/HorarioCrear"
+            },
+            "type": "array",
+            "title": "Horarios"
+          }
+        },
+        "type": "object",
+        "required": [
+          "programa_id",
+          "periodo_id",
+          "nombre",
+          "cupo_maximo"
+        ],
+        "title": "GrupoCrear"
+      },
+      "GrupoLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "nombre": {
+            "type": "string",
+            "title": "Nombre"
+          },
+          "salon": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Salon"
+          },
+          "cupo_maximo": {
+            "type": "integer",
+            "title": "Cupo Maximo"
+          },
+          "cupos_disponibles": {
+            "type": "integer",
+            "title": "Cupos Disponibles"
+          },
+          "inscritos": {
+            "type": "integer",
+            "title": "Inscritos"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoGrupo"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "programa_id": {
+            "type": "integer",
+            "title": "Programa Id"
+          },
+          "programa": {
+            "type": "string",
+            "title": "Programa"
+          },
+          "area": {
+            "$ref": "#/components/schemas/Area"
+          },
+          "periodo_id": {
+            "type": "integer",
+            "title": "Periodo Id"
+          },
+          "periodo": {
+            "type": "string",
+            "title": "Periodo"
+          },
+          "periodo_activo": {
+            "type": "boolean",
+            "title": "Periodo Activo"
+          },
+          "educador_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador Id"
+          },
+          "educador": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador"
+          },
+          "horarios": {
+            "items": {
+              "$ref": "#/components/schemas/HorarioLeer"
+            },
+            "type": "array",
+            "title": "Horarios"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "nombre",
+          "salon",
+          "cupo_maximo",
+          "cupos_disponibles",
+          "inscritos",
+          "estado",
+          "activo",
+          "programa_id",
+          "programa",
+          "area",
+          "periodo_id",
+          "periodo",
+          "periodo_activo",
+          "educador_id",
+          "educador",
+          "horarios"
+        ],
+        "title": "GrupoLeer",
+        "description": "Grupo con los datos que necesita ver el estudiante (CAR-04)."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HorarioCrear": {
+        "properties": {
+          "dia_semana": {
+            "$ref": "#/components/schemas/DiaSemana",
+            "description": "1=lunes ... 7=domingo"
+          },
+          "hora_inicio": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Inicio",
+            "examples": [
+              "14:00"
+            ]
+          },
+          "hora_fin": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Fin",
+            "examples": [
+              "16:00"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "dia_semana",
+          "hora_inicio",
+          "hora_fin"
+        ],
+        "title": "HorarioCrear"
+      },
+      "HorarioLeer": {
+        "properties": {
+          "dia_semana": {
+            "$ref": "#/components/schemas/DiaSemana",
+            "description": "1=lunes ... 7=domingo"
+          },
+          "hora_inicio": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Inicio",
+            "examples": [
+              "14:00"
+            ]
+          },
+          "hora_fin": {
+            "type": "string",
+            "format": "time",
+            "title": "Hora Fin",
+            "examples": [
+              "16:00"
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "dia_semana",
+          "hora_inicio",
+          "hora_fin",
+          "id"
+        ],
+        "title": "HorarioLeer"
+      },
+      "InscritoGrupo": {
+        "properties": {
+          "matricula_id": {
+            "type": "integer",
+            "title": "Matricula Id"
+          },
+          "estudiante_id": {
+            "type": "integer",
+            "title": "Estudiante Id"
+          },
+          "nombres": {
+            "type": "string",
+            "title": "Nombres"
+          },
+          "apellidos": {
+            "type": "string",
+            "title": "Apellidos"
+          },
+          "numero_documento": {
+            "type": "string",
+            "title": "Numero Documento"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoMatricula"
+          },
+          "asistencia": {
+            "$ref": "#/components/schemas/ResumenAsistencia"
+          }
+        },
+        "type": "object",
+        "required": [
+          "matricula_id",
+          "estudiante_id",
+          "nombres",
+          "apellidos",
+          "numero_documento",
+          "estado",
+          "asistencia"
+        ],
+        "title": "InscritoGrupo"
+      },
+      "MatriculaCrear": {
+        "properties": {
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "estudiante_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estudiante Id",
+            "description": "Solo para el administrador; el estudiante se inscribe a sí mismo."
+          }
+        },
+        "type": "object",
+        "required": [
+          "grupo_id"
+        ],
+        "title": "MatriculaCrear"
+      },
+      "MatriculaLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "estudiante_id": {
+            "type": "integer",
+            "title": "Estudiante Id"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoMatricula"
+          },
+          "fecha_matricula": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Matricula"
+          },
+          "fecha_retiro": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Retiro"
+          },
+          "motivo_retiro": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Motivo Retiro"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "estudiante_id",
+          "grupo_id",
+          "estado",
+          "fecha_matricula",
+          "fecha_retiro",
+          "motivo_retiro"
+        ],
+        "title": "MatriculaLeer"
+      },
+      "MiMatricula": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "estudiante_id": {
+            "type": "integer",
+            "title": "Estudiante Id"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoMatricula"
+          },
+          "fecha_matricula": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha Matricula"
+          },
+          "fecha_retiro": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Retiro"
+          },
+          "motivo_retiro": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Motivo Retiro"
+          },
+          "grupo": {
+            "$ref": "#/components/schemas/GrupoLeer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "estudiante_id",
+          "grupo_id",
+          "estado",
+          "fecha_matricula",
+          "fecha_retiro",
+          "motivo_retiro",
+          "grupo"
+        ],
+        "title": "MiMatricula",
+        "description": "Matrícula con docente, grupo, salón y horario (CAR-04)."
+      },
+      "NivelDesempeno": {
+        "type": "string",
+        "enum": [
+          "inicial",
+          "en_proceso",
+          "logrado",
+          "destacado"
+        ],
+        "title": "NivelDesempeno"
+      },
+      "Pagina_EducadorLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/EducadorLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[EducadorLeer]"
+      },
+      "Pagina_EstudianteLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/EstudianteLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[EstudianteLeer]"
+      },
+      "Pagina_GrupoLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/GrupoLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[GrupoLeer]"
+      },
+      "Pagina_PeriodoLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/PeriodoLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[PeriodoLeer]"
+      },
+      "Pagina_ProgramaLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/ProgramaLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[ProgramaLeer]"
+      },
+      "Pagina_RegistroAuditoria_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/RegistroAuditoria"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[RegistroAuditoria]"
+      },
+      "Pagina_UsuarioLeer_": {
+        "properties": {
+          "datos": {
+            "items": {
+              "$ref": "#/components/schemas/UsuarioLeer"
+            },
+            "type": "array",
+            "title": "Datos"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "pagina": {
+            "type": "integer",
+            "title": "Pagina"
+          },
+          "limite": {
+            "type": "integer",
+            "title": "Limite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "datos",
+          "total",
+          "pagina",
+          "limite"
+        ],
+        "title": "Pagina[UsuarioLeer]"
+      },
+      "PeriodoActualizar": {
+        "properties": {
+          "nombre": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre"
+          },
+          "fecha_inicio": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Inicio"
+          },
+          "fecha_fin": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fecha Fin"
+          },
+          "activo": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Activo"
+          }
+        },
+        "type": "object",
+        "title": "PeriodoActualizar"
+      },
+      "PeriodoCrear": {
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "2026-2"
+            ]
+          },
+          "fecha_inicio": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Inicio"
+          },
+          "fecha_fin": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Fin"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "nombre",
+          "fecha_inicio",
+          "fecha_fin"
+        ],
+        "title": "PeriodoCrear"
+      },
+      "PeriodoLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "nombre": {
+            "type": "string",
+            "title": "Nombre"
+          },
+          "fecha_inicio": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Inicio"
+          },
+          "fecha_fin": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha Fin"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "nombre",
+          "fecha_inicio",
+          "fecha_fin",
+          "activo"
+        ],
+        "title": "PeriodoLeer"
+      },
+      "ProgramaActualizar": {
+        "properties": {
+          "nombre": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nombre"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Area"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activo": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Activo"
+          }
+        },
+        "type": "object",
+        "title": "ProgramaActualizar"
+      },
+      "ProgramaCrear": {
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "Ballet clásico"
+            ]
+          },
+          "area": {
+            "$ref": "#/components/schemas/Area"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "nombre",
+          "area"
+        ],
+        "title": "ProgramaCrear"
+      },
+      "ProgramaLeer": {
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Nombre",
+            "examples": [
+              "Ballet clásico"
+            ]
+          },
+          "area": {
+            "$ref": "#/components/schemas/Area"
+          },
+          "descripcion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Descripcion"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo",
+            "default": true
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nombre",
+          "area",
+          "id"
+        ],
+        "title": "ProgramaLeer"
+      },
+      "ProgresoMatricula": {
+        "properties": {
+          "matricula_id": {
+            "type": "integer",
+            "title": "Matricula Id"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoMatricula"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "grupo": {
+            "type": "string",
+            "title": "Grupo"
+          },
+          "programa": {
+            "type": "string",
+            "title": "Programa"
+          },
+          "periodo": {
+            "type": "string",
+            "title": "Periodo"
+          },
+          "educador": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Educador"
+          },
+          "asistencia": {
+            "$ref": "#/components/schemas/ResumenAsistencia"
+          },
+          "historial_asistencia": {
+            "items": {
+              "$ref": "#/components/schemas/RegistroAsistenciaPropio"
+            },
+            "type": "array",
+            "title": "Historial Asistencia"
+          },
+          "evaluaciones": {
+            "items": {
+              "$ref": "#/components/schemas/EvaluacionResumen"
+            },
+            "type": "array",
+            "title": "Evaluaciones"
+          }
+        },
+        "type": "object",
+        "required": [
+          "matricula_id",
+          "estado",
+          "grupo_id",
+          "grupo",
+          "programa",
+          "periodo",
+          "educador",
+          "asistencia",
+          "historial_asistencia",
+          "evaluaciones"
+        ],
+        "title": "ProgresoMatricula"
+      },
+      "RegistroAsistencia": {
+        "properties": {
+          "matricula_id": {
+            "type": "integer",
+            "title": "Matricula Id"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoAsistencia"
+          }
+        },
+        "type": "object",
+        "required": [
+          "matricula_id",
+          "estado"
+        ],
+        "title": "RegistroAsistencia"
+      },
+      "RegistroAsistenciaLeer": {
+        "properties": {
+          "matricula_id": {
+            "type": "integer",
+            "title": "Matricula Id"
+          },
+          "estudiante": {
+            "type": "string",
+            "title": "Estudiante"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoAsistencia"
+          }
+        },
+        "type": "object",
+        "required": [
+          "matricula_id",
+          "estudiante",
+          "estado"
+        ],
+        "title": "RegistroAsistenciaLeer"
+      },
+      "RegistroAsistenciaPropio": {
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          },
+          "estado": {
+            "$ref": "#/components/schemas/EstadoAsistencia"
+          }
+        },
+        "type": "object",
+        "required": [
+          "fecha",
+          "estado"
+        ],
+        "title": "RegistroAsistenciaPropio"
+      },
+      "RegistroAuditoria": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Fecha"
+          },
+          "usuario_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Usuario Id"
+          },
+          "usuario": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Usuario"
+          },
+          "accion": {
+            "type": "string",
+            "title": "Accion"
+          },
+          "entidad": {
+            "type": "string",
+            "title": "Entidad"
+          },
+          "entidad_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entidad Id"
+          },
+          "datos_antes": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Datos Antes"
+          },
+          "datos_despues": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Datos Despues"
+          },
+          "ip": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ip"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "fecha",
+          "usuario_id",
+          "usuario",
+          "accion",
+          "entidad",
+          "entidad_id",
+          "datos_antes",
+          "datos_despues",
+          "ip"
+        ],
+        "title": "RegistroAuditoria"
+      },
+      "RespuestaLogin": {
+        "properties": {
+          "usuario": {
+            "$ref": "#/components/schemas/UsuarioSesion"
+          },
+          "token_acceso": {
+            "type": "string",
+            "title": "Token Acceso",
+            "description": "También se envía en cookie HttpOnly. Úselo en Swagger con 'Authorize'."
+          }
+        },
+        "type": "object",
+        "required": [
+          "usuario",
+          "token_acceso"
+        ],
+        "title": "RespuestaLogin"
+      },
+      "RespuestaSalud": {
+        "properties": {
+          "estado": {
+            "type": "string",
+            "title": "Estado",
+            "examples": [
+              "ok"
+            ]
+          },
+          "version": {
+            "type": "string",
+            "title": "Version",
+            "examples": [
+              "0.1.0"
+            ]
+          },
+          "entorno": {
+            "type": "string",
+            "title": "Entorno",
+            "examples": [
+              "local"
+            ]
+          },
+          "base_datos": {
+            "type": "string",
+            "title": "Base Datos",
+            "examples": [
+              "ok"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "estado",
+          "version",
+          "entorno",
+          "base_datos"
+        ],
+        "title": "RespuestaSalud"
+      },
+      "ResumenAsistencia": {
+        "properties": {
+          "sesiones": {
+            "type": "integer",
+            "title": "Sesiones"
+          },
+          "presente": {
+            "type": "integer",
+            "title": "Presente"
+          },
+          "ausente": {
+            "type": "integer",
+            "title": "Ausente"
+          },
+          "excusa": {
+            "type": "integer",
+            "title": "Excusa"
+          },
+          "porcentaje_asistencia": {
+            "type": "number",
+            "title": "Porcentaje Asistencia",
+            "description": "presentes / sesiones registradas x 100"
+          }
+        },
+        "type": "object",
+        "required": [
+          "sesiones",
+          "presente",
+          "ausente",
+          "excusa",
+          "porcentaje_asistencia"
+        ],
+        "title": "ResumenAsistencia"
+      },
+      "RetiroMatricula": {
+        "properties": {
+          "motivo": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Motivo",
+            "examples": [
+              "Cambio de horario laboral"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "motivo"
+        ],
+        "title": "RetiroMatricula"
+      },
+      "Rol": {
+        "type": "string",
+        "enum": [
+          "estudiante",
+          "educador",
+          "administrador",
+          "bibliotecario"
+        ],
+        "title": "Rol"
+      },
+      "SesionConAsistencias": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          },
+          "tema": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tema"
+          },
+          "registros": {
+            "items": {
+              "$ref": "#/components/schemas/RegistroAsistenciaLeer"
+            },
+            "type": "array",
+            "title": "Registros"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "grupo_id",
+          "fecha",
+          "tema",
+          "registros"
+        ],
+        "title": "SesionConAsistencias"
+      },
+      "SesionCrear": {
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha",
+            "examples": [
+              "2026-08-10"
+            ]
+          },
+          "tema": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tema",
+            "examples": [
+              "Postura y calentamiento"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "fecha"
+        ],
+        "title": "SesionCrear"
+      },
+      "SesionLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "grupo_id": {
+            "type": "integer",
+            "title": "Grupo Id"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date",
+            "title": "Fecha"
+          },
+          "tema": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tema"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "grupo_id",
+          "fecha",
+          "tema"
+        ],
+        "title": "SesionLeer"
+      },
+      "SolicitudCambioClave": {
+        "properties": {
+          "clave_actual": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 1,
+            "title": "Clave Actual"
+          },
+          "clave_nueva": {
+            "type": "string",
+            "maxLength": 72,
+            "minLength": 8,
+            "title": "Clave Nueva",
+            "examples": [
+              "NuevaClave2026"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "clave_actual",
+          "clave_nueva"
+        ],
+        "title": "SolicitudCambioClave"
+      },
+      "SolicitudLogin": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "title": "Email",
+            "examples": [
+              "admin@lucytejada.test"
+            ]
+          },
+          "clave": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 1,
+            "title": "Clave",
+            "examples": [
+              "Admin2026"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "email",
+          "clave"
+        ],
+        "title": "SolicitudLogin"
+      },
+      "TipoDocumento": {
+        "type": "string",
+        "enum": [
+          "CC",
+          "TI",
+          "RC",
+          "CE",
+          "PA",
+          "PPT"
+        ],
+        "title": "TipoDocumento"
+      },
+      "UsuarioCrear": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "title": "Email",
+            "examples": [
+              "auxiliar@lucytejada.test"
+            ]
+          },
+          "rol": {
+            "type": "string",
+            "enum": [
+              "administrador",
+              "bibliotecario"
+            ],
+            "title": "Rol"
+          }
+        },
+        "type": "object",
+        "required": [
+          "email",
+          "rol"
+        ],
+        "title": "UsuarioCrear",
+        "description": "Cuentas de personal. Estudiantes y educadores se crean desde su propio módulo."
+      },
+      "UsuarioLeer": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "rol": {
+            "$ref": "#/components/schemas/Rol"
+          },
+          "activo": {
+            "type": "boolean",
+            "title": "Activo"
+          },
+          "debe_cambiar_clave": {
+            "type": "boolean",
+            "title": "Debe Cambiar Clave"
+          },
+          "ultimo_login": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ultimo Login"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "email",
+          "rol",
+          "activo",
+          "debe_cambiar_clave",
+          "ultimo_login"
+        ],
+        "title": "UsuarioLeer"
+      },
+      "UsuarioSesion": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "rol": {
+            "$ref": "#/components/schemas/Rol"
+          },
+          "debe_cambiar_clave": {
+            "type": "boolean",
+            "title": "Debe Cambiar Clave"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "email",
+          "rol",
+          "debe_cambiar_clave"
+        ],
+        "title": "UsuarioSesion"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "description": "Token de acceso de POST /auth/login (para Swagger y pruebas).",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "sistema",
+      "description": "Salud y estado de la plataforma."
+    },
+    {
+      "name": "auth",
+      "description": "Autenticación y cambio de clave [CAR-03, CAR-09]."
+    },
+    {
+      "name": "usuarios",
+      "description": "Cuentas de usuario y roles [CAR-03, CAR-09]."
+    },
+    {
+      "name": "estudiantes",
+      "description": "Registro y consulta de estudiantes [CAR-01, CAR-04]."
+    },
+    {
+      "name": "educadores",
+      "description": "Gestión de educadores."
+    },
+    {
+      "name": "programas",
+      "description": "Programas, períodos, grupos y horarios [CAR-02]."
+    },
+    {
+      "name": "matriculas",
+      "description": "Inscripción y retiro [CAR-02, CAR-04]."
+    },
+    {
+      "name": "asistencia",
+      "description": "Asistencia por sesión de clase [CAR-05]."
+    },
+    {
+      "name": "evaluaciones",
+      "description": "Evaluación cualitativa [CAR-06]."
+    },
+    {
+      "name": "reportes",
+      "description": "Reportes exportables (xlsx/pdf/csv) y dashboards [CAR-07, CAR-08]."
+    },
+    {
+      "name": "auditoria",
+      "description": "Consulta de auditoría [CAR-10]."
+    },
+    {
+      "name": "integracion-alcaldia",
+      "description": "Importar/exportar CSV (stub) [ON-1]."
+    },
+    {
+      "name": "biblioteca",
+      "description": "Módulo Biblioteca [CAR-13 a CAR-19]."
+    }
+  ]
+}

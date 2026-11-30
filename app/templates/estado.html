@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block titulo %}Estado del sistema{% endblock %}
+{% block contenido %}
+<h1 class="h2">Estado del sistema</h1>
+<p>Esta página consulta <code>GET /api/v1/salud</code> desde el navegador.</p>
+
+<div id="estado-mensaje" role="status" aria-live="polite" class="alert alert-secondary">
+  Consultando…
+</div>
+
+<div class="table-responsive">
+  <table class="table table-bordered w-auto">
+    <caption class="visually-hidden">Resultado de la verificación de salud</caption>
+    <tbody>
+      <tr><th scope="row">Estado</th><td id="estado-estado">—</td></tr>
+      <tr><th scope="row">Base de datos</th><td id="estado-bd">—</td></tr>
+      <tr><th scope="row">Versión</th><td id="estado-version">—</td></tr>
+      <tr><th scope="row">Entorno</th><td id="estado-entorno">—</td></tr>
+    </tbody>
+  </table>
+</div>
+<button type="button" id="estado-recargar" class="btn btn-primary">Volver a consultar</button>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/estado.js') }}"></script>
+{% endblock %}

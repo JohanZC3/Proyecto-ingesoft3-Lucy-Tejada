@@ -1,0 +1,29 @@
+# Entorno y secretos
+.venv/
+venv/
+.env
+
+# Base de datos y respaldos (seccion 3.4)
+datos/*.db
+datos/*.db-wal
+datos/*.db-shm
+datos/respaldos/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Pruebas e2e / carga
+test-results/
+playwright-report/
+*.html.report
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

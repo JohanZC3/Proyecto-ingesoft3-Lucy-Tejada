@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block titulo %}Grupo{% endblock %}
+{% block contenido %}
+<div id="pagina-grupo" data-grupo-id="{{ grupo_id }}">
+  <a href="/educador/grupos" class="small">&larr; Mis grupos</a>
+  <h1 class="h3 mt-2" id="titulo-grupo">Grupo</h1>
+  <p id="detalle-grupo" class="text-body-secondary"></p>
+  <div id="mensaje" aria-live="polite"></div>
+
+  <ul class="nav nav-tabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="tab-asistencia" data-bs-toggle="tab" data-bs-target="#panel-asistencia"
+              type="button" role="tab" aria-controls="panel-asistencia" aria-selected="true">Tomar asistencia</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab-historial" data-bs-toggle="tab" data-bs-target="#panel-historial"
+              type="button" role="tab" aria-controls="panel-historial" aria-selected="false">Historial</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab-evaluaciones" data-bs-toggle="tab" data-bs-target="#panel-evaluaciones"
+              type="button" role="tab" aria-controls="panel-evaluaciones" aria-selected="false">Evaluaciones</button>
+    </li>
+  </ul>
+
+  <div class="tab-content border border-top-0 rounded-bottom p-3 mb-4">
+    <!-- CAR-05: asistencia -->
+    <section class="tab-pane fade show active" id="panel-asistencia" role="tabpanel" aria-labelledby="tab-asistencia">
+      <form id="form-sesion" class="row g-2 align-items-end mb-3">
+        <div class="col-12 col-sm-4">
+          <label for="fecha-sesion" class="form-label">Fecha de la clase</label>
+          <input type="date" id="fecha-sesion" class="form-control" required>
+        </div>
+        <div class="col-12 col-sm-5">
+          <label for="tema-sesion" class="form-label">Tema (opcional)</label>
+          <input type="text" id="tema-sesion" class="form-control" maxlength="200">
+        </div>
+        <div class="col-12 col-sm-3">
+          <button type="submit" class="btn btn-outline-primary w-100">Abrir lista</button>
+        </div>
+      </form>
+      <form id="form-asistencia" hidden>
+        <h2 class="h6" id="titulo-lista"></h2>
+        <div class="mb-2 d-flex gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary" id="todos-presentes">Marcar todos presentes</button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <caption class="visually-hidden">Lista de asistencia</caption>
+            <thead><tr><th scope="col">Estudiante</th><th scope="col">Asistencia</th></tr></thead>
+            <tbody id="lista-asistencia"></tbody>
+          </table>
+        </div>
+        <button type="submit" class="btn btn-primary">Guardar asistencia</button>
+      </form>
+    </section>
+
+    <section class="tab-pane fade" id="panel-historial" role="tabpanel" aria-labelledby="tab-historial">
+      <div id="resumen-estudiantes" class="mb-3"></div>
+      <div id="historial"></div>
+    </section>
+
+    <!-- CAR-06: evaluación cualitativa -->
+    <section class="tab-pane fade" id="panel-evaluaciones" role="tabpanel" aria-labelledby="tab-evaluaciones">
+      <form id="form-corte" class="row g-2 align-items-end mb-3">
+        <div class="col-12 col-sm-4">
+          <label for="corte" class="form-label">Corte</label>
+          <input type="text" id="corte" class="form-control" value="Corte 1" required maxlength="40">
+        </div>
+        <div class="col-12 col-sm-3">
+          <button type="submit" class="btn btn-outline-primary w-100">Ver corte</button>
+        </div>
+      </form>
+      <div id="evaluaciones"></div>
+    </section>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/educador/grupo.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block titulo %}Dashboard{% endblock %}
+{% block contenido %}
+<h1 class="h3">Dashboard académico</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<!-- Filtros: una sola fila sobre las gráficas -->
+<form id="filtros" class="row g-2 align-items-end mb-3" aria-label="Filtros del dashboard">
+  <div class="col-12 col-sm-6 col-md-3">
+    <label for="f-periodo" class="form-label">Período</label>
+    <select id="f-periodo" class="form-select"><option value="">Todos los períodos</option></select>
+  </div>
+  <div class="col-12 col-sm-6 col-md-4">
+    <label for="f-programa" class="form-label">Programa</label>
+    <select id="f-programa" class="form-select"><option value="">Todos los programas</option></select>
+  </div>
+  <div class="col-12 col-md-5 small text-body-secondary">
+    Los indicadores se actualizan cada minuto.
+  </div>
+</form>
+
+<!-- Indicadores principales -->
+<section class="row g-3 mb-4" aria-label="Indicadores principales">
+  <div class="col-6 col-lg-3"><div class="card h-100 indicador"><div class="card-body">
+    <p class="indicador-titulo">Matrículas vigentes</p><p class="indicador-valor" id="kpi-matricula">—</p>
+    <p class="indicador-nota" id="kpi-matricula-nota"></p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100 indicador"><div class="card-body">
+    <p class="indicador-titulo">Asistencia promedio</p><p class="indicador-valor" id="kpi-asistencia">—</p>
+    <p class="indicador-nota" id="kpi-asistencia-nota"></p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100 indicador"><div class="card-body">
+    <p class="indicador-titulo">Ocupación de cupos</p><p class="indicador-valor" id="kpi-ocupacion">—</p>
+    <p class="indicador-nota" id="kpi-ocupacion-nota"></p></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card h-100 indicador"><div class="card-body">
+    <p class="indicador-titulo">Deserción</p><p class="indicador-valor" id="kpi-desercion">—</p>
+    <p class="indicador-nota" id="kpi-desercion-nota"></p></div></div></div>
+</section>
+
+<div class="row g-3">
+  {% macro tarjeta(id, titulo, ancho="col-12 col-xl-6", extra="") %}
+  <section class="{{ ancho }}" aria-labelledby="t-{{ id }}">
+    <div class="card h-100"><div class="card-body">
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+        <h2 class="h6 mb-1" id="t-{{ id }}">{{ titulo }}</h2>{{ extra | safe }}
+      </div>
+      <p class="small text-body-secondary mb-2" id="s-{{ id }}"></p>
+      <div class="contenedor-grafica" id="c-{{ id }}"><canvas id="g-{{ id }}" role="img"></canvas></div>
+      <details class="mt-2"><summary class="small">Ver tabla de datos</summary>
+        <div class="table-responsive" id="tabla-{{ id }}"></div></details>
+    </div></div>
+  </section>
+  {% endmacro %}
+  {{ tarjeta("matricula", "Matrícula por programa") }}
+  {{ tarjeta("ocupacion", "Ocupación de cupos por programa") }}
+  {{ tarjeta("asistencia", "Asistencia promedio por programa") }}
+  {{ tarjeta("desercion", "Deserción por programa") }}
+  {{ tarjeta("geografico", "Distribución geográfica de los estudiantes", extra='<label class="visually-hidden" for="f-nivel">Nivel geográfico</label><select id="f-nivel" class="form-select form-select-sm w-auto"><option value="comuna">Por comuna</option><option value="municipio">Por municipio</option><option value="barrio">Por barrio</option></select>') }}
+  {{ tarjeta("evaluaciones", "Niveles de desempeño (evaluaciones)", "col-12 col-md-6 col-xl-3") }}
+  {{ tarjeta("periodos", "Matrícula por período", "col-12 col-md-6 col-xl-3") }}
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', path='vendor/chartjs/chart.umd.min.js') }}"></script>
+<script type="module" src="{{ url_for('static', path='js/admin/dashboard.js') }}"></script>
+{% endblock %}

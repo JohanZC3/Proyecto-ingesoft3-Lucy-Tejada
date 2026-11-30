@@ -1,0 +1,962 @@
+[
+ {
+  "id": 1,
+  "grupo_id": 1,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 2,
+  "grupo_id": 1,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 3,
+  "grupo_id": 1,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 4,
+  "grupo_id": 1,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 5,
+  "grupo_id": 1,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 6,
+  "grupo_id": 1,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 7,
+  "grupo_id": 1,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 8,
+  "grupo_id": 1,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 9,
+  "grupo_id": 2,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 10,
+  "grupo_id": 2,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 11,
+  "grupo_id": 2,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 12,
+  "grupo_id": 2,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 13,
+  "grupo_id": 2,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 14,
+  "grupo_id": 2,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 15,
+  "grupo_id": 2,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 16,
+  "grupo_id": 2,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 17,
+  "grupo_id": 3,
+  "fecha": "2026-11-23",
+  "tema": null
+ },
+ {
+  "id": 18,
+  "grupo_id": 3,
+  "fecha": "2026-11-16",
+  "tema": null
+ },
+ {
+  "id": 19,
+  "grupo_id": 3,
+  "fecha": "2026-11-09",
+  "tema": null
+ },
+ {
+  "id": 20,
+  "grupo_id": 3,
+  "fecha": "2026-11-02",
+  "tema": null
+ },
+ {
+  "id": 21,
+  "grupo_id": 3,
+  "fecha": "2026-10-26",
+  "tema": null
+ },
+ {
+  "id": 22,
+  "grupo_id": 3,
+  "fecha": "2026-10-19",
+  "tema": null
+ },
+ {
+  "id": 23,
+  "grupo_id": 3,
+  "fecha": "2026-10-12",
+  "tema": null
+ },
+ {
+  "id": 24,
+  "grupo_id": 3,
+  "fecha": "2026-10-05",
+  "tema": null
+ },
+ {
+  "id": 25,
+  "grupo_id": 4,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 26,
+  "grupo_id": 4,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 27,
+  "grupo_id": 4,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 28,
+  "grupo_id": 4,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 29,
+  "grupo_id": 4,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 30,
+  "grupo_id": 4,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 31,
+  "grupo_id": 4,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 32,
+  "grupo_id": 4,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 33,
+  "grupo_id": 5,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 34,
+  "grupo_id": 5,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 35,
+  "grupo_id": 5,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 36,
+  "grupo_id": 5,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 37,
+  "grupo_id": 5,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 38,
+  "grupo_id": 5,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 39,
+  "grupo_id": 5,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 40,
+  "grupo_id": 5,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 41,
+  "grupo_id": 6,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 42,
+  "grupo_id": 6,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 43,
+  "grupo_id": 6,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 44,
+  "grupo_id": 6,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 45,
+  "grupo_id": 6,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 46,
+  "grupo_id": 6,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 47,
+  "grupo_id": 6,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 48,
+  "grupo_id": 6,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 49,
+  "grupo_id": 7,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 50,
+  "grupo_id": 7,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 51,
+  "grupo_id": 7,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 52,
+  "grupo_id": 7,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 53,
+  "grupo_id": 7,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 54,
+  "grupo_id": 7,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 55,
+  "grupo_id": 7,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 56,
+  "grupo_id": 7,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 57,
+  "grupo_id": 8,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 58,
+  "grupo_id": 8,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 59,
+  "grupo_id": 8,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 60,
+  "grupo_id": 8,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 61,
+  "grupo_id": 8,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 62,
+  "grupo_id": 8,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 63,
+  "grupo_id": 8,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 64,
+  "grupo_id": 8,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 65,
+  "grupo_id": 9,
+  "fecha": "2026-11-23",
+  "tema": null
+ },
+ {
+  "id": 66,
+  "grupo_id": 9,
+  "fecha": "2026-11-16",
+  "tema": null
+ },
+ {
+  "id": 67,
+  "grupo_id": 9,
+  "fecha": "2026-11-09",
+  "tema": null
+ },
+ {
+  "id": 68,
+  "grupo_id": 9,
+  "fecha": "2026-11-02",
+  "tema": null
+ },
+ {
+  "id": 69,
+  "grupo_id": 9,
+  "fecha": "2026-10-26",
+  "tema": null
+ },
+ {
+  "id": 70,
+  "grupo_id": 9,
+  "fecha": "2026-10-19",
+  "tema": null
+ },
+ {
+  "id": 71,
+  "grupo_id": 9,
+  "fecha": "2026-10-12",
+  "tema": null
+ },
+ {
+  "id": 72,
+  "grupo_id": 9,
+  "fecha": "2026-10-05",
+  "tema": null
+ },
+ {
+  "id": 73,
+  "grupo_id": 10,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 74,
+  "grupo_id": 10,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 75,
+  "grupo_id": 10,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 76,
+  "grupo_id": 10,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 77,
+  "grupo_id": 10,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 78,
+  "grupo_id": 10,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 79,
+  "grupo_id": 10,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 80,
+  "grupo_id": 10,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 81,
+  "grupo_id": 11,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 82,
+  "grupo_id": 11,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 83,
+  "grupo_id": 11,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 84,
+  "grupo_id": 11,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 85,
+  "grupo_id": 11,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 86,
+  "grupo_id": 11,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 87,
+  "grupo_id": 11,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 88,
+  "grupo_id": 11,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 89,
+  "grupo_id": 12,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 90,
+  "grupo_id": 12,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 91,
+  "grupo_id": 12,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 92,
+  "grupo_id": 12,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 93,
+  "grupo_id": 12,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 94,
+  "grupo_id": 12,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 95,
+  "grupo_id": 12,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 96,
+  "grupo_id": 12,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 97,
+  "grupo_id": 13,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 98,
+  "grupo_id": 13,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 99,
+  "grupo_id": 13,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 100,
+  "grupo_id": 13,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 101,
+  "grupo_id": 13,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 102,
+  "grupo_id": 13,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 103,
+  "grupo_id": 13,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 104,
+  "grupo_id": 13,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 105,
+  "grupo_id": 14,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 106,
+  "grupo_id": 14,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 107,
+  "grupo_id": 14,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 108,
+  "grupo_id": 14,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 109,
+  "grupo_id": 14,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 110,
+  "grupo_id": 14,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 111,
+  "grupo_id": 14,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 112,
+  "grupo_id": 14,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 113,
+  "grupo_id": 15,
+  "fecha": "2026-11-23",
+  "tema": null
+ },
+ {
+  "id": 114,
+  "grupo_id": 15,
+  "fecha": "2026-11-16",
+  "tema": null
+ },
+ {
+  "id": 115,
+  "grupo_id": 15,
+  "fecha": "2026-11-09",
+  "tema": null
+ },
+ {
+  "id": 116,
+  "grupo_id": 15,
+  "fecha": "2026-11-02",
+  "tema": null
+ },
+ {
+  "id": 117,
+  "grupo_id": 15,
+  "fecha": "2026-10-26",
+  "tema": null
+ },
+ {
+  "id": 118,
+  "grupo_id": 15,
+  "fecha": "2026-10-19",
+  "tema": null
+ },
+ {
+  "id": 119,
+  "grupo_id": 15,
+  "fecha": "2026-10-12",
+  "tema": null
+ },
+ {
+  "id": 120,
+  "grupo_id": 15,
+  "fecha": "2026-10-05",
+  "tema": null
+ },
+ {
+  "id": 121,
+  "grupo_id": 16,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 122,
+  "grupo_id": 16,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 123,
+  "grupo_id": 16,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 124,
+  "grupo_id": 16,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 125,
+  "grupo_id": 16,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 126,
+  "grupo_id": 16,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 127,
+  "grupo_id": 16,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 128,
+  "grupo_id": 16,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 129,
+  "grupo_id": 17,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 130,
+  "grupo_id": 17,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 131,
+  "grupo_id": 17,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 132,
+  "grupo_id": 17,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 133,
+  "grupo_id": 17,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 134,
+  "grupo_id": 17,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 135,
+  "grupo_id": 17,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 136,
+  "grupo_id": 17,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 137,
+  "grupo_id": 18,
+  "fecha": "2026-11-27",
+  "tema": null
+ },
+ {
+  "id": 138,
+  "grupo_id": 18,
+  "fecha": "2026-11-20",
+  "tema": null
+ },
+ {
+  "id": 139,
+  "grupo_id": 18,
+  "fecha": "2026-11-13",
+  "tema": null
+ },
+ {
+  "id": 140,
+  "grupo_id": 18,
+  "fecha": "2026-11-06",
+  "tema": null
+ },
+ {
+  "id": 141,
+  "grupo_id": 18,
+  "fecha": "2026-10-30",
+  "tema": null
+ },
+ {
+  "id": 142,
+  "grupo_id": 18,
+  "fecha": "2026-10-23",
+  "tema": null
+ },
+ {
+  "id": 143,
+  "grupo_id": 18,
+  "fecha": "2026-10-16",
+  "tema": null
+ },
+ {
+  "id": 144,
+  "grupo_id": 18,
+  "fecha": "2026-10-09",
+  "tema": null
+ },
+ {
+  "id": 145,
+  "grupo_id": 19,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 146,
+  "grupo_id": 19,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 147,
+  "grupo_id": 19,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 148,
+  "grupo_id": 19,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 149,
+  "grupo_id": 19,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 150,
+  "grupo_id": 19,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 151,
+  "grupo_id": 19,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 152,
+  "grupo_id": 19,
+  "fecha": "2026-10-06",
+  "tema": null
+ },
+ {
+  "id": 153,
+  "grupo_id": 20,
+  "fecha": "2026-11-24",
+  "tema": null
+ },
+ {
+  "id": 154,
+  "grupo_id": 20,
+  "fecha": "2026-11-17",
+  "tema": null
+ },
+ {
+  "id": 155,
+  "grupo_id": 20,
+  "fecha": "2026-11-10",
+  "tema": null
+ },
+ {
+  "id": 156,
+  "grupo_id": 20,
+  "fecha": "2026-11-03",
+  "tema": null
+ },
+ {
+  "id": 157,
+  "grupo_id": 20,
+  "fecha": "2026-10-27",
+  "tema": null
+ },
+ {
+  "id": 158,
+  "grupo_id": 20,
+  "fecha": "2026-10-20",
+  "tema": null
+ },
+ {
+  "id": 159,
+  "grupo_id": 20,
+  "fecha": "2026-10-13",
+  "tema": null
+ },
+ {
+  "id": 160,
+  "grupo_id": 20,
+  "fecha": "2026-10-06",
+  "tema": null
+ }
+]

@@ -1,0 +1,3 @@
+# Solo para la demo publica (Render + Neon). Ver seccion 3.5 del plan.
+-r requirements.txt
+psycopg[binary]==3.3.9

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block titulo %}Mis datos{% endblock %}
+{% block contenido %}
+<h1 class="h3">Mis datos personales</h1>
+<div id="mensaje" aria-live="polite"></div>
+<div class="row g-4">
+  <section class="col-12 col-lg-6" aria-labelledby="titulo-registro">
+    <h2 id="titulo-registro" class="h5">Datos registrados</h2>
+    <dl id="datos" class="row mb-0"></dl>
+    <p class="small text-body-secondary mt-2">
+      Para corregir nombre, documento o fecha de nacimiento, acérquese a la administración
+      (derecho de rectificación, Ley 1581 de 2012).
+    </p>
+  </section>
+  <section class="col-12 col-lg-6" aria-labelledby="titulo-contacto">
+    <h2 id="titulo-contacto" class="h5">Actualizar datos de contacto</h2>
+    <form id="form-contacto" class="card card-body" novalidate>
+      <div class="mb-3">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input type="tel" class="form-control" id="telefono" name="telefono" autocomplete="tel">
+      </div>
+      <div class="mb-3">
+        <label for="direccion" class="form-label">Dirección</label>
+        <input type="text" class="form-control" id="direccion" name="direccion" autocomplete="street-address">
+      </div>
+      <div class="mb-3">
+        <label for="barrio" class="form-label">Barrio</label>
+        <input type="text" class="form-control" id="barrio" name="barrio">
+      </div>
+      <button type="submit" class="btn btn-primary">Guardar cambios</button>
+    </form>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/estudiante/datos.js') }}"></script>
+{% endblock %}

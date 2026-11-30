@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block titulo %}Programas y períodos{% endblock %}
+{% block contenido %}
+<h1 class="h3">Programas y períodos</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<div class="row g-4">
+  <section class="col-12 col-xl-7" aria-labelledby="titulo-programas">
+    <h2 id="titulo-programas" class="h5">Programas formativos</h2>
+    <form id="form-programa" class="card card-body mb-3" novalidate>
+      <input type="hidden" name="id">
+      <div class="row g-2">
+        <div class="col-12 col-md-6"><label class="form-label" for="p-nombre">Nombre *</label>
+          <input class="form-control" id="p-nombre" name="nombre" required></div>
+        <div class="col-12 col-md-6"><label class="form-label" for="p-area">Área *</label>
+          <select class="form-select" id="p-area" name="area">
+            <option value="danza">Danza</option><option value="musica">Música</option>
+            <option value="teatro">Teatro</option><option value="artes_plasticas">Artes plásticas</option>
+            <option value="otra">Otra</option></select></div>
+        <div class="col-12"><label class="form-label" for="p-descripcion">Descripción</label>
+          <textarea class="form-control" id="p-descripcion" name="descripcion" rows="2"></textarea></div>
+        <div class="col-12 d-flex gap-2">
+          <button type="submit" class="btn btn-primary" id="p-guardar">Crear programa</button>
+          <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+        </div>
+      </div>
+    </form>
+    <div class="table-responsive">
+      <table class="table table-sm align-middle">
+        <caption class="visually-hidden">Programas</caption>
+        <thead><tr><th scope="col">Programa</th><th scope="col">Área</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+        <tbody id="tabla-programas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="col-12 col-xl-5" aria-labelledby="titulo-periodos">
+    <h2 id="titulo-periodos" class="h5">Períodos académicos</h2>
+    <form id="form-periodo" class="card card-body mb-3" novalidate>
+      <input type="hidden" name="id">
+      <div class="row g-2">
+        <div class="col-12"><label class="form-label" for="pe-nombre">Nombre *</label>
+          <input class="form-control" id="pe-nombre" name="nombre" placeholder="2027-1" required></div>
+        <div class="col-6"><label class="form-label" for="pe-inicio">Inicio *</label>
+          <input class="form-control" type="date" id="pe-inicio" name="fecha_inicio" required></div>
+        <div class="col-6"><label class="form-label" for="pe-fin">Fin *</label>
+          <input class="form-control" type="date" id="pe-fin" name="fecha_fin" required></div>
+        <div class="col-12"><div class="form-check">
+          <input class="form-check-input" type="checkbox" id="pe-activo" name="activo" checked>
+          <label class="form-check-label" for="pe-activo">Activo (permite inscripciones)</label></div></div>
+        <div class="col-12 d-flex gap-2">
+          <button type="submit" class="btn btn-primary" id="pe-guardar">Crear período</button>
+          <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+        </div>
+      </div>
+    </form>
+    <div class="table-responsive">
+      <table class="table table-sm align-middle">
+        <caption class="visually-hidden">Períodos</caption>
+        <thead><tr><th scope="col">Período</th><th scope="col">Fechas</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+        <tbody id="tabla-periodos"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/programas.js') }}"></script>
+{% endblock %}

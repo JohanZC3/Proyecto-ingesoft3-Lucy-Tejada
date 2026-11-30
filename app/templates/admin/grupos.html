@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% block titulo %}Grupos{% endblock %}
+{% block contenido %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+  <h1 class="h3 mb-0">Grupos y horarios</h1>
+  <button class="btn btn-primary" type="button" id="nuevo">Crear grupo</button>
+</div>
+<div id="mensaje" aria-live="polite"></div>
+
+<section id="seccion-formulario" class="card mb-4" hidden aria-labelledby="titulo-formulario">
+  <div class="card-body">
+    <h2 class="h5" id="titulo-formulario">Crear grupo</h2>
+    <form id="formulario" novalidate>
+      <div class="row g-3">
+        <div class="col-12 col-md-4"><label class="form-label" for="g-programa">Programa *</label>
+          <select class="form-select" id="g-programa" name="programa_id" required></select></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="g-periodo">Período *</label>
+          <select class="form-select" id="g-periodo" name="periodo_id" required></select></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="g-educador">Educador</label>
+          <select class="form-select" id="g-educador" name="educador_id"><option value="">Sin asignar</option></select></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="g-nombre">Nombre del grupo *</label>
+          <input class="form-control" id="g-nombre" name="nombre" required></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="g-salon">Salón</label>
+          <input class="form-control" id="g-salon" name="salon"></div>
+        <div class="col-6 col-md-2"><label class="form-label" for="g-cupo">Cupo máximo *</label>
+          <input class="form-control" type="number" min="1" max="500" id="g-cupo" name="cupo_maximo" required></div>
+        <div class="col-12 col-md-3"><label class="form-label" for="g-estado">Estado</label>
+          <select class="form-select" id="g-estado" name="estado">
+            <option value="abierto">Abierto (recibe inscripciones)</option>
+            <option value="cerrado">Cerrado</option><option value="finalizado">Finalizado</option></select></div>
+      </div>
+      <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <button type="button" class="btn btn-outline-secondary" id="cancelar">Cerrar</button>
+      </div>
+    </form>
+
+    <div id="bloque-horarios" class="mt-4" hidden>
+      <h3 class="h6">Horario del grupo</h3>
+      <ul id="lista-horarios" class="list-group mb-2"></ul>
+      <form id="form-horario" class="row g-2 align-items-end" novalidate>
+        <div class="col-12 col-sm-4"><label class="form-label" for="h-dia">Día</label>
+          <select class="form-select" id="h-dia" name="dia_semana">
+            <option value="1">Lunes</option><option value="2">Martes</option><option value="3">Miércoles</option>
+            <option value="4">Jueves</option><option value="5">Viernes</option><option value="6">Sábado</option>
+            <option value="7">Domingo</option></select></div>
+        <div class="col-6 col-sm-3"><label class="form-label" for="h-inicio">Inicio</label>
+          <input class="form-control" type="time" id="h-inicio" name="hora_inicio" required></div>
+        <div class="col-6 col-sm-3"><label class="form-label" for="h-fin">Fin</label>
+          <input class="form-control" type="time" id="h-fin" name="hora_fin" required></div>
+        <div class="col-12 col-sm-2"><button type="submit" class="btn btn-outline-primary w-100">Agregar</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="seccion-inscritos" class="card mb-4" hidden aria-labelledby="titulo-inscritos">
+  <div class="card-body">
+    <div class="d-flex justify-content-between flex-wrap gap-2">
+      <h2 class="h5" id="titulo-inscritos">Inscritos</h2>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="cerrar-inscritos">Cerrar</button>
+    </div>
+    <div class="table-responsive"><table class="table table-sm align-middle">
+      <caption class="visually-hidden">Estudiantes inscritos</caption>
+      <thead><tr><th scope="col">Estudiante</th><th scope="col">Documento</th><th scope="col">Estado</th>
+        <th scope="col">% asistencia</th><th scope="col">Acciones</th></tr></thead>
+      <tbody id="tabla-inscritos"></tbody></table></div>
+    <form id="form-buscar-estudiante" class="row g-2 align-items-end" role="search">
+      <div class="col-8 col-md-5"><label class="form-label" for="buscar-estudiante">Inscribir estudiante (nombre o documento)</label>
+        <input class="form-control" type="search" id="buscar-estudiante"></div>
+      <div class="col-4 col-md-2"><button class="btn btn-outline-primary w-100" type="submit">Buscar</button></div>
+    </form>
+    <ul id="resultados-estudiantes" class="list-group mt-2"></ul>
+  </div>
+</section>
+
+<form id="filtros" class="row g-2 align-items-end mb-3">
+  <div class="col-12 col-sm-6 col-md-3"><label class="form-label" for="filtro-periodo">Período</label>
+    <select class="form-select" id="filtro-periodo"><option value="">Todos</option></select></div>
+  <div class="col-12 col-sm-6 col-md-4"><label class="form-label" for="filtro-programa">Programa</label>
+    <select class="form-select" id="filtro-programa"><option value="">Todos</option></select></div>
+</form>
+<div class="table-responsive">
+  <table class="table table-striped align-middle">
+    <caption class="visually-hidden">Listado de grupos</caption>
+    <thead><tr><th scope="col">Grupo</th><th scope="col">Período</th><th scope="col">Docente</th><th scope="col">Salón</th>
+      <th scope="col">Horario</th><th scope="col">Inscritos</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</div>
+<div id="paginador"></div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/grupos.js') }}"></script>
+{% endblock %}

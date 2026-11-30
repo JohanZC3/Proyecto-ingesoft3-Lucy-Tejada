@@ -1,0 +1,90 @@
+[
+ {
+  "id": 1,
+  "usuario_id": 2,
+  "tipo_documento": "CC",
+  "numero_documento": "42001137",
+  "nombres": "Manuela",
+  "apellidos": "Arango Castaño",
+  "telefono": "3178695681",
+  "especialidad": "Danza clásica",
+  "activo": true
+ },
+ {
+  "id": 2,
+  "usuario_id": 3,
+  "tipo_documento": "CC",
+  "numero_documento": "42002274",
+  "nombres": "Laura",
+  "apellidos": "Cardona Montoya",
+  "telefono": "3193414184",
+  "especialidad": "Danza tradicional",
+  "activo": true
+ },
+ {
+  "id": 3,
+  "usuario_id": 4,
+  "tipo_documento": "CC",
+  "numero_documento": "42003411",
+  "nombres": "David",
+  "apellidos": "Toro Londoño",
+  "telefono": "3175888073",
+  "especialidad": "Música - cuerdas",
+  "activo": true
+ },
+ {
+  "id": 4,
+  "usuario_id": 5,
+  "tipo_documento": "CC",
+  "numero_documento": "42004548",
+  "nombres": "Andrés",
+  "apellidos": "Cardona Gómez",
+  "telefono": "3192437103",
+  "especialidad": "Música - piano y canto",
+  "activo": true
+ },
+ {
+  "id": 5,
+  "usuario_id": 6,
+  "tipo_documento": "CC",
+  "numero_documento": "42005685",
+  "nombres": "Daniela",
+  "apellidos": "García Giraldo",
+  "telefono": "3123160265",
+  "especialidad": "Teatro",
+  "activo": true
+ },
+ {
+  "id": 6,
+  "usuario_id": 7,
+  "tipo_documento": "CC",
+  "numero_documento": "42006822",
+  "nombres": "Andrés",
+  "apellidos": "Gómez Quintero",
+  "telefono": "3175805171",
+  "especialidad": "Artes plásticas",
+  "activo": true
+ },
+ {
+  "id": 7,
+  "usuario_id": 8,
+  "tipo_documento": "CC",
+  "numero_documento": "42007959",
+  "nombres": "Mateo",
+  "apellidos": "Osorio Henao",
+  "telefono": "3143757517",
+  "especialidad": "Danza urbana y latina",
+  "activo": true
+ },
+ {
+  "id": 8,
+  "usuario_id": 9,
+  "tipo_documento": "CC",
+  "numero_documento": "42009096",
+  "nombres": "Alejandro",
+  "apellidos": "Valencia Henao",
+  "telefono": "3178932553",
+  "especialidad": "Teatro y expresión corporal",
+  "activo": true
+ }
+]

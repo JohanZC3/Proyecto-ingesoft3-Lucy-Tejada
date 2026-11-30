@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block titulo %}Integración Alcaldía{% endblock %}
+{% block contenido %}
+<h1 class="h3">Integración con la plataforma de la Alcaldía</h1>
+<p class="text-body-secondary">
+  Intercambio por archivos CSV. No incluye migración automática de datos históricos.
+</p>
+<div id="mensaje" aria-live="polite"></div>
+
+<div class="row g-4">
+  <section class="col-12 col-lg-6" aria-labelledby="titulo-importar">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5" id="titulo-importar">Importar inscritos</h2>
+      <p class="small">
+        Use la <a id="enlace-plantilla" href="#">plantilla CSV</a>. Los estudiantes ya registrados (mismo documento
+        o correo) se omiten. A cada estudiante nuevo se le genera una clave temporal. Máximo 500 filas.
+      </p>
+      <form id="form-importar">
+        <div class="mb-3">
+          <label for="archivo" class="form-label">Archivo CSV</label>
+          <input class="form-control" type="file" id="archivo" accept=".csv,text/csv" required>
+        </div>
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="simular" checked>
+          <label class="form-check-label" for="simular">Solo validar (simulación, no guarda nada)</label>
+        </div>
+        <button class="btn btn-primary" type="submit">Procesar archivo</button>
+      </form>
+    </div></div>
+  </section>
+  <section class="col-12 col-lg-6" aria-labelledby="titulo-exportar">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5" id="titulo-exportar">Exportar estudiantes</h2>
+      <p class="small">CSV con los datos de los estudiantes, en el mismo formato de la importación.</p>
+      <a class="btn btn-outline-primary" id="enlace-exportar" href="#">Descargar CSV de estudiantes activos</a>
+    </div></div>
+  </section>
+</div>
+
+<section id="resultado" class="mt-4" hidden aria-labelledby="titulo-resultado">
+  <h2 class="h5" id="titulo-resultado">Resultado</h2>
+  <p id="resumen-resultado"></p>
+  <div id="detalle-resultado"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/integracion.js') }}"></script>
+{% endblock %}

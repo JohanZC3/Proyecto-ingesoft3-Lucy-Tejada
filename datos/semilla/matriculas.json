@@ -1,0 +1,2387 @@
+[
+ {
+  "id": 1,
+  "estudiante_id": 1,
+  "grupo_id": 4,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": "2026-08-26T09:00:00+00:00",
+  "motivo_retiro": "Motivos económicos"
+ },
+ {
+  "id": 2,
+  "estudiante_id": 1,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 3,
+  "estudiante_id": 2,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 4,
+  "estudiante_id": 2,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 5,
+  "estudiante_id": 3,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 6,
+  "estudiante_id": 3,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 7,
+  "estudiante_id": 4,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 8,
+  "estudiante_id": 4,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 9,
+  "estudiante_id": 5,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 10,
+  "estudiante_id": 6,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 11,
+  "estudiante_id": 6,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 12,
+  "estudiante_id": 7,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 13,
+  "estudiante_id": 7,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 14,
+  "estudiante_id": 8,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 15,
+  "estudiante_id": 8,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 16,
+  "estudiante_id": 9,
+  "grupo_id": 5,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 17,
+  "estudiante_id": 9,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-19T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 18,
+  "estudiante_id": 10,
+  "grupo_id": 5,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 19,
+  "estudiante_id": 10,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 20,
+  "estudiante_id": 11,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 21,
+  "estudiante_id": 11,
+  "grupo_id": 20,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": "2026-09-15T09:00:00+00:00",
+  "motivo_retiro": "Cruce con horario escolar"
+ },
+ {
+  "id": 22,
+  "estudiante_id": 12,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 23,
+  "estudiante_id": 13,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 24,
+  "estudiante_id": 13,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 25,
+  "estudiante_id": 13,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-18T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 26,
+  "estudiante_id": 14,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 27,
+  "estudiante_id": 15,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 28,
+  "estudiante_id": 16,
+  "grupo_id": 3,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 29,
+  "estudiante_id": 16,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 30,
+  "estudiante_id": 16,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-26T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 31,
+  "estudiante_id": 17,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 32,
+  "estudiante_id": 17,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 33,
+  "estudiante_id": 18,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 34,
+  "estudiante_id": 19,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 35,
+  "estudiante_id": 19,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 36,
+  "estudiante_id": 20,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 37,
+  "estudiante_id": 20,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 38,
+  "estudiante_id": 21,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 39,
+  "estudiante_id": 21,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 40,
+  "estudiante_id": 22,
+  "grupo_id": 5,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 41,
+  "estudiante_id": 23,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 42,
+  "estudiante_id": 23,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 43,
+  "estudiante_id": 24,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 44,
+  "estudiante_id": 24,
+  "grupo_id": 16,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": "2026-08-22T09:00:00+00:00",
+  "motivo_retiro": "Cambio de residencia"
+ },
+ {
+  "id": 45,
+  "estudiante_id": 24,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-02-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 46,
+  "estudiante_id": 25,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 47,
+  "estudiante_id": 26,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 48,
+  "estudiante_id": 26,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 49,
+  "estudiante_id": 27,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 50,
+  "estudiante_id": 27,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-21T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 51,
+  "estudiante_id": 28,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 52,
+  "estudiante_id": 28,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 53,
+  "estudiante_id": 28,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 54,
+  "estudiante_id": 29,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 55,
+  "estudiante_id": 30,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 56,
+  "estudiante_id": 30,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 57,
+  "estudiante_id": 30,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-24T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 58,
+  "estudiante_id": 31,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 59,
+  "estudiante_id": 31,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 60,
+  "estudiante_id": 32,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 61,
+  "estudiante_id": 33,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 62,
+  "estudiante_id": 33,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-19T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 63,
+  "estudiante_id": 34,
+  "grupo_id": 10,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": "2026-08-21T09:00:00+00:00",
+  "motivo_retiro": "Motivos económicos"
+ },
+ {
+  "id": 64,
+  "estudiante_id": 35,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 65,
+  "estudiante_id": 36,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 66,
+  "estudiante_id": 37,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 67,
+  "estudiante_id": 37,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 68,
+  "estudiante_id": 38,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 69,
+  "estudiante_id": 39,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 70,
+  "estudiante_id": 40,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 71,
+  "estudiante_id": 41,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 72,
+  "estudiante_id": 41,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 73,
+  "estudiante_id": 42,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 74,
+  "estudiante_id": 42,
+  "grupo_id": 12,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": "2026-08-05T09:00:00+00:00",
+  "motivo_retiro": "Cambio de residencia"
+ },
+ {
+  "id": 75,
+  "estudiante_id": 42,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-24T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 76,
+  "estudiante_id": 43,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 77,
+  "estudiante_id": 44,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 78,
+  "estudiante_id": 44,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 79,
+  "estudiante_id": 45,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 80,
+  "estudiante_id": 46,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 81,
+  "estudiante_id": 47,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 82,
+  "estudiante_id": 47,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-20T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 83,
+  "estudiante_id": 48,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 84,
+  "estudiante_id": 48,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 85,
+  "estudiante_id": 49,
+  "grupo_id": 15,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": "2026-09-15T09:00:00+00:00",
+  "motivo_retiro": "Cambio de residencia"
+ },
+ {
+  "id": 86,
+  "estudiante_id": 49,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 87,
+  "estudiante_id": 50,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 88,
+  "estudiante_id": 50,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 89,
+  "estudiante_id": 50,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 90,
+  "estudiante_id": 51,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 91,
+  "estudiante_id": 52,
+  "grupo_id": 2,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": "2026-08-10T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 92,
+  "estudiante_id": 52,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-24T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 93,
+  "estudiante_id": 53,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 94,
+  "estudiante_id": 53,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-23T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 95,
+  "estudiante_id": 54,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 96,
+  "estudiante_id": 54,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 97,
+  "estudiante_id": 55,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 98,
+  "estudiante_id": 55,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-20T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 99,
+  "estudiante_id": 56,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 100,
+  "estudiante_id": 57,
+  "grupo_id": 12,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": "2026-09-29T09:00:00+00:00",
+  "motivo_retiro": "Motivos económicos"
+ },
+ {
+  "id": 101,
+  "estudiante_id": 58,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 102,
+  "estudiante_id": 58,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 103,
+  "estudiante_id": 59,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 104,
+  "estudiante_id": 59,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-31T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 105,
+  "estudiante_id": 60,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 106,
+  "estudiante_id": 60,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 107,
+  "estudiante_id": 60,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-31T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 108,
+  "estudiante_id": 61,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 109,
+  "estudiante_id": 61,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 110,
+  "estudiante_id": 62,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 111,
+  "estudiante_id": 62,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 112,
+  "estudiante_id": 63,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 113,
+  "estudiante_id": 63,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-23T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 114,
+  "estudiante_id": 64,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 115,
+  "estudiante_id": 64,
+  "grupo_id": 15,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": "2026-08-21T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 116,
+  "estudiante_id": 64,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 117,
+  "estudiante_id": 65,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 118,
+  "estudiante_id": 65,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 119,
+  "estudiante_id": 66,
+  "grupo_id": 5,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 120,
+  "estudiante_id": 66,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 121,
+  "estudiante_id": 66,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-26T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 122,
+  "estudiante_id": 67,
+  "grupo_id": 6,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": "2026-09-26T09:00:00+00:00",
+  "motivo_retiro": "Dificultades de transporte"
+ },
+ {
+  "id": 123,
+  "estudiante_id": 67,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 124,
+  "estudiante_id": 68,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 125,
+  "estudiante_id": 68,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 126,
+  "estudiante_id": 69,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 127,
+  "estudiante_id": 70,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 128,
+  "estudiante_id": 71,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 129,
+  "estudiante_id": 71,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 130,
+  "estudiante_id": 71,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-26T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 131,
+  "estudiante_id": 72,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 132,
+  "estudiante_id": 73,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 133,
+  "estudiante_id": 73,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 134,
+  "estudiante_id": 73,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-18T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 135,
+  "estudiante_id": 74,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 136,
+  "estudiante_id": 74,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 137,
+  "estudiante_id": 75,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 138,
+  "estudiante_id": 75,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 139,
+  "estudiante_id": 76,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 140,
+  "estudiante_id": 76,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-19T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 141,
+  "estudiante_id": 77,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 142,
+  "estudiante_id": 78,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 143,
+  "estudiante_id": 78,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 144,
+  "estudiante_id": 79,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 145,
+  "estudiante_id": 79,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 146,
+  "estudiante_id": 80,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 147,
+  "estudiante_id": 81,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 148,
+  "estudiante_id": 81,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 149,
+  "estudiante_id": 82,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 150,
+  "estudiante_id": 82,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 151,
+  "estudiante_id": 83,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 152,
+  "estudiante_id": 84,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 153,
+  "estudiante_id": 84,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 154,
+  "estudiante_id": 85,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 155,
+  "estudiante_id": 85,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 156,
+  "estudiante_id": 86,
+  "grupo_id": 16,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": "2026-09-05T09:00:00+00:00",
+  "motivo_retiro": "Cambio de residencia"
+ },
+ {
+  "id": 157,
+  "estudiante_id": 87,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 158,
+  "estudiante_id": 87,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-26T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 159,
+  "estudiante_id": 88,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 160,
+  "estudiante_id": 88,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 161,
+  "estudiante_id": 89,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 162,
+  "estudiante_id": 89,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 163,
+  "estudiante_id": 89,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 164,
+  "estudiante_id": 90,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 165,
+  "estudiante_id": 91,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 166,
+  "estudiante_id": 92,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 167,
+  "estudiante_id": 92,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 168,
+  "estudiante_id": 92,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-02-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 169,
+  "estudiante_id": 93,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 170,
+  "estudiante_id": 93,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-18T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 171,
+  "estudiante_id": 94,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 172,
+  "estudiante_id": 94,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 173,
+  "estudiante_id": 94,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 174,
+  "estudiante_id": 95,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 175,
+  "estudiante_id": 95,
+  "grupo_id": 19,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 176,
+  "estudiante_id": 96,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 177,
+  "estudiante_id": 96,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 178,
+  "estudiante_id": 96,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 179,
+  "estudiante_id": 97,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 180,
+  "estudiante_id": 97,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 181,
+  "estudiante_id": 98,
+  "grupo_id": 10,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": "2026-08-14T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 182,
+  "estudiante_id": 98,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 183,
+  "estudiante_id": 99,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 184,
+  "estudiante_id": 100,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 185,
+  "estudiante_id": 100,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 186,
+  "estudiante_id": 101,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 187,
+  "estudiante_id": 102,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 188,
+  "estudiante_id": 103,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 189,
+  "estudiante_id": 103,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 190,
+  "estudiante_id": 104,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 191,
+  "estudiante_id": 105,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 192,
+  "estudiante_id": 105,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 193,
+  "estudiante_id": 106,
+  "grupo_id": 16,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": "2026-08-11T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 194,
+  "estudiante_id": 107,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 195,
+  "estudiante_id": 108,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 196,
+  "estudiante_id": 108,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 197,
+  "estudiante_id": 108,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-21T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 198,
+  "estudiante_id": 109,
+  "grupo_id": 1,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 199,
+  "estudiante_id": 109,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 200,
+  "estudiante_id": 110,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 201,
+  "estudiante_id": 111,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 202,
+  "estudiante_id": 111,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 203,
+  "estudiante_id": 112,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 204,
+  "estudiante_id": 113,
+  "grupo_id": 3,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 205,
+  "estudiante_id": 113,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 206,
+  "estudiante_id": 113,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 207,
+  "estudiante_id": 114,
+  "grupo_id": 8,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 208,
+  "estudiante_id": 114,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 209,
+  "estudiante_id": 114,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 210,
+  "estudiante_id": 115,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 211,
+  "estudiante_id": 115,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-02-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 212,
+  "estudiante_id": 116,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 213,
+  "estudiante_id": 116,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-31T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 214,
+  "estudiante_id": 117,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 215,
+  "estudiante_id": 118,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 216,
+  "estudiante_id": 118,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 217,
+  "estudiante_id": 119,
+  "grupo_id": 9,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": "2026-08-15T09:00:00+00:00",
+  "motivo_retiro": "Cruce con horario escolar"
+ },
+ {
+  "id": 218,
+  "estudiante_id": 119,
+  "grupo_id": 3,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 219,
+  "estudiante_id": 119,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-23T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 220,
+  "estudiante_id": 120,
+  "grupo_id": 14,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 221,
+  "estudiante_id": 121,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 222,
+  "estudiante_id": 122,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 223,
+  "estudiante_id": 123,
+  "grupo_id": 12,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-01T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 224,
+  "estudiante_id": 124,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 225,
+  "estudiante_id": 124,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-25T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 226,
+  "estudiante_id": 125,
+  "grupo_id": 4,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": "2026-09-25T09:00:00+00:00",
+  "motivo_retiro": "Motivos económicos"
+ },
+ {
+  "id": 227,
+  "estudiante_id": 126,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 228,
+  "estudiante_id": 127,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 229,
+  "estudiante_id": 127,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 230,
+  "estudiante_id": 127,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 231,
+  "estudiante_id": 128,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 232,
+  "estudiante_id": 129,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 233,
+  "estudiante_id": 129,
+  "grupo_id": 16,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-06T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 234,
+  "estudiante_id": 130,
+  "grupo_id": 18,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": "2026-08-02T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 235,
+  "estudiante_id": 130,
+  "grupo_id": 22,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-27T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 236,
+  "estudiante_id": 131,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-03T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 237,
+  "estudiante_id": 131,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 238,
+  "estudiante_id": 132,
+  "grupo_id": 7,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 239,
+  "estudiante_id": 132,
+  "grupo_id": 23,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-20T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 240,
+  "estudiante_id": 133,
+  "grupo_id": 9,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 241,
+  "estudiante_id": 134,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 242,
+  "estudiante_id": 135,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 243,
+  "estudiante_id": 135,
+  "grupo_id": 25,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-26T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 244,
+  "estudiante_id": 136,
+  "grupo_id": 18,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 245,
+  "estudiante_id": 137,
+  "grupo_id": 17,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-12T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 246,
+  "estudiante_id": 138,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 247,
+  "estudiante_id": 139,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-11T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 248,
+  "estudiante_id": 139,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 249,
+  "estudiante_id": 139,
+  "grupo_id": 24,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-20T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 250,
+  "estudiante_id": 140,
+  "grupo_id": 4,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 251,
+  "estudiante_id": 140,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-29T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 252,
+  "estudiante_id": 141,
+  "grupo_id": 9,
+  "estado": "retirada",
+  "fecha_matricula": "2026-06-29T09:00:00+00:00",
+  "fecha_retiro": "2026-09-09T09:00:00+00:00",
+  "motivo_retiro": "Cruce con horario escolar"
+ },
+ {
+  "id": 253,
+  "estudiante_id": 142,
+  "grupo_id": 13,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-08T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 254,
+  "estudiante_id": 143,
+  "grupo_id": 10,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-04T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 255,
+  "estudiante_id": 143,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-21T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 256,
+  "estudiante_id": 144,
+  "grupo_id": 6,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-09T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 257,
+  "estudiante_id": 145,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-30T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 258,
+  "estudiante_id": 145,
+  "grupo_id": 21,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 259,
+  "estudiante_id": 146,
+  "grupo_id": 8,
+  "estado": "retirada",
+  "fecha_matricula": "2026-07-07T09:00:00+00:00",
+  "fecha_retiro": "2026-08-30T09:00:00+00:00",
+  "motivo_retiro": "Motivos de salud"
+ },
+ {
+  "id": 260,
+  "estudiante_id": 146,
+  "grupo_id": 26,
+  "estado": "finalizada",
+  "fecha_matricula": "2026-01-24T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 261,
+  "estudiante_id": 147,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 262,
+  "estudiante_id": 147,
+  "grupo_id": 11,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-10T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 263,
+  "estudiante_id": 148,
+  "grupo_id": 15,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-05T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 264,
+  "estudiante_id": 148,
+  "grupo_id": 20,
+  "estado": "activa",
+  "fecha_matricula": "2026-07-02T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ },
+ {
+  "id": 265,
+  "estudiante_id": 149,
+  "grupo_id": 2,
+  "estado": "activa",
+  "fecha_matricula": "2026-06-28T09:00:00+00:00",
+  "fecha_retiro": null,
+  "motivo_retiro": null
+ }
+]

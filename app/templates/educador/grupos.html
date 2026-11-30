@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block titulo %}Mis grupos{% endblock %}
+{% block contenido %}
+<h1 class="h3">Mis grupos</h1>
+<div id="mensaje" aria-live="polite"></div>
+<div id="grupos" class="row g-3"><p class="text-body-secondary">Cargando…</p></div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/educador/grupos.js') }}"></script>
+{% endblock %}

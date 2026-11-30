@@ -1,0 +1,16 @@
+[
+ {
+  "id": 1,
+  "nombre": "2026-1",
+  "fecha_inicio": "2026-02-02",
+  "fecha_fin": "2026-06-12",
+  "activo": false
+ },
+ {
+  "id": 2,
+  "nombre": "2026-2",
+  "fecha_inicio": "2026-07-13",
+  "fecha_fin": "2026-12-11",
+  "activo": true
+ }
+]

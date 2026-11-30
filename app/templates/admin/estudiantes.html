@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block titulo %}Estudiantes{% endblock %}
+{% block contenido %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+  <h1 class="h3 mb-0">Estudiantes</h1>
+  <button class="btn btn-primary" type="button" id="nuevo">Registrar estudiante</button>
+</div>
+<div id="mensaje" aria-live="polite"></div>
+
+<section id="seccion-formulario" class="card mb-4" hidden aria-labelledby="titulo-formulario">
+  <div class="card-body">
+    <h2 class="h5" id="titulo-formulario">Registrar estudiante</h2>
+    <form id="formulario" novalidate>
+      <div class="row g-3">
+        <div class="col-12 col-md-6"><label class="form-label" for="f-nombres">Nombres *</label>
+          <input class="form-control" id="f-nombres" name="nombres" required maxlength="120"></div>
+        <div class="col-12 col-md-6"><label class="form-label" for="f-apellidos">Apellidos *</label>
+          <input class="form-control" id="f-apellidos" name="apellidos" required maxlength="120"></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="f-tipo">Tipo de documento *</label>
+          <select class="form-select" id="f-tipo" name="tipo_documento">
+            <option value="CC">CC</option><option value="TI">TI</option><option value="RC">RC</option>
+            <option value="CE">CE</option><option value="PA">PA</option><option value="PPT">PPT</option></select></div>
+        <div class="col-6 col-md-3"><label class="form-label" for="f-documento">Número de documento *</label>
+          <input class="form-control" id="f-documento" name="numero_documento" required></div>
+        <div class="col-12 col-md-3"><label class="form-label" for="f-nacimiento">Fecha de nacimiento *</label>
+          <input class="form-control" type="date" id="f-nacimiento" name="fecha_nacimiento" required></div>
+        <div class="col-12 col-md-3"><label class="form-label" for="f-email">Correo electrónico *</label>
+          <input class="form-control" type="email" id="f-email" name="email" required></div>
+        <div class="col-12 col-md-3"><label class="form-label" for="f-telefono">Teléfono</label>
+          <input class="form-control" type="tel" id="f-telefono" name="telefono"></div>
+        <div class="col-12 col-md-5"><label class="form-label" for="f-direccion">Dirección</label>
+          <input class="form-control" id="f-direccion" name="direccion"></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="f-barrio">Barrio</label>
+          <input class="form-control" id="f-barrio" name="barrio"></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="f-comuna">Comuna</label>
+          <input class="form-control" id="f-comuna" name="comuna"></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="f-municipio">Municipio *</label>
+          <input class="form-control" id="f-municipio" name="municipio" value="Pereira" required></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="f-acudiente">Nombre del acudiente</label>
+          <input class="form-control" id="f-acudiente" name="nombre_acudiente" aria-describedby="ayuda-acudiente">
+          <div id="ayuda-acudiente" class="form-text">Obligatorio para menores de edad.</div></div>
+        <div class="col-12 col-md-4"><label class="form-label" for="f-tel-acudiente">Teléfono del acudiente</label>
+          <input class="form-control" type="tel" id="f-tel-acudiente" name="telefono_acudiente"></div>
+        <div class="col-12" id="bloque-consentimiento">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="f-consentimiento" name="acepta_tratamiento_datos">
+            <label class="form-check-label" for="f-consentimiento">
+              El titular (o su acudiente, si es menor de edad) autoriza el tratamiento de sus datos personales
+              para la gestión académica del Centro Cultural Lucy Tejada, conforme a la Ley 1581 de 2012 y la
+              política de tratamiento de datos (versión 1.0). *
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <button type="button" class="btn btn-outline-secondary" id="cancelar">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<form id="buscador" class="row g-2 align-items-end mb-3" role="search">
+  <div class="col-12 col-sm-6 col-md-5">
+    <label for="buscar" class="form-label">Buscar por nombre, documento o correo</label>
+    <input type="search" id="buscar" class="form-control">
+  </div>
+  <div class="col-8 col-sm-3 col-md-3">
+    <label for="filtro-activo" class="form-label">Estado</label>
+    <select id="filtro-activo" class="form-select">
+      <option value="true">Activos</option><option value="false">Inactivos</option><option value="">Todos</option>
+    </select>
+  </div>
+  <div class="col-4 col-sm-3 col-md-2"><button type="submit" class="btn btn-outline-primary w-100">Buscar</button></div>
+</form>
+<div class="table-responsive">
+  <table class="table table-striped align-middle">
+    <caption class="visually-hidden">Listado de estudiantes</caption>
+    <thead><tr>
+      <th scope="col">Documento</th><th scope="col">Nombre</th><th scope="col">Correo</th>
+      <th scope="col">Ubicación</th><th scope="col">Estado</th><th scope="col">Acciones</th>
+    </tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</div>
+<div id="paginador"></div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/estudiantes.js') }}"></script>
+{% endblock %}

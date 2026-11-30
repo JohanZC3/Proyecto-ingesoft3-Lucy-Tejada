@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block titulo %}Cambiar clave{% endblock %}
+{% block contenido %}
+<div class="row justify-content-center">
+  <div class="col-12 col-sm-10 col-md-7 col-lg-5">
+    <h1 class="h3 mb-3">Cambiar clave</h1>
+    {% if usuario.debe_cambiar_clave %}
+      <div class="alert alert-info" role="status">
+        Está usando una clave temporal. Por seguridad, debe definir una clave nueva antes de continuar.
+      </div>
+    {% endif %}
+    <div id="mensaje" aria-live="polite"></div>
+    <form id="form-clave" class="card card-body" novalidate>
+      <div class="mb-3">
+        <label for="clave_actual" class="form-label">Clave actual{% if usuario.debe_cambiar_clave %} (temporal){% endif %}</label>
+        <input type="password" class="form-control" id="clave_actual" autocomplete="current-password" required>
+      </div>
+      <div class="mb-3">
+        <label for="clave_nueva" class="form-label">Clave nueva</label>
+        <input type="password" class="form-control" id="clave_nueva" autocomplete="new-password"
+               required minlength="8" aria-describedby="ayuda-clave">
+        <div id="ayuda-clave" class="form-text">
+          Mínimo 8 caracteres, con al menos una mayúscula, una minúscula y un número.
+        </div>
+      </div>
+      <div class="mb-3">
+        <label for="clave_confirmacion" class="form-label">Confirmar clave nueva</label>
+        <input type="password" class="form-control" id="clave_confirmacion" autocomplete="new-password" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Guardar clave</button>
+    </form>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/cambiar_clave.js') }}"></script>
+{% endblock %}

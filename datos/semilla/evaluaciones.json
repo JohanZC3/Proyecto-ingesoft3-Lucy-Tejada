@@ -1,0 +1,3359 @@
+[
+ {
+  "id": 1,
+  "matricula_id": 2,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 2,
+  "matricula_id": 3,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 3,
+  "matricula_id": 3,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 4,
+  "matricula_id": 4,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 5,
+  "matricula_id": 5,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 6,
+  "matricula_id": 5,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 7,
+  "matricula_id": 6,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 8,
+  "matricula_id": 6,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 9,
+  "matricula_id": 7,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 10,
+  "matricula_id": 7,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 11,
+  "matricula_id": 8,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 12,
+  "matricula_id": 8,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 13,
+  "matricula_id": 9,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 14,
+  "matricula_id": 9,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 15,
+  "matricula_id": 10,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 16,
+  "matricula_id": 10,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 17,
+  "matricula_id": 11,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 18,
+  "matricula_id": 11,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 19,
+  "matricula_id": 12,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 20,
+  "matricula_id": 13,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 21,
+  "matricula_id": 13,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 22,
+  "matricula_id": 14,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 23,
+  "matricula_id": 14,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 24,
+  "matricula_id": 15,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 25,
+  "matricula_id": 16,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 26,
+  "matricula_id": 17,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 27,
+  "matricula_id": 18,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 28,
+  "matricula_id": 18,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 29,
+  "matricula_id": 19,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 30,
+  "matricula_id": 19,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 31,
+  "matricula_id": 20,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 32,
+  "matricula_id": 22,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 33,
+  "matricula_id": 23,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 34,
+  "matricula_id": 23,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 35,
+  "matricula_id": 24,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 36,
+  "matricula_id": 25,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 37,
+  "matricula_id": 26,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 38,
+  "matricula_id": 26,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 39,
+  "matricula_id": 27,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 40,
+  "matricula_id": 28,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 41,
+  "matricula_id": 28,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 42,
+  "matricula_id": 29,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 43,
+  "matricula_id": 30,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 44,
+  "matricula_id": 31,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 45,
+  "matricula_id": 31,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 46,
+  "matricula_id": 32,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 47,
+  "matricula_id": 32,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 48,
+  "matricula_id": 33,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 49,
+  "matricula_id": 34,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 50,
+  "matricula_id": 35,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 51,
+  "matricula_id": 36,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 52,
+  "matricula_id": 36,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 53,
+  "matricula_id": 37,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 54,
+  "matricula_id": 37,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 55,
+  "matricula_id": 38,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 56,
+  "matricula_id": 39,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 57,
+  "matricula_id": 40,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 58,
+  "matricula_id": 40,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 59,
+  "matricula_id": 41,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 60,
+  "matricula_id": 42,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 61,
+  "matricula_id": 42,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 62,
+  "matricula_id": 43,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 63,
+  "matricula_id": 43,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 64,
+  "matricula_id": 45,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 65,
+  "matricula_id": 45,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 66,
+  "matricula_id": 46,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 67,
+  "matricula_id": 46,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 68,
+  "matricula_id": 47,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 69,
+  "matricula_id": 48,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 70,
+  "matricula_id": 48,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 71,
+  "matricula_id": 49,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 72,
+  "matricula_id": 50,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 73,
+  "matricula_id": 51,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 74,
+  "matricula_id": 52,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 75,
+  "matricula_id": 53,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 76,
+  "matricula_id": 53,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 77,
+  "matricula_id": 54,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 78,
+  "matricula_id": 54,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 79,
+  "matricula_id": 55,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 80,
+  "matricula_id": 56,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 81,
+  "matricula_id": 56,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 82,
+  "matricula_id": 57,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 83,
+  "matricula_id": 58,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 84,
+  "matricula_id": 59,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 85,
+  "matricula_id": 59,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 86,
+  "matricula_id": 60,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 87,
+  "matricula_id": 61,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 88,
+  "matricula_id": 61,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 89,
+  "matricula_id": 62,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 90,
+  "matricula_id": 62,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 91,
+  "matricula_id": 64,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 92,
+  "matricula_id": 64,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 93,
+  "matricula_id": 65,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 94,
+  "matricula_id": 65,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 95,
+  "matricula_id": 66,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 96,
+  "matricula_id": 67,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 97,
+  "matricula_id": 68,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 98,
+  "matricula_id": 69,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 99,
+  "matricula_id": 69,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 100,
+  "matricula_id": 70,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 101,
+  "matricula_id": 70,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 102,
+  "matricula_id": 71,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 103,
+  "matricula_id": 72,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 104,
+  "matricula_id": 72,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 105,
+  "matricula_id": 73,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 106,
+  "matricula_id": 75,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 107,
+  "matricula_id": 76,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 108,
+  "matricula_id": 76,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 109,
+  "matricula_id": 77,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 110,
+  "matricula_id": 77,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 111,
+  "matricula_id": 78,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 112,
+  "matricula_id": 79,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 113,
+  "matricula_id": 79,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 114,
+  "matricula_id": 80,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 115,
+  "matricula_id": 81,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 116,
+  "matricula_id": 81,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 117,
+  "matricula_id": 82,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 118,
+  "matricula_id": 83,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 119,
+  "matricula_id": 84,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 120,
+  "matricula_id": 86,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 121,
+  "matricula_id": 87,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 122,
+  "matricula_id": 88,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 123,
+  "matricula_id": 89,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 124,
+  "matricula_id": 89,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 125,
+  "matricula_id": 90,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 126,
+  "matricula_id": 92,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 127,
+  "matricula_id": 92,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 128,
+  "matricula_id": 93,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 129,
+  "matricula_id": 94,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 130,
+  "matricula_id": 95,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 131,
+  "matricula_id": 95,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 132,
+  "matricula_id": 96,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 133,
+  "matricula_id": 96,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 134,
+  "matricula_id": 97,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 135,
+  "matricula_id": 98,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 136,
+  "matricula_id": 98,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 137,
+  "matricula_id": 99,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 138,
+  "matricula_id": 99,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 139,
+  "matricula_id": 101,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 140,
+  "matricula_id": 101,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 141,
+  "matricula_id": 102,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 142,
+  "matricula_id": 103,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 143,
+  "matricula_id": 104,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 144,
+  "matricula_id": 104,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 145,
+  "matricula_id": 105,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 146,
+  "matricula_id": 105,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 147,
+  "matricula_id": 106,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 148,
+  "matricula_id": 107,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 149,
+  "matricula_id": 107,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 150,
+  "matricula_id": 108,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 151,
+  "matricula_id": 109,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 152,
+  "matricula_id": 110,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 153,
+  "matricula_id": 110,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 154,
+  "matricula_id": 111,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 155,
+  "matricula_id": 112,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 156,
+  "matricula_id": 112,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 157,
+  "matricula_id": 113,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 158,
+  "matricula_id": 113,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 159,
+  "matricula_id": 114,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 160,
+  "matricula_id": 114,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 161,
+  "matricula_id": 116,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 162,
+  "matricula_id": 116,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 163,
+  "matricula_id": 117,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 164,
+  "matricula_id": 117,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 165,
+  "matricula_id": 118,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 166,
+  "matricula_id": 118,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 167,
+  "matricula_id": 119,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 168,
+  "matricula_id": 119,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 169,
+  "matricula_id": 120,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 170,
+  "matricula_id": 120,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 171,
+  "matricula_id": 121,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 172,
+  "matricula_id": 123,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 173,
+  "matricula_id": 123,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 174,
+  "matricula_id": 124,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 175,
+  "matricula_id": 125,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 176,
+  "matricula_id": 125,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 177,
+  "matricula_id": 126,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 178,
+  "matricula_id": 127,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 179,
+  "matricula_id": 128,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 180,
+  "matricula_id": 128,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 181,
+  "matricula_id": 129,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 182,
+  "matricula_id": 129,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 183,
+  "matricula_id": 130,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 184,
+  "matricula_id": 130,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 185,
+  "matricula_id": 131,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 186,
+  "matricula_id": 131,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 187,
+  "matricula_id": 132,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 188,
+  "matricula_id": 133,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 189,
+  "matricula_id": 134,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 190,
+  "matricula_id": 135,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 191,
+  "matricula_id": 135,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 192,
+  "matricula_id": 136,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 193,
+  "matricula_id": 136,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 194,
+  "matricula_id": 137,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 195,
+  "matricula_id": 138,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 196,
+  "matricula_id": 138,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 197,
+  "matricula_id": 139,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 198,
+  "matricula_id": 139,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 199,
+  "matricula_id": 140,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 200,
+  "matricula_id": 141,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 201,
+  "matricula_id": 142,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 202,
+  "matricula_id": 143,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 203,
+  "matricula_id": 144,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 204,
+  "matricula_id": 144,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 205,
+  "matricula_id": 145,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 206,
+  "matricula_id": 146,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 207,
+  "matricula_id": 147,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 208,
+  "matricula_id": 148,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 209,
+  "matricula_id": 148,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 210,
+  "matricula_id": 149,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 211,
+  "matricula_id": 149,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 212,
+  "matricula_id": 150,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 213,
+  "matricula_id": 151,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 214,
+  "matricula_id": 152,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 215,
+  "matricula_id": 153,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 216,
+  "matricula_id": 153,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 217,
+  "matricula_id": 154,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 218,
+  "matricula_id": 155,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 219,
+  "matricula_id": 157,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 220,
+  "matricula_id": 157,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 221,
+  "matricula_id": 158,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 222,
+  "matricula_id": 158,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 223,
+  "matricula_id": 159,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 224,
+  "matricula_id": 160,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 225,
+  "matricula_id": 160,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 226,
+  "matricula_id": 161,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 227,
+  "matricula_id": 161,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 228,
+  "matricula_id": 162,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 229,
+  "matricula_id": 163,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 230,
+  "matricula_id": 163,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 231,
+  "matricula_id": 164,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 232,
+  "matricula_id": 165,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 233,
+  "matricula_id": 166,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 234,
+  "matricula_id": 167,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 235,
+  "matricula_id": 168,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 236,
+  "matricula_id": 168,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 237,
+  "matricula_id": 169,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 238,
+  "matricula_id": 169,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 239,
+  "matricula_id": 170,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 240,
+  "matricula_id": 171,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 241,
+  "matricula_id": 171,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 242,
+  "matricula_id": 172,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 243,
+  "matricula_id": 173,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 244,
+  "matricula_id": 174,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 245,
+  "matricula_id": 175,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 246,
+  "matricula_id": 176,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 247,
+  "matricula_id": 177,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 248,
+  "matricula_id": 177,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 249,
+  "matricula_id": 178,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 250,
+  "matricula_id": 178,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 251,
+  "matricula_id": 179,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 252,
+  "matricula_id": 180,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 253,
+  "matricula_id": 182,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 254,
+  "matricula_id": 182,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 255,
+  "matricula_id": 183,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 256,
+  "matricula_id": 184,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 257,
+  "matricula_id": 185,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 258,
+  "matricula_id": 185,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 259,
+  "matricula_id": 186,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 260,
+  "matricula_id": 187,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 261,
+  "matricula_id": 188,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 262,
+  "matricula_id": 188,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 263,
+  "matricula_id": 189,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 264,
+  "matricula_id": 190,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 265,
+  "matricula_id": 191,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 266,
+  "matricula_id": 191,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 267,
+  "matricula_id": 192,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 268,
+  "matricula_id": 194,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 269,
+  "matricula_id": 194,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 270,
+  "matricula_id": 195,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 271,
+  "matricula_id": 195,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 272,
+  "matricula_id": 196,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 273,
+  "matricula_id": 197,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 274,
+  "matricula_id": 198,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 275,
+  "matricula_id": 199,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 276,
+  "matricula_id": 199,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 277,
+  "matricula_id": 200,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 278,
+  "matricula_id": 201,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 279,
+  "matricula_id": 202,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 280,
+  "matricula_id": 202,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 281,
+  "matricula_id": 203,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 282,
+  "matricula_id": 203,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 283,
+  "matricula_id": 204,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 284,
+  "matricula_id": 205,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 285,
+  "matricula_id": 206,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 286,
+  "matricula_id": 207,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 287,
+  "matricula_id": 207,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 288,
+  "matricula_id": 208,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 289,
+  "matricula_id": 208,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 290,
+  "matricula_id": 209,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 291,
+  "matricula_id": 209,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 292,
+  "matricula_id": 210,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 293,
+  "matricula_id": 210,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 294,
+  "matricula_id": 211,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 295,
+  "matricula_id": 211,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 296,
+  "matricula_id": 212,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 297,
+  "matricula_id": 213,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 298,
+  "matricula_id": 213,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 299,
+  "matricula_id": 214,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 300,
+  "matricula_id": 215,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 301,
+  "matricula_id": 216,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 302,
+  "matricula_id": 218,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 303,
+  "matricula_id": 219,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 304,
+  "matricula_id": 220,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 305,
+  "matricula_id": 220,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 306,
+  "matricula_id": 221,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 307,
+  "matricula_id": 222,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 308,
+  "matricula_id": 222,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 309,
+  "matricula_id": 223,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 310,
+  "matricula_id": 223,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 311,
+  "matricula_id": 224,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 312,
+  "matricula_id": 224,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 313,
+  "matricula_id": 225,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 314,
+  "matricula_id": 227,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 315,
+  "matricula_id": 228,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 316,
+  "matricula_id": 228,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 317,
+  "matricula_id": 229,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 318,
+  "matricula_id": 229,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 319,
+  "matricula_id": 230,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 320,
+  "matricula_id": 230,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 321,
+  "matricula_id": 231,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 322,
+  "matricula_id": 232,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 323,
+  "matricula_id": 232,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 324,
+  "matricula_id": 233,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 325,
+  "matricula_id": 233,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 326,
+  "matricula_id": 235,
+  "educador_id": 3,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 327,
+  "matricula_id": 235,
+  "educador_id": 3,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 328,
+  "matricula_id": 236,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 329,
+  "matricula_id": 236,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 330,
+  "matricula_id": 237,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 331,
+  "matricula_id": 238,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 332,
+  "matricula_id": 238,
+  "educador_id": 4,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 333,
+  "matricula_id": 239,
+  "educador_id": 4,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 334,
+  "matricula_id": 240,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 335,
+  "matricula_id": 241,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 336,
+  "matricula_id": 241,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 337,
+  "matricula_id": 242,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 338,
+  "matricula_id": 242,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 339,
+  "matricula_id": 243,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 340,
+  "matricula_id": 243,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 341,
+  "matricula_id": 244,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 342,
+  "matricula_id": 245,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 343,
+  "matricula_id": 245,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 344,
+  "matricula_id": 246,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 345,
+  "matricula_id": 246,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 346,
+  "matricula_id": 247,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 347,
+  "matricula_id": 247,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 348,
+  "matricula_id": 248,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 349,
+  "matricula_id": 248,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 350,
+  "matricula_id": 249,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 351,
+  "matricula_id": 250,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 352,
+  "matricula_id": 250,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 353,
+  "matricula_id": 251,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 354,
+  "matricula_id": 251,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 355,
+  "matricula_id": 253,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 356,
+  "matricula_id": 254,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 357,
+  "matricula_id": 254,
+  "educador_id": 1,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 358,
+  "matricula_id": 255,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 359,
+  "matricula_id": 256,
+  "educador_id": 7,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 360,
+  "matricula_id": 256,
+  "educador_id": 7,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 361,
+  "matricula_id": 257,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 362,
+  "matricula_id": 258,
+  "educador_id": 1,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 363,
+  "matricula_id": 260,
+  "educador_id": 2,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 364,
+  "matricula_id": 260,
+  "educador_id": 2,
+  "corte": "Corte 2",
+  "nivel_desempeno": "en_proceso",
+  "comentario": "Avanza de forma constante; debe reforzar la práctica fuera de clase.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 365,
+  "matricula_id": 261,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 366,
+  "matricula_id": 261,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 367,
+  "matricula_id": 262,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 368,
+  "matricula_id": 262,
+  "educador_id": 6,
+  "corte": "Corte 2",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 369,
+  "matricula_id": 263,
+  "educador_id": 8,
+  "corte": "Corte 1",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 370,
+  "matricula_id": 263,
+  "educador_id": 8,
+  "corte": "Corte 2",
+  "nivel_desempeno": "destacado",
+  "comentario": "Desempeño sobresaliente; apoya a sus compañeros y propone ideas.",
+  "fecha": "2026-11-15"
+ },
+ {
+  "id": 371,
+  "matricula_id": 264,
+  "educador_id": 6,
+  "corte": "Corte 1",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 372,
+  "matricula_id": 265,
+  "educador_id": 5,
+  "corte": "Corte 1",
+  "nivel_desempeno": "logrado",
+  "comentario": "Cumple los objetivos del corte con buena disposición y compromiso.",
+  "fecha": "2026-09-15"
+ },
+ {
+  "id": 373,
+  "matricula_id": 265,
+  "educador_id": 5,
+  "corte": "Corte 2",
+  "nivel_desempeno": "inicial",
+  "comentario": "Está empezando a familiarizarse con los fundamentos; requiere acompañamiento.",
+  "fecha": "2026-11-15"
+ }
+]

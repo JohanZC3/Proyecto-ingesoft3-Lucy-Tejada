@@ -1,0 +1,72 @@
+[
+ {
+  "id": 1,
+  "nombre": "Ballet clásico",
+  "area": "danza",
+  "descripcion": "Técnica clásica, postura y expresión escénica.",
+  "activo": true
+ },
+ {
+  "id": 2,
+  "nombre": "Danza folclórica colombiana",
+  "area": "danza",
+  "descripcion": "Ritmos tradicionales de las regiones de Colombia.",
+  "activo": true
+ },
+ {
+  "id": 3,
+  "nombre": "Salsa y ritmos latinos",
+  "area": "danza",
+  "descripcion": "Salsa caleña, merengue y bachata.",
+  "activo": true
+ },
+ {
+  "id": 4,
+  "nombre": "Guitarra",
+  "area": "musica",
+  "descripcion": "Guitarra acústica desde nivel inicial.",
+  "activo": true
+ },
+ {
+  "id": 5,
+  "nombre": "Piano",
+  "area": "musica",
+  "descripcion": "Lectura musical e interpretación en piano.",
+  "activo": true
+ },
+ {
+  "id": 6,
+  "nombre": "Técnica vocal y coro",
+  "area": "musica",
+  "descripcion": "Respiración, afinación y canto coral.",
+  "activo": true
+ },
+ {
+  "id": 7,
+  "nombre": "Teatro infantil",
+  "area": "teatro",
+  "descripcion": "Juego dramático y montaje de obras cortas.",
+  "activo": true
+ },
+ {
+  "id": 8,
+  "nombre": "Actuación y expresión corporal",
+  "area": "teatro",
+  "descripcion": "Improvisación, voz y cuerpo en escena.",
+  "activo": true
+ },
+ {
+  "id": 9,
+  "nombre": "Dibujo y pintura",
+  "area": "artes_plasticas",
+  "descripcion": "Dibujo, acuarela y pintura al óleo.",
+  "activo": true
+ },
+ {
+  "id": 10,
+  "nombre": "Cerámica y modelado",
+  "area": "artes_plasticas",
+  "descripcion": "Modelado en arcilla y técnicas de cerámica.",
+  "activo": true
+ }
+]

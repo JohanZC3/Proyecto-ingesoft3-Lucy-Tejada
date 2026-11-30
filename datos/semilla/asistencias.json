@@ -1,0 +1,8930 @@
+[
+ {
+  "id": 1,
+  "sesion_id": 1,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 2,
+  "sesion_id": 1,
+  "matricula_id": 93,
+  "estado": "presente"
+ },
+ {
+  "id": 3,
+  "sesion_id": 1,
+  "matricula_id": 142,
+  "estado": "presente"
+ },
+ {
+  "id": 4,
+  "sesion_id": 1,
+  "matricula_id": 159,
+  "estado": "excusa"
+ },
+ {
+  "id": 5,
+  "sesion_id": 1,
+  "matricula_id": 164,
+  "estado": "excusa"
+ },
+ {
+  "id": 6,
+  "sesion_id": 1,
+  "matricula_id": 198,
+  "estado": "presente"
+ },
+ {
+  "id": 7,
+  "sesion_id": 2,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 8,
+  "sesion_id": 2,
+  "matricula_id": 93,
+  "estado": "excusa"
+ },
+ {
+  "id": 9,
+  "sesion_id": 2,
+  "matricula_id": 142,
+  "estado": "presente"
+ },
+ {
+  "id": 10,
+  "sesion_id": 2,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 11,
+  "sesion_id": 2,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 12,
+  "sesion_id": 2,
+  "matricula_id": 198,
+  "estado": "presente"
+ },
+ {
+  "id": 13,
+  "sesion_id": 3,
+  "matricula_id": 80,
+  "estado": "ausente"
+ },
+ {
+  "id": 14,
+  "sesion_id": 3,
+  "matricula_id": 93,
+  "estado": "ausente"
+ },
+ {
+  "id": 15,
+  "sesion_id": 3,
+  "matricula_id": 142,
+  "estado": "presente"
+ },
+ {
+  "id": 16,
+  "sesion_id": 3,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 17,
+  "sesion_id": 3,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 18,
+  "sesion_id": 3,
+  "matricula_id": 198,
+  "estado": "excusa"
+ },
+ {
+  "id": 19,
+  "sesion_id": 4,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 20,
+  "sesion_id": 4,
+  "matricula_id": 93,
+  "estado": "presente"
+ },
+ {
+  "id": 21,
+  "sesion_id": 4,
+  "matricula_id": 142,
+  "estado": "presente"
+ },
+ {
+  "id": 22,
+  "sesion_id": 4,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 23,
+  "sesion_id": 4,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 24,
+  "sesion_id": 4,
+  "matricula_id": 198,
+  "estado": "ausente"
+ },
+ {
+  "id": 25,
+  "sesion_id": 5,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 26,
+  "sesion_id": 5,
+  "matricula_id": 93,
+  "estado": "ausente"
+ },
+ {
+  "id": 27,
+  "sesion_id": 5,
+  "matricula_id": 142,
+  "estado": "presente"
+ },
+ {
+  "id": 28,
+  "sesion_id": 5,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 29,
+  "sesion_id": 5,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 30,
+  "sesion_id": 5,
+  "matricula_id": 198,
+  "estado": "presente"
+ },
+ {
+  "id": 31,
+  "sesion_id": 6,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 32,
+  "sesion_id": 6,
+  "matricula_id": 93,
+  "estado": "presente"
+ },
+ {
+  "id": 33,
+  "sesion_id": 6,
+  "matricula_id": 142,
+  "estado": "ausente"
+ },
+ {
+  "id": 34,
+  "sesion_id": 6,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 35,
+  "sesion_id": 6,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 36,
+  "sesion_id": 6,
+  "matricula_id": 198,
+  "estado": "presente"
+ },
+ {
+  "id": 37,
+  "sesion_id": 7,
+  "matricula_id": 80,
+  "estado": "ausente"
+ },
+ {
+  "id": 38,
+  "sesion_id": 7,
+  "matricula_id": 93,
+  "estado": "presente"
+ },
+ {
+  "id": 39,
+  "sesion_id": 7,
+  "matricula_id": 142,
+  "estado": "ausente"
+ },
+ {
+  "id": 40,
+  "sesion_id": 7,
+  "matricula_id": 159,
+  "estado": "presente"
+ },
+ {
+  "id": 41,
+  "sesion_id": 7,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 42,
+  "sesion_id": 7,
+  "matricula_id": 198,
+  "estado": "presente"
+ },
+ {
+  "id": 43,
+  "sesion_id": 8,
+  "matricula_id": 80,
+  "estado": "presente"
+ },
+ {
+  "id": 44,
+  "sesion_id": 8,
+  "matricula_id": 93,
+  "estado": "ausente"
+ },
+ {
+  "id": 45,
+  "sesion_id": 8,
+  "matricula_id": 142,
+  "estado": "excusa"
+ },
+ {
+  "id": 46,
+  "sesion_id": 8,
+  "matricula_id": 159,
+  "estado": "excusa"
+ },
+ {
+  "id": 47,
+  "sesion_id": 8,
+  "matricula_id": 164,
+  "estado": "presente"
+ },
+ {
+  "id": 48,
+  "sesion_id": 8,
+  "matricula_id": 198,
+  "estado": "excusa"
+ },
+ {
+  "id": 49,
+  "sesion_id": 9,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 50,
+  "sesion_id": 9,
+  "matricula_id": 67,
+  "estado": "presente"
+ },
+ {
+  "id": 51,
+  "sesion_id": 9,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 52,
+  "sesion_id": 9,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 53,
+  "sesion_id": 9,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 54,
+  "sesion_id": 9,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 55,
+  "sesion_id": 9,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 56,
+  "sesion_id": 9,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 57,
+  "sesion_id": 9,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 58,
+  "sesion_id": 9,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 59,
+  "sesion_id": 9,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 60,
+  "sesion_id": 9,
+  "matricula_id": 257,
+  "estado": "ausente"
+ },
+ {
+  "id": 61,
+  "sesion_id": 9,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 62,
+  "sesion_id": 10,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 63,
+  "sesion_id": 10,
+  "matricula_id": 67,
+  "estado": "presente"
+ },
+ {
+  "id": 64,
+  "sesion_id": 10,
+  "matricula_id": 76,
+  "estado": "ausente"
+ },
+ {
+  "id": 65,
+  "sesion_id": 10,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 66,
+  "sesion_id": 10,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 67,
+  "sesion_id": 10,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 68,
+  "sesion_id": 10,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 69,
+  "sesion_id": 10,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 70,
+  "sesion_id": 10,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 71,
+  "sesion_id": 10,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 72,
+  "sesion_id": 10,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 73,
+  "sesion_id": 10,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 74,
+  "sesion_id": 10,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 75,
+  "sesion_id": 11,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 76,
+  "sesion_id": 11,
+  "matricula_id": 67,
+  "estado": "presente"
+ },
+ {
+  "id": 77,
+  "sesion_id": 11,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 78,
+  "sesion_id": 11,
+  "matricula_id": 79,
+  "estado": "ausente"
+ },
+ {
+  "id": 79,
+  "sesion_id": 11,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 80,
+  "sesion_id": 11,
+  "matricula_id": 137,
+  "estado": "ausente"
+ },
+ {
+  "id": 81,
+  "sesion_id": 11,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 82,
+  "sesion_id": 11,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 83,
+  "sesion_id": 11,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 84,
+  "sesion_id": 11,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 85,
+  "sesion_id": 11,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 86,
+  "sesion_id": 11,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 87,
+  "sesion_id": 11,
+  "matricula_id": 265,
+  "estado": "ausente"
+ },
+ {
+  "id": 88,
+  "sesion_id": 12,
+  "matricula_id": 61,
+  "estado": "ausente"
+ },
+ {
+  "id": 89,
+  "sesion_id": 12,
+  "matricula_id": 67,
+  "estado": "presente"
+ },
+ {
+  "id": 90,
+  "sesion_id": 12,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 91,
+  "sesion_id": 12,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 92,
+  "sesion_id": 12,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 93,
+  "sesion_id": 12,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 94,
+  "sesion_id": 12,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 95,
+  "sesion_id": 12,
+  "matricula_id": 188,
+  "estado": "ausente"
+ },
+ {
+  "id": 96,
+  "sesion_id": 12,
+  "matricula_id": 221,
+  "estado": "ausente"
+ },
+ {
+  "id": 97,
+  "sesion_id": 12,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 98,
+  "sesion_id": 12,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 99,
+  "sesion_id": 12,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 100,
+  "sesion_id": 12,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 101,
+  "sesion_id": 13,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 102,
+  "sesion_id": 13,
+  "matricula_id": 67,
+  "estado": "ausente"
+ },
+ {
+  "id": 103,
+  "sesion_id": 13,
+  "matricula_id": 76,
+  "estado": "ausente"
+ },
+ {
+  "id": 104,
+  "sesion_id": 13,
+  "matricula_id": 79,
+  "estado": "ausente"
+ },
+ {
+  "id": 105,
+  "sesion_id": 13,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 106,
+  "sesion_id": 13,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 107,
+  "sesion_id": 13,
+  "matricula_id": 187,
+  "estado": "excusa"
+ },
+ {
+  "id": 108,
+  "sesion_id": 13,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 109,
+  "sesion_id": 13,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 110,
+  "sesion_id": 13,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 111,
+  "sesion_id": 13,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 112,
+  "sesion_id": 13,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 113,
+  "sesion_id": 13,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 114,
+  "sesion_id": 14,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 115,
+  "sesion_id": 14,
+  "matricula_id": 67,
+  "estado": "ausente"
+ },
+ {
+  "id": 116,
+  "sesion_id": 14,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 117,
+  "sesion_id": 14,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 118,
+  "sesion_id": 14,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 119,
+  "sesion_id": 14,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 120,
+  "sesion_id": 14,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 121,
+  "sesion_id": 14,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 122,
+  "sesion_id": 14,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 123,
+  "sesion_id": 14,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 124,
+  "sesion_id": 14,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 125,
+  "sesion_id": 14,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 126,
+  "sesion_id": 14,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 127,
+  "sesion_id": 15,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 128,
+  "sesion_id": 15,
+  "matricula_id": 67,
+  "estado": "ausente"
+ },
+ {
+  "id": 129,
+  "sesion_id": 15,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 130,
+  "sesion_id": 15,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 131,
+  "sesion_id": 15,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 132,
+  "sesion_id": 15,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 133,
+  "sesion_id": 15,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 134,
+  "sesion_id": 15,
+  "matricula_id": 188,
+  "estado": "presente"
+ },
+ {
+  "id": 135,
+  "sesion_id": 15,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 136,
+  "sesion_id": 15,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 137,
+  "sesion_id": 15,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 138,
+  "sesion_id": 15,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 139,
+  "sesion_id": 15,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 140,
+  "sesion_id": 16,
+  "matricula_id": 61,
+  "estado": "presente"
+ },
+ {
+  "id": 141,
+  "sesion_id": 16,
+  "matricula_id": 67,
+  "estado": "presente"
+ },
+ {
+  "id": 142,
+  "sesion_id": 16,
+  "matricula_id": 76,
+  "estado": "presente"
+ },
+ {
+  "id": 143,
+  "sesion_id": 16,
+  "matricula_id": 79,
+  "estado": "presente"
+ },
+ {
+  "id": 144,
+  "sesion_id": 16,
+  "matricula_id": 84,
+  "estado": "presente"
+ },
+ {
+  "id": 145,
+  "sesion_id": 16,
+  "matricula_id": 137,
+  "estado": "presente"
+ },
+ {
+  "id": 146,
+  "sesion_id": 16,
+  "matricula_id": 187,
+  "estado": "presente"
+ },
+ {
+  "id": 147,
+  "sesion_id": 16,
+  "matricula_id": 188,
+  "estado": "excusa"
+ },
+ {
+  "id": 148,
+  "sesion_id": 16,
+  "matricula_id": 221,
+  "estado": "presente"
+ },
+ {
+  "id": 149,
+  "sesion_id": 16,
+  "matricula_id": 227,
+  "estado": "presente"
+ },
+ {
+  "id": 150,
+  "sesion_id": 16,
+  "matricula_id": 248,
+  "estado": "presente"
+ },
+ {
+  "id": 151,
+  "sesion_id": 16,
+  "matricula_id": 257,
+  "estado": "presente"
+ },
+ {
+  "id": 152,
+  "sesion_id": 16,
+  "matricula_id": 265,
+  "estado": "presente"
+ },
+ {
+  "id": 153,
+  "sesion_id": 17,
+  "matricula_id": 28,
+  "estado": "ausente"
+ },
+ {
+  "id": 154,
+  "sesion_id": 17,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 155,
+  "sesion_id": 17,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 156,
+  "sesion_id": 18,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 157,
+  "sesion_id": 18,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 158,
+  "sesion_id": 18,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 159,
+  "sesion_id": 19,
+  "matricula_id": 28,
+  "estado": "ausente"
+ },
+ {
+  "id": 160,
+  "sesion_id": 19,
+  "matricula_id": 204,
+  "estado": "ausente"
+ },
+ {
+  "id": 161,
+  "sesion_id": 19,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 162,
+  "sesion_id": 20,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 163,
+  "sesion_id": 20,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 164,
+  "sesion_id": 20,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 165,
+  "sesion_id": 21,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 166,
+  "sesion_id": 21,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 167,
+  "sesion_id": 21,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 168,
+  "sesion_id": 22,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 169,
+  "sesion_id": 22,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 170,
+  "sesion_id": 22,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 171,
+  "sesion_id": 23,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 172,
+  "sesion_id": 23,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 173,
+  "sesion_id": 23,
+  "matricula_id": 218,
+  "estado": "presente"
+ },
+ {
+  "id": 174,
+  "sesion_id": 24,
+  "matricula_id": 28,
+  "estado": "presente"
+ },
+ {
+  "id": 175,
+  "sesion_id": 24,
+  "matricula_id": 204,
+  "estado": "presente"
+ },
+ {
+  "id": 176,
+  "sesion_id": 24,
+  "matricula_id": 218,
+  "estado": "excusa"
+ },
+ {
+  "id": 177,
+  "sesion_id": 25,
+  "matricula_id": 10,
+  "estado": "presente"
+ },
+ {
+  "id": 178,
+  "sesion_id": 25,
+  "matricula_id": 23,
+  "estado": "excusa"
+ },
+ {
+  "id": 179,
+  "sesion_id": 25,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 180,
+  "sesion_id": 25,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 181,
+  "sesion_id": 25,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 182,
+  "sesion_id": 25,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 183,
+  "sesion_id": 25,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 184,
+  "sesion_id": 25,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 185,
+  "sesion_id": 25,
+  "matricula_id": 171,
+  "estado": "ausente"
+ },
+ {
+  "id": 186,
+  "sesion_id": 25,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 187,
+  "sesion_id": 25,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 188,
+  "sesion_id": 25,
+  "matricula_id": 242,
+  "estado": "ausente"
+ },
+ {
+  "id": 189,
+  "sesion_id": 25,
+  "matricula_id": 247,
+  "estado": "ausente"
+ },
+ {
+  "id": 190,
+  "sesion_id": 25,
+  "matricula_id": 250,
+  "estado": "excusa"
+ },
+ {
+  "id": 191,
+  "sesion_id": 26,
+  "matricula_id": 10,
+  "estado": "presente"
+ },
+ {
+  "id": 192,
+  "sesion_id": 26,
+  "matricula_id": 23,
+  "estado": "presente"
+ },
+ {
+  "id": 193,
+  "sesion_id": 26,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 194,
+  "sesion_id": 26,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 195,
+  "sesion_id": 26,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 196,
+  "sesion_id": 26,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 197,
+  "sesion_id": 26,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 198,
+  "sesion_id": 26,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 199,
+  "sesion_id": 26,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 200,
+  "sesion_id": 26,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 201,
+  "sesion_id": 26,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 202,
+  "sesion_id": 26,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 203,
+  "sesion_id": 26,
+  "matricula_id": 247,
+  "estado": "presente"
+ },
+ {
+  "id": 204,
+  "sesion_id": 26,
+  "matricula_id": 250,
+  "estado": "ausente"
+ },
+ {
+  "id": 205,
+  "sesion_id": 27,
+  "matricula_id": 10,
+  "estado": "ausente"
+ },
+ {
+  "id": 206,
+  "sesion_id": 27,
+  "matricula_id": 23,
+  "estado": "ausente"
+ },
+ {
+  "id": 207,
+  "sesion_id": 27,
+  "matricula_id": 35,
+  "estado": "ausente"
+ },
+ {
+  "id": 208,
+  "sesion_id": 27,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 209,
+  "sesion_id": 27,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 210,
+  "sesion_id": 27,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 211,
+  "sesion_id": 27,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 212,
+  "sesion_id": 27,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 213,
+  "sesion_id": 27,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 214,
+  "sesion_id": 27,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 215,
+  "sesion_id": 27,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 216,
+  "sesion_id": 27,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 217,
+  "sesion_id": 27,
+  "matricula_id": 247,
+  "estado": "presente"
+ },
+ {
+  "id": 218,
+  "sesion_id": 27,
+  "matricula_id": 250,
+  "estado": "presente"
+ },
+ {
+  "id": 219,
+  "sesion_id": 28,
+  "matricula_id": 10,
+  "estado": "presente"
+ },
+ {
+  "id": 220,
+  "sesion_id": 28,
+  "matricula_id": 23,
+  "estado": "presente"
+ },
+ {
+  "id": 221,
+  "sesion_id": 28,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 222,
+  "sesion_id": 28,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 223,
+  "sesion_id": 28,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 224,
+  "sesion_id": 28,
+  "matricula_id": 66,
+  "estado": "ausente"
+ },
+ {
+  "id": 225,
+  "sesion_id": 28,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 226,
+  "sesion_id": 28,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 227,
+  "sesion_id": 28,
+  "matricula_id": 171,
+  "estado": "ausente"
+ },
+ {
+  "id": 228,
+  "sesion_id": 28,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 229,
+  "sesion_id": 28,
+  "matricula_id": 216,
+  "estado": "ausente"
+ },
+ {
+  "id": 230,
+  "sesion_id": 28,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 231,
+  "sesion_id": 28,
+  "matricula_id": 247,
+  "estado": "ausente"
+ },
+ {
+  "id": 232,
+  "sesion_id": 28,
+  "matricula_id": 250,
+  "estado": "excusa"
+ },
+ {
+  "id": 233,
+  "sesion_id": 29,
+  "matricula_id": 10,
+  "estado": "ausente"
+ },
+ {
+  "id": 234,
+  "sesion_id": 29,
+  "matricula_id": 23,
+  "estado": "presente"
+ },
+ {
+  "id": 235,
+  "sesion_id": 29,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 236,
+  "sesion_id": 29,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 237,
+  "sesion_id": 29,
+  "matricula_id": 58,
+  "estado": "ausente"
+ },
+ {
+  "id": 238,
+  "sesion_id": 29,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 239,
+  "sesion_id": 29,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 240,
+  "sesion_id": 29,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 241,
+  "sesion_id": 29,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 242,
+  "sesion_id": 29,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 243,
+  "sesion_id": 29,
+  "matricula_id": 216,
+  "estado": "ausente"
+ },
+ {
+  "id": 244,
+  "sesion_id": 29,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 245,
+  "sesion_id": 29,
+  "matricula_id": 247,
+  "estado": "ausente"
+ },
+ {
+  "id": 246,
+  "sesion_id": 29,
+  "matricula_id": 250,
+  "estado": "presente"
+ },
+ {
+  "id": 247,
+  "sesion_id": 30,
+  "matricula_id": 10,
+  "estado": "excusa"
+ },
+ {
+  "id": 248,
+  "sesion_id": 30,
+  "matricula_id": 23,
+  "estado": "presente"
+ },
+ {
+  "id": 249,
+  "sesion_id": 30,
+  "matricula_id": 35,
+  "estado": "ausente"
+ },
+ {
+  "id": 250,
+  "sesion_id": 30,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 251,
+  "sesion_id": 30,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 252,
+  "sesion_id": 30,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 253,
+  "sesion_id": 30,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 254,
+  "sesion_id": 30,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 255,
+  "sesion_id": 30,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 256,
+  "sesion_id": 30,
+  "matricula_id": 201,
+  "estado": "excusa"
+ },
+ {
+  "id": 257,
+  "sesion_id": 30,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 258,
+  "sesion_id": 30,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 259,
+  "sesion_id": 30,
+  "matricula_id": 247,
+  "estado": "presente"
+ },
+ {
+  "id": 260,
+  "sesion_id": 30,
+  "matricula_id": 250,
+  "estado": "presente"
+ },
+ {
+  "id": 261,
+  "sesion_id": 31,
+  "matricula_id": 10,
+  "estado": "presente"
+ },
+ {
+  "id": 262,
+  "sesion_id": 31,
+  "matricula_id": 23,
+  "estado": "presente"
+ },
+ {
+  "id": 263,
+  "sesion_id": 31,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 264,
+  "sesion_id": 31,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 265,
+  "sesion_id": 31,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 266,
+  "sesion_id": 31,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 267,
+  "sesion_id": 31,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 268,
+  "sesion_id": 31,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 269,
+  "sesion_id": 31,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 270,
+  "sesion_id": 31,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 271,
+  "sesion_id": 31,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 272,
+  "sesion_id": 31,
+  "matricula_id": 242,
+  "estado": "presente"
+ },
+ {
+  "id": 273,
+  "sesion_id": 31,
+  "matricula_id": 247,
+  "estado": "ausente"
+ },
+ {
+  "id": 274,
+  "sesion_id": 31,
+  "matricula_id": 250,
+  "estado": "presente"
+ },
+ {
+  "id": 275,
+  "sesion_id": 32,
+  "matricula_id": 10,
+  "estado": "presente"
+ },
+ {
+  "id": 276,
+  "sesion_id": 32,
+  "matricula_id": 23,
+  "estado": "excusa"
+ },
+ {
+  "id": 277,
+  "sesion_id": 32,
+  "matricula_id": 35,
+  "estado": "presente"
+ },
+ {
+  "id": 278,
+  "sesion_id": 32,
+  "matricula_id": 41,
+  "estado": "presente"
+ },
+ {
+  "id": 279,
+  "sesion_id": 32,
+  "matricula_id": 58,
+  "estado": "presente"
+ },
+ {
+  "id": 280,
+  "sesion_id": 32,
+  "matricula_id": 66,
+  "estado": "presente"
+ },
+ {
+  "id": 281,
+  "sesion_id": 32,
+  "matricula_id": 114,
+  "estado": "presente"
+ },
+ {
+  "id": 282,
+  "sesion_id": 32,
+  "matricula_id": 117,
+  "estado": "presente"
+ },
+ {
+  "id": 283,
+  "sesion_id": 32,
+  "matricula_id": 171,
+  "estado": "presente"
+ },
+ {
+  "id": 284,
+  "sesion_id": 32,
+  "matricula_id": 201,
+  "estado": "presente"
+ },
+ {
+  "id": 285,
+  "sesion_id": 32,
+  "matricula_id": 216,
+  "estado": "presente"
+ },
+ {
+  "id": 286,
+  "sesion_id": 32,
+  "matricula_id": 242,
+  "estado": "ausente"
+ },
+ {
+  "id": 287,
+  "sesion_id": 32,
+  "matricula_id": 247,
+  "estado": "presente"
+ },
+ {
+  "id": 288,
+  "sesion_id": 32,
+  "matricula_id": 250,
+  "estado": "presente"
+ },
+ {
+  "id": 289,
+  "sesion_id": 33,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 290,
+  "sesion_id": 33,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 291,
+  "sesion_id": 33,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 292,
+  "sesion_id": 33,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 293,
+  "sesion_id": 34,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 294,
+  "sesion_id": 34,
+  "matricula_id": 18,
+  "estado": "ausente"
+ },
+ {
+  "id": 295,
+  "sesion_id": 34,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 296,
+  "sesion_id": 34,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 297,
+  "sesion_id": 35,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 298,
+  "sesion_id": 35,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 299,
+  "sesion_id": 35,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 300,
+  "sesion_id": 35,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 301,
+  "sesion_id": 36,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 302,
+  "sesion_id": 36,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 303,
+  "sesion_id": 36,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 304,
+  "sesion_id": 36,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 305,
+  "sesion_id": 37,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 306,
+  "sesion_id": 37,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 307,
+  "sesion_id": 37,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 308,
+  "sesion_id": 37,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 309,
+  "sesion_id": 38,
+  "matricula_id": 16,
+  "estado": "ausente"
+ },
+ {
+  "id": 310,
+  "sesion_id": 38,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 311,
+  "sesion_id": 38,
+  "matricula_id": 40,
+  "estado": "excusa"
+ },
+ {
+  "id": 312,
+  "sesion_id": 38,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 313,
+  "sesion_id": 39,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 314,
+  "sesion_id": 39,
+  "matricula_id": 18,
+  "estado": "presente"
+ },
+ {
+  "id": 315,
+  "sesion_id": 39,
+  "matricula_id": 40,
+  "estado": "presente"
+ },
+ {
+  "id": 316,
+  "sesion_id": 39,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 317,
+  "sesion_id": 40,
+  "matricula_id": 16,
+  "estado": "presente"
+ },
+ {
+  "id": 318,
+  "sesion_id": 40,
+  "matricula_id": 18,
+  "estado": "ausente"
+ },
+ {
+  "id": 319,
+  "sesion_id": 40,
+  "matricula_id": 40,
+  "estado": "ausente"
+ },
+ {
+  "id": 320,
+  "sesion_id": 40,
+  "matricula_id": 119,
+  "estado": "presente"
+ },
+ {
+  "id": 321,
+  "sesion_id": 41,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 322,
+  "sesion_id": 41,
+  "matricula_id": 87,
+  "estado": "presente"
+ },
+ {
+  "id": 323,
+  "sesion_id": 41,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 324,
+  "sesion_id": 41,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 325,
+  "sesion_id": 41,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 326,
+  "sesion_id": 41,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 327,
+  "sesion_id": 41,
+  "matricula_id": 256,
+  "estado": "presente"
+ },
+ {
+  "id": 328,
+  "sesion_id": 42,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 329,
+  "sesion_id": 42,
+  "matricula_id": 87,
+  "estado": "presente"
+ },
+ {
+  "id": 330,
+  "sesion_id": 42,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 331,
+  "sesion_id": 42,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 332,
+  "sesion_id": 42,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 333,
+  "sesion_id": 42,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 334,
+  "sesion_id": 42,
+  "matricula_id": 256,
+  "estado": "ausente"
+ },
+ {
+  "id": 335,
+  "sesion_id": 43,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 336,
+  "sesion_id": 43,
+  "matricula_id": 87,
+  "estado": "excusa"
+ },
+ {
+  "id": 337,
+  "sesion_id": 43,
+  "matricula_id": 138,
+  "estado": "ausente"
+ },
+ {
+  "id": 338,
+  "sesion_id": 43,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 339,
+  "sesion_id": 43,
+  "matricula_id": 195,
+  "estado": "ausente"
+ },
+ {
+  "id": 340,
+  "sesion_id": 43,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 341,
+  "sesion_id": 43,
+  "matricula_id": 256,
+  "estado": "ausente"
+ },
+ {
+  "id": 342,
+  "sesion_id": 44,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 343,
+  "sesion_id": 44,
+  "matricula_id": 87,
+  "estado": "presente"
+ },
+ {
+  "id": 344,
+  "sesion_id": 44,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 345,
+  "sesion_id": 44,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 346,
+  "sesion_id": 44,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 347,
+  "sesion_id": 44,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 348,
+  "sesion_id": 44,
+  "matricula_id": 256,
+  "estado": "ausente"
+ },
+ {
+  "id": 349,
+  "sesion_id": 45,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 350,
+  "sesion_id": 45,
+  "matricula_id": 87,
+  "estado": "presente"
+ },
+ {
+  "id": 351,
+  "sesion_id": 45,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 352,
+  "sesion_id": 45,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 353,
+  "sesion_id": 45,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 354,
+  "sesion_id": 45,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 355,
+  "sesion_id": 45,
+  "matricula_id": 256,
+  "estado": "ausente"
+ },
+ {
+  "id": 356,
+  "sesion_id": 46,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 357,
+  "sesion_id": 46,
+  "matricula_id": 87,
+  "estado": "ausente"
+ },
+ {
+  "id": 358,
+  "sesion_id": 46,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 359,
+  "sesion_id": 46,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 360,
+  "sesion_id": 46,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 361,
+  "sesion_id": 46,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 362,
+  "sesion_id": 46,
+  "matricula_id": 256,
+  "estado": "presente"
+ },
+ {
+  "id": 363,
+  "sesion_id": 47,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 364,
+  "sesion_id": 47,
+  "matricula_id": 87,
+  "estado": "presente"
+ },
+ {
+  "id": 365,
+  "sesion_id": 47,
+  "matricula_id": 138,
+  "estado": "excusa"
+ },
+ {
+  "id": 366,
+  "sesion_id": 47,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 367,
+  "sesion_id": 47,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 368,
+  "sesion_id": 47,
+  "matricula_id": 246,
+  "estado": "ausente"
+ },
+ {
+  "id": 369,
+  "sesion_id": 47,
+  "matricula_id": 256,
+  "estado": "presente"
+ },
+ {
+  "id": 370,
+  "sesion_id": 48,
+  "matricula_id": 29,
+  "estado": "presente"
+ },
+ {
+  "id": 371,
+  "sesion_id": 48,
+  "matricula_id": 87,
+  "estado": "ausente"
+ },
+ {
+  "id": 372,
+  "sesion_id": 48,
+  "matricula_id": 138,
+  "estado": "presente"
+ },
+ {
+  "id": 373,
+  "sesion_id": 48,
+  "matricula_id": 149,
+  "estado": "presente"
+ },
+ {
+  "id": 374,
+  "sesion_id": 48,
+  "matricula_id": 195,
+  "estado": "presente"
+ },
+ {
+  "id": 375,
+  "sesion_id": 48,
+  "matricula_id": 246,
+  "estado": "presente"
+ },
+ {
+  "id": 376,
+  "sesion_id": 48,
+  "matricula_id": 256,
+  "estado": "ausente"
+ },
+ {
+  "id": 377,
+  "sesion_id": 49,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 378,
+  "sesion_id": 49,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 379,
+  "sesion_id": 49,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 380,
+  "sesion_id": 49,
+  "matricula_id": 160,
+  "estado": "ausente"
+ },
+ {
+  "id": 381,
+  "sesion_id": 49,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 382,
+  "sesion_id": 49,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 383,
+  "sesion_id": 49,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 384,
+  "sesion_id": 49,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 385,
+  "sesion_id": 50,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 386,
+  "sesion_id": 50,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 387,
+  "sesion_id": 50,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 388,
+  "sesion_id": 50,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 389,
+  "sesion_id": 50,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 390,
+  "sesion_id": 50,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 391,
+  "sesion_id": 50,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 392,
+  "sesion_id": 50,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 393,
+  "sesion_id": 51,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 394,
+  "sesion_id": 51,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 395,
+  "sesion_id": 51,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 396,
+  "sesion_id": 51,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 397,
+  "sesion_id": 51,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 398,
+  "sesion_id": 51,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 399,
+  "sesion_id": 51,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 400,
+  "sesion_id": 51,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 401,
+  "sesion_id": 52,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 402,
+  "sesion_id": 52,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 403,
+  "sesion_id": 52,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 404,
+  "sesion_id": 52,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 405,
+  "sesion_id": 52,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 406,
+  "sesion_id": 52,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 407,
+  "sesion_id": 52,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 408,
+  "sesion_id": 52,
+  "matricula_id": 238,
+  "estado": "ausente"
+ },
+ {
+  "id": 409,
+  "sesion_id": 53,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 410,
+  "sesion_id": 53,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 411,
+  "sesion_id": 53,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 412,
+  "sesion_id": 53,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 413,
+  "sesion_id": 53,
+  "matricula_id": 165,
+  "estado": "ausente"
+ },
+ {
+  "id": 414,
+  "sesion_id": 53,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 415,
+  "sesion_id": 53,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 416,
+  "sesion_id": 53,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 417,
+  "sesion_id": 54,
+  "matricula_id": 55,
+  "estado": "presente"
+ },
+ {
+  "id": 418,
+  "sesion_id": 54,
+  "matricula_id": 126,
+  "estado": "excusa"
+ },
+ {
+  "id": 419,
+  "sesion_id": 54,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 420,
+  "sesion_id": 54,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 421,
+  "sesion_id": 54,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 422,
+  "sesion_id": 54,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 423,
+  "sesion_id": 54,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 424,
+  "sesion_id": 54,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 425,
+  "sesion_id": 55,
+  "matricula_id": 55,
+  "estado": "ausente"
+ },
+ {
+  "id": 426,
+  "sesion_id": 55,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 427,
+  "sesion_id": 55,
+  "matricula_id": 145,
+  "estado": "ausente"
+ },
+ {
+  "id": 428,
+  "sesion_id": 55,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 429,
+  "sesion_id": 55,
+  "matricula_id": 165,
+  "estado": "ausente"
+ },
+ {
+  "id": 430,
+  "sesion_id": 55,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 431,
+  "sesion_id": 55,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 432,
+  "sesion_id": 55,
+  "matricula_id": 238,
+  "estado": "ausente"
+ },
+ {
+  "id": 433,
+  "sesion_id": 56,
+  "matricula_id": 55,
+  "estado": "ausente"
+ },
+ {
+  "id": 434,
+  "sesion_id": 56,
+  "matricula_id": 126,
+  "estado": "presente"
+ },
+ {
+  "id": 435,
+  "sesion_id": 56,
+  "matricula_id": 145,
+  "estado": "presente"
+ },
+ {
+  "id": 436,
+  "sesion_id": 56,
+  "matricula_id": 160,
+  "estado": "presente"
+ },
+ {
+  "id": 437,
+  "sesion_id": 56,
+  "matricula_id": 165,
+  "estado": "presente"
+ },
+ {
+  "id": 438,
+  "sesion_id": 56,
+  "matricula_id": 192,
+  "estado": "presente"
+ },
+ {
+  "id": 439,
+  "sesion_id": 56,
+  "matricula_id": 205,
+  "estado": "presente"
+ },
+ {
+  "id": 440,
+  "sesion_id": 56,
+  "matricula_id": 238,
+  "estado": "presente"
+ },
+ {
+  "id": 441,
+  "sesion_id": 57,
+  "matricula_id": 8,
+  "estado": "presente"
+ },
+ {
+  "id": 442,
+  "sesion_id": 57,
+  "matricula_id": 9,
+  "estado": "ausente"
+ },
+ {
+  "id": 443,
+  "sesion_id": 57,
+  "matricula_id": 69,
+  "estado": "ausente"
+ },
+ {
+  "id": 444,
+  "sesion_id": 57,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 445,
+  "sesion_id": 57,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 446,
+  "sesion_id": 57,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 447,
+  "sesion_id": 57,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 448,
+  "sesion_id": 57,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 449,
+  "sesion_id": 58,
+  "matricula_id": 8,
+  "estado": "presente"
+ },
+ {
+  "id": 450,
+  "sesion_id": 58,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 451,
+  "sesion_id": 58,
+  "matricula_id": 69,
+  "estado": "presente"
+ },
+ {
+  "id": 452,
+  "sesion_id": 58,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 453,
+  "sesion_id": 58,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 454,
+  "sesion_id": 58,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 455,
+  "sesion_id": 58,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 456,
+  "sesion_id": 58,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 457,
+  "sesion_id": 59,
+  "matricula_id": 8,
+  "estado": "excusa"
+ },
+ {
+  "id": 458,
+  "sesion_id": 59,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 459,
+  "sesion_id": 59,
+  "matricula_id": 69,
+  "estado": "excusa"
+ },
+ {
+  "id": 460,
+  "sesion_id": 59,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 461,
+  "sesion_id": 59,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 462,
+  "sesion_id": 59,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 463,
+  "sesion_id": 59,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 464,
+  "sesion_id": 59,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 465,
+  "sesion_id": 60,
+  "matricula_id": 8,
+  "estado": "presente"
+ },
+ {
+  "id": 466,
+  "sesion_id": 60,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 467,
+  "sesion_id": 60,
+  "matricula_id": 69,
+  "estado": "excusa"
+ },
+ {
+  "id": 468,
+  "sesion_id": 60,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 469,
+  "sesion_id": 60,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 470,
+  "sesion_id": 60,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 471,
+  "sesion_id": 60,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 472,
+  "sesion_id": 60,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 473,
+  "sesion_id": 61,
+  "matricula_id": 8,
+  "estado": "ausente"
+ },
+ {
+  "id": 474,
+  "sesion_id": 61,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 475,
+  "sesion_id": 61,
+  "matricula_id": 69,
+  "estado": "presente"
+ },
+ {
+  "id": 476,
+  "sesion_id": 61,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 477,
+  "sesion_id": 61,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 478,
+  "sesion_id": 61,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 479,
+  "sesion_id": 61,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 480,
+  "sesion_id": 61,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 481,
+  "sesion_id": 62,
+  "matricula_id": 8,
+  "estado": "presente"
+ },
+ {
+  "id": 482,
+  "sesion_id": 62,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 483,
+  "sesion_id": 62,
+  "matricula_id": 69,
+  "estado": "presente"
+ },
+ {
+  "id": 484,
+  "sesion_id": 62,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 485,
+  "sesion_id": 62,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 486,
+  "sesion_id": 62,
+  "matricula_id": 95,
+  "estado": "presente"
+ },
+ {
+  "id": 487,
+  "sesion_id": 62,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 488,
+  "sesion_id": 62,
+  "matricula_id": 207,
+  "estado": "excusa"
+ },
+ {
+  "id": 489,
+  "sesion_id": 63,
+  "matricula_id": 8,
+  "estado": "presente"
+ },
+ {
+  "id": 490,
+  "sesion_id": 63,
+  "matricula_id": 9,
+  "estado": "presente"
+ },
+ {
+  "id": 491,
+  "sesion_id": 63,
+  "matricula_id": 69,
+  "estado": "presente"
+ },
+ {
+  "id": 492,
+  "sesion_id": 63,
+  "matricula_id": 77,
+  "estado": "presente"
+ },
+ {
+  "id": 493,
+  "sesion_id": 63,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 494,
+  "sesion_id": 63,
+  "matricula_id": 95,
+  "estado": "ausente"
+ },
+ {
+  "id": 495,
+  "sesion_id": 63,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 496,
+  "sesion_id": 63,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 497,
+  "sesion_id": 64,
+  "matricula_id": 8,
+  "estado": "ausente"
+ },
+ {
+  "id": 498,
+  "sesion_id": 64,
+  "matricula_id": 9,
+  "estado": "ausente"
+ },
+ {
+  "id": 499,
+  "sesion_id": 64,
+  "matricula_id": 69,
+  "estado": "presente"
+ },
+ {
+  "id": 500,
+  "sesion_id": 64,
+  "matricula_id": 77,
+  "estado": "excusa"
+ },
+ {
+  "id": 501,
+  "sesion_id": 64,
+  "matricula_id": 86,
+  "estado": "presente"
+ },
+ {
+  "id": 502,
+  "sesion_id": 64,
+  "matricula_id": 95,
+  "estado": "ausente"
+ },
+ {
+  "id": 503,
+  "sesion_id": 64,
+  "matricula_id": 120,
+  "estado": "presente"
+ },
+ {
+  "id": 504,
+  "sesion_id": 64,
+  "matricula_id": 207,
+  "estado": "presente"
+ },
+ {
+  "id": 505,
+  "sesion_id": 65,
+  "matricula_id": 20,
+  "estado": "presente"
+ },
+ {
+  "id": 506,
+  "sesion_id": 65,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 507,
+  "sesion_id": 65,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 508,
+  "sesion_id": 65,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 509,
+  "sesion_id": 65,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 510,
+  "sesion_id": 65,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 511,
+  "sesion_id": 65,
+  "matricula_id": 177,
+  "estado": "excusa"
+ },
+ {
+  "id": 512,
+  "sesion_id": 65,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 513,
+  "sesion_id": 65,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 514,
+  "sesion_id": 65,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 515,
+  "sesion_id": 66,
+  "matricula_id": 20,
+  "estado": "presente"
+ },
+ {
+  "id": 516,
+  "sesion_id": 66,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 517,
+  "sesion_id": 66,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 518,
+  "sesion_id": 66,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 519,
+  "sesion_id": 66,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 520,
+  "sesion_id": 66,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 521,
+  "sesion_id": 66,
+  "matricula_id": 177,
+  "estado": "presente"
+ },
+ {
+  "id": 522,
+  "sesion_id": 66,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 523,
+  "sesion_id": 66,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 524,
+  "sesion_id": 66,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 525,
+  "sesion_id": 67,
+  "matricula_id": 20,
+  "estado": "presente"
+ },
+ {
+  "id": 526,
+  "sesion_id": 67,
+  "matricula_id": 27,
+  "estado": "ausente"
+ },
+ {
+  "id": 527,
+  "sesion_id": 67,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 528,
+  "sesion_id": 67,
+  "matricula_id": 139,
+  "estado": "ausente"
+ },
+ {
+  "id": 529,
+  "sesion_id": 67,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 530,
+  "sesion_id": 67,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 531,
+  "sesion_id": 67,
+  "matricula_id": 177,
+  "estado": "presente"
+ },
+ {
+  "id": 532,
+  "sesion_id": 67,
+  "matricula_id": 232,
+  "estado": "ausente"
+ },
+ {
+  "id": 533,
+  "sesion_id": 67,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 534,
+  "sesion_id": 67,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 535,
+  "sesion_id": 68,
+  "matricula_id": 20,
+  "estado": "excusa"
+ },
+ {
+  "id": 536,
+  "sesion_id": 68,
+  "matricula_id": 27,
+  "estado": "ausente"
+ },
+ {
+  "id": 537,
+  "sesion_id": 68,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 538,
+  "sesion_id": 68,
+  "matricula_id": 139,
+  "estado": "ausente"
+ },
+ {
+  "id": 539,
+  "sesion_id": 68,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 540,
+  "sesion_id": 68,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 541,
+  "sesion_id": 68,
+  "matricula_id": 177,
+  "estado": "ausente"
+ },
+ {
+  "id": 542,
+  "sesion_id": 68,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 543,
+  "sesion_id": 68,
+  "matricula_id": 236,
+  "estado": "ausente"
+ },
+ {
+  "id": 544,
+  "sesion_id": 68,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 545,
+  "sesion_id": 69,
+  "matricula_id": 20,
+  "estado": "ausente"
+ },
+ {
+  "id": 546,
+  "sesion_id": 69,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 547,
+  "sesion_id": 69,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 548,
+  "sesion_id": 69,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 549,
+  "sesion_id": 69,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 550,
+  "sesion_id": 69,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 551,
+  "sesion_id": 69,
+  "matricula_id": 177,
+  "estado": "presente"
+ },
+ {
+  "id": 552,
+  "sesion_id": 69,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 553,
+  "sesion_id": 69,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 554,
+  "sesion_id": 69,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 555,
+  "sesion_id": 70,
+  "matricula_id": 20,
+  "estado": "presente"
+ },
+ {
+  "id": 556,
+  "sesion_id": 70,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 557,
+  "sesion_id": 70,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 558,
+  "sesion_id": 70,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 559,
+  "sesion_id": 70,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 560,
+  "sesion_id": 70,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 561,
+  "sesion_id": 70,
+  "matricula_id": 177,
+  "estado": "ausente"
+ },
+ {
+  "id": 562,
+  "sesion_id": 70,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 563,
+  "sesion_id": 70,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 564,
+  "sesion_id": 70,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 565,
+  "sesion_id": 71,
+  "matricula_id": 20,
+  "estado": "ausente"
+ },
+ {
+  "id": 566,
+  "sesion_id": 71,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 567,
+  "sesion_id": 71,
+  "matricula_id": 106,
+  "estado": "excusa"
+ },
+ {
+  "id": 568,
+  "sesion_id": 71,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 569,
+  "sesion_id": 71,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 570,
+  "sesion_id": 71,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 571,
+  "sesion_id": 71,
+  "matricula_id": 177,
+  "estado": "presente"
+ },
+ {
+  "id": 572,
+  "sesion_id": 71,
+  "matricula_id": 232,
+  "estado": "excusa"
+ },
+ {
+  "id": 573,
+  "sesion_id": 71,
+  "matricula_id": 236,
+  "estado": "excusa"
+ },
+ {
+  "id": 574,
+  "sesion_id": 71,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 575,
+  "sesion_id": 72,
+  "matricula_id": 20,
+  "estado": "ausente"
+ },
+ {
+  "id": 576,
+  "sesion_id": 72,
+  "matricula_id": 27,
+  "estado": "presente"
+ },
+ {
+  "id": 577,
+  "sesion_id": 72,
+  "matricula_id": 106,
+  "estado": "presente"
+ },
+ {
+  "id": 578,
+  "sesion_id": 72,
+  "matricula_id": 139,
+  "estado": "presente"
+ },
+ {
+  "id": 579,
+  "sesion_id": 72,
+  "matricula_id": 154,
+  "estado": "presente"
+ },
+ {
+  "id": 580,
+  "sesion_id": 72,
+  "matricula_id": 169,
+  "estado": "presente"
+ },
+ {
+  "id": 581,
+  "sesion_id": 72,
+  "matricula_id": 177,
+  "estado": "presente"
+ },
+ {
+  "id": 582,
+  "sesion_id": 72,
+  "matricula_id": 232,
+  "estado": "presente"
+ },
+ {
+  "id": 583,
+  "sesion_id": 72,
+  "matricula_id": 236,
+  "estado": "presente"
+ },
+ {
+  "id": 584,
+  "sesion_id": 72,
+  "matricula_id": 240,
+  "estado": "presente"
+ },
+ {
+  "id": 585,
+  "sesion_id": 73,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 586,
+  "sesion_id": 73,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 587,
+  "sesion_id": 73,
+  "matricula_id": 48,
+  "estado": "excusa"
+ },
+ {
+  "id": 588,
+  "sesion_id": 73,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 589,
+  "sesion_id": 73,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 590,
+  "sesion_id": 73,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 591,
+  "sesion_id": 73,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 592,
+  "sesion_id": 73,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 593,
+  "sesion_id": 74,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 594,
+  "sesion_id": 74,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 595,
+  "sesion_id": 74,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 596,
+  "sesion_id": 74,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 597,
+  "sesion_id": 74,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 598,
+  "sesion_id": 74,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 599,
+  "sesion_id": 74,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 600,
+  "sesion_id": 74,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 601,
+  "sesion_id": 75,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 602,
+  "sesion_id": 75,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 603,
+  "sesion_id": 75,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 604,
+  "sesion_id": 75,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 605,
+  "sesion_id": 75,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 606,
+  "sesion_id": 75,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 607,
+  "sesion_id": 75,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 608,
+  "sesion_id": 75,
+  "matricula_id": 254,
+  "estado": "excusa"
+ },
+ {
+  "id": 609,
+  "sesion_id": 76,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 610,
+  "sesion_id": 76,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 611,
+  "sesion_id": 76,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 612,
+  "sesion_id": 76,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 613,
+  "sesion_id": 76,
+  "matricula_id": 172,
+  "estado": "ausente"
+ },
+ {
+  "id": 614,
+  "sesion_id": 76,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 615,
+  "sesion_id": 76,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 616,
+  "sesion_id": 76,
+  "matricula_id": 254,
+  "estado": "ausente"
+ },
+ {
+  "id": 617,
+  "sesion_id": 77,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 618,
+  "sesion_id": 77,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 619,
+  "sesion_id": 77,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 620,
+  "sesion_id": 77,
+  "matricula_id": 56,
+  "estado": "excusa"
+ },
+ {
+  "id": 621,
+  "sesion_id": 77,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 622,
+  "sesion_id": 77,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 623,
+  "sesion_id": 77,
+  "matricula_id": 200,
+  "estado": "ausente"
+ },
+ {
+  "id": 624,
+  "sesion_id": 77,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 625,
+  "sesion_id": 78,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 626,
+  "sesion_id": 78,
+  "matricula_id": 38,
+  "estado": "excusa"
+ },
+ {
+  "id": 627,
+  "sesion_id": 78,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 628,
+  "sesion_id": 78,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 629,
+  "sesion_id": 78,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 630,
+  "sesion_id": 78,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 631,
+  "sesion_id": 78,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 632,
+  "sesion_id": 78,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 633,
+  "sesion_id": 79,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 634,
+  "sesion_id": 79,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 635,
+  "sesion_id": 79,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 636,
+  "sesion_id": 79,
+  "matricula_id": 56,
+  "estado": "presente"
+ },
+ {
+  "id": 637,
+  "sesion_id": 79,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 638,
+  "sesion_id": 79,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 639,
+  "sesion_id": 79,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 640,
+  "sesion_id": 79,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 641,
+  "sesion_id": 80,
+  "matricula_id": 4,
+  "estado": "presente"
+ },
+ {
+  "id": 642,
+  "sesion_id": 80,
+  "matricula_id": 38,
+  "estado": "presente"
+ },
+ {
+  "id": 643,
+  "sesion_id": 80,
+  "matricula_id": 48,
+  "estado": "presente"
+ },
+ {
+  "id": 644,
+  "sesion_id": 80,
+  "matricula_id": 56,
+  "estado": "excusa"
+ },
+ {
+  "id": 645,
+  "sesion_id": 80,
+  "matricula_id": 172,
+  "estado": "presente"
+ },
+ {
+  "id": 646,
+  "sesion_id": 80,
+  "matricula_id": 179,
+  "estado": "presente"
+ },
+ {
+  "id": 647,
+  "sesion_id": 80,
+  "matricula_id": 200,
+  "estado": "presente"
+ },
+ {
+  "id": 648,
+  "sesion_id": 80,
+  "matricula_id": 254,
+  "estado": "presente"
+ },
+ {
+  "id": 649,
+  "sesion_id": 81,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 650,
+  "sesion_id": 81,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 651,
+  "sesion_id": 81,
+  "matricula_id": 14,
+  "estado": "excusa"
+ },
+ {
+  "id": 652,
+  "sesion_id": 81,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 653,
+  "sesion_id": 81,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 654,
+  "sesion_id": 81,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 655,
+  "sesion_id": 81,
+  "matricula_id": 147,
+  "estado": "ausente"
+ },
+ {
+  "id": 656,
+  "sesion_id": 81,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 657,
+  "sesion_id": 81,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 658,
+  "sesion_id": 81,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 659,
+  "sesion_id": 81,
+  "matricula_id": 262,
+  "estado": "presente"
+ },
+ {
+  "id": 660,
+  "sesion_id": 82,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 661,
+  "sesion_id": 82,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 662,
+  "sesion_id": 82,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 663,
+  "sesion_id": 82,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 664,
+  "sesion_id": 82,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 665,
+  "sesion_id": 82,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 666,
+  "sesion_id": 82,
+  "matricula_id": 147,
+  "estado": "excusa"
+ },
+ {
+  "id": 667,
+  "sesion_id": 82,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 668,
+  "sesion_id": 82,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 669,
+  "sesion_id": 82,
+  "matricula_id": 184,
+  "estado": "ausente"
+ },
+ {
+  "id": 670,
+  "sesion_id": 82,
+  "matricula_id": 262,
+  "estado": "presente"
+ },
+ {
+  "id": 671,
+  "sesion_id": 83,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 672,
+  "sesion_id": 83,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 673,
+  "sesion_id": 83,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 674,
+  "sesion_id": 83,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 675,
+  "sesion_id": 83,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 676,
+  "sesion_id": 83,
+  "matricula_id": 131,
+  "estado": "ausente"
+ },
+ {
+  "id": 677,
+  "sesion_id": 83,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 678,
+  "sesion_id": 83,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 679,
+  "sesion_id": 83,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 680,
+  "sesion_id": 83,
+  "matricula_id": 184,
+  "estado": "ausente"
+ },
+ {
+  "id": 681,
+  "sesion_id": 83,
+  "matricula_id": 262,
+  "estado": "ausente"
+ },
+ {
+  "id": 682,
+  "sesion_id": 84,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 683,
+  "sesion_id": 84,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 684,
+  "sesion_id": 84,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 685,
+  "sesion_id": 84,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 686,
+  "sesion_id": 84,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 687,
+  "sesion_id": 84,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 688,
+  "sesion_id": 84,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 689,
+  "sesion_id": 84,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 690,
+  "sesion_id": 84,
+  "matricula_id": 180,
+  "estado": "ausente"
+ },
+ {
+  "id": 691,
+  "sesion_id": 84,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 692,
+  "sesion_id": 84,
+  "matricula_id": 262,
+  "estado": "presente"
+ },
+ {
+  "id": 693,
+  "sesion_id": 85,
+  "matricula_id": 3,
+  "estado": "ausente"
+ },
+ {
+  "id": 694,
+  "sesion_id": 85,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 695,
+  "sesion_id": 85,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 696,
+  "sesion_id": 85,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 697,
+  "sesion_id": 85,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 698,
+  "sesion_id": 85,
+  "matricula_id": 131,
+  "estado": "ausente"
+ },
+ {
+  "id": 699,
+  "sesion_id": 85,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 700,
+  "sesion_id": 85,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 701,
+  "sesion_id": 85,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 702,
+  "sesion_id": 85,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 703,
+  "sesion_id": 85,
+  "matricula_id": 262,
+  "estado": "presente"
+ },
+ {
+  "id": 704,
+  "sesion_id": 86,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 705,
+  "sesion_id": 86,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 706,
+  "sesion_id": 86,
+  "matricula_id": 14,
+  "estado": "excusa"
+ },
+ {
+  "id": 707,
+  "sesion_id": 86,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 708,
+  "sesion_id": 86,
+  "matricula_id": 105,
+  "estado": "ausente"
+ },
+ {
+  "id": 709,
+  "sesion_id": 86,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 710,
+  "sesion_id": 86,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 711,
+  "sesion_id": 86,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 712,
+  "sesion_id": 86,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 713,
+  "sesion_id": 86,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 714,
+  "sesion_id": 86,
+  "matricula_id": 262,
+  "estado": "presente"
+ },
+ {
+  "id": 715,
+  "sesion_id": 87,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 716,
+  "sesion_id": 87,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 717,
+  "sesion_id": 87,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 718,
+  "sesion_id": 87,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 719,
+  "sesion_id": 87,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 720,
+  "sesion_id": 87,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 721,
+  "sesion_id": 87,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 722,
+  "sesion_id": 87,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 723,
+  "sesion_id": 87,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 724,
+  "sesion_id": 87,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 725,
+  "sesion_id": 87,
+  "matricula_id": 262,
+  "estado": "excusa"
+ },
+ {
+  "id": 726,
+  "sesion_id": 88,
+  "matricula_id": 3,
+  "estado": "presente"
+ },
+ {
+  "id": 727,
+  "sesion_id": 88,
+  "matricula_id": 12,
+  "estado": "presente"
+ },
+ {
+  "id": 728,
+  "sesion_id": 88,
+  "matricula_id": 14,
+  "estado": "presente"
+ },
+ {
+  "id": 729,
+  "sesion_id": 88,
+  "matricula_id": 102,
+  "estado": "presente"
+ },
+ {
+  "id": 730,
+  "sesion_id": 88,
+  "matricula_id": 105,
+  "estado": "presente"
+ },
+ {
+  "id": 731,
+  "sesion_id": 88,
+  "matricula_id": 131,
+  "estado": "presente"
+ },
+ {
+  "id": 732,
+  "sesion_id": 88,
+  "matricula_id": 147,
+  "estado": "presente"
+ },
+ {
+  "id": 733,
+  "sesion_id": 88,
+  "matricula_id": 155,
+  "estado": "presente"
+ },
+ {
+  "id": 734,
+  "sesion_id": 88,
+  "matricula_id": 180,
+  "estado": "presente"
+ },
+ {
+  "id": 735,
+  "sesion_id": 88,
+  "matricula_id": 184,
+  "estado": "presente"
+ },
+ {
+  "id": 736,
+  "sesion_id": 88,
+  "matricula_id": 262,
+  "estado": "ausente"
+ },
+ {
+  "id": 737,
+  "sesion_id": 89,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 738,
+  "sesion_id": 89,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 739,
+  "sesion_id": 89,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 740,
+  "sesion_id": 89,
+  "matricula_id": 39,
+  "estado": "presente"
+ },
+ {
+  "id": 741,
+  "sesion_id": 89,
+  "matricula_id": 97,
+  "estado": "presente"
+ },
+ {
+  "id": 742,
+  "sesion_id": 89,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 743,
+  "sesion_id": 89,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 744,
+  "sesion_id": 89,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 745,
+  "sesion_id": 90,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 746,
+  "sesion_id": 90,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 747,
+  "sesion_id": 90,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 748,
+  "sesion_id": 90,
+  "matricula_id": 39,
+  "estado": "ausente"
+ },
+ {
+  "id": 749,
+  "sesion_id": 90,
+  "matricula_id": 97,
+  "estado": "presente"
+ },
+ {
+  "id": 750,
+  "sesion_id": 90,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 751,
+  "sesion_id": 90,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 752,
+  "sesion_id": 90,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 753,
+  "sesion_id": 91,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 754,
+  "sesion_id": 91,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 755,
+  "sesion_id": 91,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 756,
+  "sesion_id": 91,
+  "matricula_id": 39,
+  "estado": "presente"
+ },
+ {
+  "id": 757,
+  "sesion_id": 91,
+  "matricula_id": 97,
+  "estado": "presente"
+ },
+ {
+  "id": 758,
+  "sesion_id": 91,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 759,
+  "sesion_id": 91,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 760,
+  "sesion_id": 91,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 761,
+  "sesion_id": 92,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 762,
+  "sesion_id": 92,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 763,
+  "sesion_id": 92,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 764,
+  "sesion_id": 92,
+  "matricula_id": 39,
+  "estado": "presente"
+ },
+ {
+  "id": 765,
+  "sesion_id": 92,
+  "matricula_id": 97,
+  "estado": "presente"
+ },
+ {
+  "id": 766,
+  "sesion_id": 92,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 767,
+  "sesion_id": 92,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 768,
+  "sesion_id": 92,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 769,
+  "sesion_id": 93,
+  "matricula_id": 5,
+  "estado": "excusa"
+ },
+ {
+  "id": 770,
+  "sesion_id": 93,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 771,
+  "sesion_id": 93,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 772,
+  "sesion_id": 93,
+  "matricula_id": 39,
+  "estado": "presente"
+ },
+ {
+  "id": 773,
+  "sesion_id": 93,
+  "matricula_id": 97,
+  "estado": "presente"
+ },
+ {
+  "id": 774,
+  "sesion_id": 93,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 775,
+  "sesion_id": 93,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 776,
+  "sesion_id": 93,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 777,
+  "sesion_id": 94,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 778,
+  "sesion_id": 94,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 779,
+  "sesion_id": 94,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 780,
+  "sesion_id": 94,
+  "matricula_id": 39,
+  "estado": "presente"
+ },
+ {
+  "id": 781,
+  "sesion_id": 94,
+  "matricula_id": 97,
+  "estado": "excusa"
+ },
+ {
+  "id": 782,
+  "sesion_id": 94,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 783,
+  "sesion_id": 94,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 784,
+  "sesion_id": 94,
+  "matricula_id": 223,
+  "estado": "presente"
+ },
+ {
+  "id": 785,
+  "sesion_id": 95,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 786,
+  "sesion_id": 95,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 787,
+  "sesion_id": 95,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 788,
+  "sesion_id": 95,
+  "matricula_id": 39,
+  "estado": "excusa"
+ },
+ {
+  "id": 789,
+  "sesion_id": 95,
+  "matricula_id": 97,
+  "estado": "ausente"
+ },
+ {
+  "id": 790,
+  "sesion_id": 95,
+  "matricula_id": 144,
+  "estado": "presente"
+ },
+ {
+  "id": 791,
+  "sesion_id": 95,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 792,
+  "sesion_id": 95,
+  "matricula_id": 223,
+  "estado": "excusa"
+ },
+ {
+  "id": 793,
+  "sesion_id": 96,
+  "matricula_id": 5,
+  "estado": "presente"
+ },
+ {
+  "id": 794,
+  "sesion_id": 96,
+  "matricula_id": 7,
+  "estado": "presente"
+ },
+ {
+  "id": 795,
+  "sesion_id": 96,
+  "matricula_id": 13,
+  "estado": "presente"
+ },
+ {
+  "id": 796,
+  "sesion_id": 96,
+  "matricula_id": 39,
+  "estado": "ausente"
+ },
+ {
+  "id": 797,
+  "sesion_id": 96,
+  "matricula_id": 97,
+  "estado": "ausente"
+ },
+ {
+  "id": 798,
+  "sesion_id": 96,
+  "matricula_id": 144,
+  "estado": "excusa"
+ },
+ {
+  "id": 799,
+  "sesion_id": 96,
+  "matricula_id": 208,
+  "estado": "presente"
+ },
+ {
+  "id": 800,
+  "sesion_id": 96,
+  "matricula_id": 223,
+  "estado": "ausente"
+ },
+ {
+  "id": 801,
+  "sesion_id": 97,
+  "matricula_id": 47,
+  "estado": "excusa"
+ },
+ {
+  "id": 802,
+  "sesion_id": 97,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 803,
+  "sesion_id": 97,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 804,
+  "sesion_id": 97,
+  "matricula_id": 133,
+  "estado": "presente"
+ },
+ {
+  "id": 805,
+  "sesion_id": 97,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 806,
+  "sesion_id": 97,
+  "matricula_id": 161,
+  "estado": "ausente"
+ },
+ {
+  "id": 807,
+  "sesion_id": 97,
+  "matricula_id": 166,
+  "estado": "ausente"
+ },
+ {
+  "id": 808,
+  "sesion_id": 97,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 809,
+  "sesion_id": 97,
+  "matricula_id": 203,
+  "estado": "excusa"
+ },
+ {
+  "id": 810,
+  "sesion_id": 97,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 811,
+  "sesion_id": 97,
+  "matricula_id": 231,
+  "estado": "presente"
+ },
+ {
+  "id": 812,
+  "sesion_id": 97,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 813,
+  "sesion_id": 97,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 814,
+  "sesion_id": 98,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 815,
+  "sesion_id": 98,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 816,
+  "sesion_id": 98,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 817,
+  "sesion_id": 98,
+  "matricula_id": 133,
+  "estado": "excusa"
+ },
+ {
+  "id": 818,
+  "sesion_id": 98,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 819,
+  "sesion_id": 98,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 820,
+  "sesion_id": 98,
+  "matricula_id": 166,
+  "estado": "presente"
+ },
+ {
+  "id": 821,
+  "sesion_id": 98,
+  "matricula_id": 183,
+  "estado": "ausente"
+ },
+ {
+  "id": 822,
+  "sesion_id": 98,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 823,
+  "sesion_id": 98,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 824,
+  "sesion_id": 98,
+  "matricula_id": 231,
+  "estado": "presente"
+ },
+ {
+  "id": 825,
+  "sesion_id": 98,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 826,
+  "sesion_id": 98,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 827,
+  "sesion_id": 99,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 828,
+  "sesion_id": 99,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 829,
+  "sesion_id": 99,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 830,
+  "sesion_id": 99,
+  "matricula_id": 133,
+  "estado": "presente"
+ },
+ {
+  "id": 831,
+  "sesion_id": 99,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 832,
+  "sesion_id": 99,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 833,
+  "sesion_id": 99,
+  "matricula_id": 166,
+  "estado": "presente"
+ },
+ {
+  "id": 834,
+  "sesion_id": 99,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 835,
+  "sesion_id": 99,
+  "matricula_id": 203,
+  "estado": "ausente"
+ },
+ {
+  "id": 836,
+  "sesion_id": 99,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 837,
+  "sesion_id": 99,
+  "matricula_id": 231,
+  "estado": "presente"
+ },
+ {
+  "id": 838,
+  "sesion_id": 99,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 839,
+  "sesion_id": 99,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 840,
+  "sesion_id": 100,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 841,
+  "sesion_id": 100,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 842,
+  "sesion_id": 100,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 843,
+  "sesion_id": 100,
+  "matricula_id": 133,
+  "estado": "presente"
+ },
+ {
+  "id": 844,
+  "sesion_id": 100,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 845,
+  "sesion_id": 100,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 846,
+  "sesion_id": 100,
+  "matricula_id": 166,
+  "estado": "ausente"
+ },
+ {
+  "id": 847,
+  "sesion_id": 100,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 848,
+  "sesion_id": 100,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 849,
+  "sesion_id": 100,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 850,
+  "sesion_id": 100,
+  "matricula_id": 231,
+  "estado": "ausente"
+ },
+ {
+  "id": 851,
+  "sesion_id": 100,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 852,
+  "sesion_id": 100,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 853,
+  "sesion_id": 101,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 854,
+  "sesion_id": 101,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 855,
+  "sesion_id": 101,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 856,
+  "sesion_id": 101,
+  "matricula_id": 133,
+  "estado": "excusa"
+ },
+ {
+  "id": 857,
+  "sesion_id": 101,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 858,
+  "sesion_id": 101,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 859,
+  "sesion_id": 101,
+  "matricula_id": 166,
+  "estado": "presente"
+ },
+ {
+  "id": 860,
+  "sesion_id": 101,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 861,
+  "sesion_id": 101,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 862,
+  "sesion_id": 101,
+  "matricula_id": 229,
+  "estado": "ausente"
+ },
+ {
+  "id": 863,
+  "sesion_id": 101,
+  "matricula_id": 231,
+  "estado": "ausente"
+ },
+ {
+  "id": 864,
+  "sesion_id": 101,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 865,
+  "sesion_id": 101,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 866,
+  "sesion_id": 102,
+  "matricula_id": 47,
+  "estado": "ausente"
+ },
+ {
+  "id": 867,
+  "sesion_id": 102,
+  "matricula_id": 49,
+  "estado": "ausente"
+ },
+ {
+  "id": 868,
+  "sesion_id": 102,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 869,
+  "sesion_id": 102,
+  "matricula_id": 133,
+  "estado": "excusa"
+ },
+ {
+  "id": 870,
+  "sesion_id": 102,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 871,
+  "sesion_id": 102,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 872,
+  "sesion_id": 102,
+  "matricula_id": 166,
+  "estado": "presente"
+ },
+ {
+  "id": 873,
+  "sesion_id": 102,
+  "matricula_id": 183,
+  "estado": "ausente"
+ },
+ {
+  "id": 874,
+  "sesion_id": 102,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 875,
+  "sesion_id": 102,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 876,
+  "sesion_id": 102,
+  "matricula_id": 231,
+  "estado": "presente"
+ },
+ {
+  "id": 877,
+  "sesion_id": 102,
+  "matricula_id": 241,
+  "estado": "ausente"
+ },
+ {
+  "id": 878,
+  "sesion_id": 102,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 879,
+  "sesion_id": 103,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 880,
+  "sesion_id": 103,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 881,
+  "sesion_id": 103,
+  "matricula_id": 99,
+  "estado": "ausente"
+ },
+ {
+  "id": 882,
+  "sesion_id": 103,
+  "matricula_id": 133,
+  "estado": "presente"
+ },
+ {
+  "id": 883,
+  "sesion_id": 103,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 884,
+  "sesion_id": 103,
+  "matricula_id": 161,
+  "estado": "excusa"
+ },
+ {
+  "id": 885,
+  "sesion_id": 103,
+  "matricula_id": 166,
+  "estado": "presente"
+ },
+ {
+  "id": 886,
+  "sesion_id": 103,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 887,
+  "sesion_id": 103,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 888,
+  "sesion_id": 103,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 889,
+  "sesion_id": 103,
+  "matricula_id": 231,
+  "estado": "presente"
+ },
+ {
+  "id": 890,
+  "sesion_id": 103,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 891,
+  "sesion_id": 103,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 892,
+  "sesion_id": 104,
+  "matricula_id": 47,
+  "estado": "presente"
+ },
+ {
+  "id": 893,
+  "sesion_id": 104,
+  "matricula_id": 49,
+  "estado": "presente"
+ },
+ {
+  "id": 894,
+  "sesion_id": 104,
+  "matricula_id": 99,
+  "estado": "presente"
+ },
+ {
+  "id": 895,
+  "sesion_id": 104,
+  "matricula_id": 133,
+  "estado": "ausente"
+ },
+ {
+  "id": 896,
+  "sesion_id": 104,
+  "matricula_id": 150,
+  "estado": "presente"
+ },
+ {
+  "id": 897,
+  "sesion_id": 104,
+  "matricula_id": 161,
+  "estado": "presente"
+ },
+ {
+  "id": 898,
+  "sesion_id": 104,
+  "matricula_id": 166,
+  "estado": "excusa"
+ },
+ {
+  "id": 899,
+  "sesion_id": 104,
+  "matricula_id": 183,
+  "estado": "presente"
+ },
+ {
+  "id": 900,
+  "sesion_id": 104,
+  "matricula_id": 203,
+  "estado": "presente"
+ },
+ {
+  "id": 901,
+  "sesion_id": 104,
+  "matricula_id": 229,
+  "estado": "presente"
+ },
+ {
+  "id": 902,
+  "sesion_id": 104,
+  "matricula_id": 231,
+  "estado": "ausente"
+ },
+ {
+  "id": 903,
+  "sesion_id": 104,
+  "matricula_id": 241,
+  "estado": "presente"
+ },
+ {
+  "id": 904,
+  "sesion_id": 104,
+  "matricula_id": 253,
+  "estado": "presente"
+ },
+ {
+  "id": 905,
+  "sesion_id": 105,
+  "matricula_id": 51,
+  "estado": "excusa"
+ },
+ {
+  "id": 906,
+  "sesion_id": 105,
+  "matricula_id": 71,
+  "estado": "ausente"
+ },
+ {
+  "id": 907,
+  "sesion_id": 105,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 908,
+  "sesion_id": 105,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 909,
+  "sesion_id": 105,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 910,
+  "sesion_id": 105,
+  "matricula_id": 210,
+  "estado": "ausente"
+ },
+ {
+  "id": 911,
+  "sesion_id": 105,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 912,
+  "sesion_id": 106,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 913,
+  "sesion_id": 106,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 914,
+  "sesion_id": 106,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 915,
+  "sesion_id": 106,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 916,
+  "sesion_id": 106,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 917,
+  "sesion_id": 106,
+  "matricula_id": 210,
+  "estado": "presente"
+ },
+ {
+  "id": 918,
+  "sesion_id": 106,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 919,
+  "sesion_id": 107,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 920,
+  "sesion_id": 107,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 921,
+  "sesion_id": 107,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 922,
+  "sesion_id": 107,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 923,
+  "sesion_id": 107,
+  "matricula_id": 191,
+  "estado": "excusa"
+ },
+ {
+  "id": 924,
+  "sesion_id": 107,
+  "matricula_id": 210,
+  "estado": "presente"
+ },
+ {
+  "id": 925,
+  "sesion_id": 107,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 926,
+  "sesion_id": 108,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 927,
+  "sesion_id": 108,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 928,
+  "sesion_id": 108,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 929,
+  "sesion_id": 108,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 930,
+  "sesion_id": 108,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 931,
+  "sesion_id": 108,
+  "matricula_id": 210,
+  "estado": "ausente"
+ },
+ {
+  "id": 932,
+  "sesion_id": 108,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 933,
+  "sesion_id": 109,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 934,
+  "sesion_id": 109,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 935,
+  "sesion_id": 109,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 936,
+  "sesion_id": 109,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 937,
+  "sesion_id": 109,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 938,
+  "sesion_id": 109,
+  "matricula_id": 210,
+  "estado": "presente"
+ },
+ {
+  "id": 939,
+  "sesion_id": 109,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 940,
+  "sesion_id": 110,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 941,
+  "sesion_id": 110,
+  "matricula_id": 71,
+  "estado": "excusa"
+ },
+ {
+  "id": 942,
+  "sesion_id": 110,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 943,
+  "sesion_id": 110,
+  "matricula_id": 151,
+  "estado": "excusa"
+ },
+ {
+  "id": 944,
+  "sesion_id": 110,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 945,
+  "sesion_id": 110,
+  "matricula_id": 210,
+  "estado": "presente"
+ },
+ {
+  "id": 946,
+  "sesion_id": 110,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 947,
+  "sesion_id": 111,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 948,
+  "sesion_id": 111,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 949,
+  "sesion_id": 111,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 950,
+  "sesion_id": 111,
+  "matricula_id": 151,
+  "estado": "presente"
+ },
+ {
+  "id": 951,
+  "sesion_id": 111,
+  "matricula_id": 191,
+  "estado": "ausente"
+ },
+ {
+  "id": 952,
+  "sesion_id": 111,
+  "matricula_id": 210,
+  "estado": "ausente"
+ },
+ {
+  "id": 953,
+  "sesion_id": 111,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 954,
+  "sesion_id": 112,
+  "matricula_id": 51,
+  "estado": "presente"
+ },
+ {
+  "id": 955,
+  "sesion_id": 112,
+  "matricula_id": 71,
+  "estado": "presente"
+ },
+ {
+  "id": 956,
+  "sesion_id": 112,
+  "matricula_id": 88,
+  "estado": "presente"
+ },
+ {
+  "id": 957,
+  "sesion_id": 112,
+  "matricula_id": 151,
+  "estado": "excusa"
+ },
+ {
+  "id": 958,
+  "sesion_id": 112,
+  "matricula_id": 191,
+  "estado": "presente"
+ },
+ {
+  "id": 959,
+  "sesion_id": 112,
+  "matricula_id": 210,
+  "estado": "presente"
+ },
+ {
+  "id": 960,
+  "sesion_id": 112,
+  "matricula_id": 220,
+  "estado": "presente"
+ },
+ {
+  "id": 961,
+  "sesion_id": 113,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 962,
+  "sesion_id": 113,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 963,
+  "sesion_id": 113,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 964,
+  "sesion_id": 113,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 965,
+  "sesion_id": 113,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 966,
+  "sesion_id": 113,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 967,
+  "sesion_id": 113,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 968,
+  "sesion_id": 113,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 969,
+  "sesion_id": 113,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 970,
+  "sesion_id": 114,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 971,
+  "sesion_id": 114,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 972,
+  "sesion_id": 114,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 973,
+  "sesion_id": 114,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 974,
+  "sesion_id": 114,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 975,
+  "sesion_id": 114,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 976,
+  "sesion_id": 114,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 977,
+  "sesion_id": 114,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 978,
+  "sesion_id": 114,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 979,
+  "sesion_id": 115,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 980,
+  "sesion_id": 115,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 981,
+  "sesion_id": 115,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 982,
+  "sesion_id": 115,
+  "matricula_id": 81,
+  "estado": "ausente"
+ },
+ {
+  "id": 983,
+  "sesion_id": 115,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 984,
+  "sesion_id": 115,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 985,
+  "sesion_id": 115,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 986,
+  "sesion_id": 115,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 987,
+  "sesion_id": 115,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 988,
+  "sesion_id": 116,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 989,
+  "sesion_id": 116,
+  "matricula_id": 24,
+  "estado": "ausente"
+ },
+ {
+  "id": 990,
+  "sesion_id": 116,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 991,
+  "sesion_id": 116,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 992,
+  "sesion_id": 116,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 993,
+  "sesion_id": 116,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 994,
+  "sesion_id": 116,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 995,
+  "sesion_id": 116,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 996,
+  "sesion_id": 116,
+  "matricula_id": 263,
+  "estado": "excusa"
+ },
+ {
+  "id": 997,
+  "sesion_id": 117,
+  "matricula_id": 11,
+  "estado": "excusa"
+ },
+ {
+  "id": 998,
+  "sesion_id": 117,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 999,
+  "sesion_id": 117,
+  "matricula_id": 34,
+  "estado": "excusa"
+ },
+ {
+  "id": 1000,
+  "sesion_id": 117,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 1001,
+  "sesion_id": 117,
+  "matricula_id": 112,
+  "estado": "ausente"
+ },
+ {
+  "id": 1002,
+  "sesion_id": 117,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 1003,
+  "sesion_id": 117,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 1004,
+  "sesion_id": 117,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 1005,
+  "sesion_id": 117,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 1006,
+  "sesion_id": 118,
+  "matricula_id": 11,
+  "estado": "excusa"
+ },
+ {
+  "id": 1007,
+  "sesion_id": 118,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 1008,
+  "sesion_id": 118,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 1009,
+  "sesion_id": 118,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 1010,
+  "sesion_id": 118,
+  "matricula_id": 112,
+  "estado": "excusa"
+ },
+ {
+  "id": 1011,
+  "sesion_id": 118,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 1012,
+  "sesion_id": 118,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 1013,
+  "sesion_id": 118,
+  "matricula_id": 214,
+  "estado": "excusa"
+ },
+ {
+  "id": 1014,
+  "sesion_id": 118,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 1015,
+  "sesion_id": 119,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 1016,
+  "sesion_id": 119,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 1017,
+  "sesion_id": 119,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 1018,
+  "sesion_id": 119,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 1019,
+  "sesion_id": 119,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 1020,
+  "sesion_id": 119,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 1021,
+  "sesion_id": 119,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 1022,
+  "sesion_id": 119,
+  "matricula_id": 214,
+  "estado": "ausente"
+ },
+ {
+  "id": 1023,
+  "sesion_id": 119,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 1024,
+  "sesion_id": 120,
+  "matricula_id": 11,
+  "estado": "presente"
+ },
+ {
+  "id": 1025,
+  "sesion_id": 120,
+  "matricula_id": 24,
+  "estado": "presente"
+ },
+ {
+  "id": 1026,
+  "sesion_id": 120,
+  "matricula_id": 34,
+  "estado": "presente"
+ },
+ {
+  "id": 1027,
+  "sesion_id": 120,
+  "matricula_id": 81,
+  "estado": "presente"
+ },
+ {
+  "id": 1028,
+  "sesion_id": 120,
+  "matricula_id": 112,
+  "estado": "presente"
+ },
+ {
+  "id": 1029,
+  "sesion_id": 120,
+  "matricula_id": 124,
+  "estado": "presente"
+ },
+ {
+  "id": 1030,
+  "sesion_id": 120,
+  "matricula_id": 167,
+  "estado": "presente"
+ },
+ {
+  "id": 1031,
+  "sesion_id": 120,
+  "matricula_id": 214,
+  "estado": "presente"
+ },
+ {
+  "id": 1032,
+  "sesion_id": 120,
+  "matricula_id": 263,
+  "estado": "presente"
+ },
+ {
+  "id": 1033,
+  "sesion_id": 121,
+  "matricula_id": 54,
+  "estado": "ausente"
+ },
+ {
+  "id": 1034,
+  "sesion_id": 121,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1035,
+  "sesion_id": 121,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1036,
+  "sesion_id": 121,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1037,
+  "sesion_id": 121,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1038,
+  "sesion_id": 121,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1039,
+  "sesion_id": 121,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1040,
+  "sesion_id": 121,
+  "matricula_id": 212,
+  "estado": "ausente"
+ },
+ {
+  "id": 1041,
+  "sesion_id": 121,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1042,
+  "sesion_id": 122,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1043,
+  "sesion_id": 122,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1044,
+  "sesion_id": 122,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1045,
+  "sesion_id": 122,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1046,
+  "sesion_id": 122,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1047,
+  "sesion_id": 122,
+  "matricula_id": 176,
+  "estado": "excusa"
+ },
+ {
+  "id": 1048,
+  "sesion_id": 122,
+  "matricula_id": 202,
+  "estado": "ausente"
+ },
+ {
+  "id": 1049,
+  "sesion_id": 122,
+  "matricula_id": 212,
+  "estado": "ausente"
+ },
+ {
+  "id": 1050,
+  "sesion_id": 122,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1051,
+  "sesion_id": 123,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1052,
+  "sesion_id": 123,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1053,
+  "sesion_id": 123,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1054,
+  "sesion_id": 123,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1055,
+  "sesion_id": 123,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1056,
+  "sesion_id": 123,
+  "matricula_id": 176,
+  "estado": "ausente"
+ },
+ {
+  "id": 1057,
+  "sesion_id": 123,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1058,
+  "sesion_id": 123,
+  "matricula_id": 212,
+  "estado": "ausente"
+ },
+ {
+  "id": 1059,
+  "sesion_id": 123,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1060,
+  "sesion_id": 124,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1061,
+  "sesion_id": 124,
+  "matricula_id": 73,
+  "estado": "excusa"
+ },
+ {
+  "id": 1062,
+  "sesion_id": 124,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1063,
+  "sesion_id": 124,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1064,
+  "sesion_id": 124,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1065,
+  "sesion_id": 124,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1066,
+  "sesion_id": 124,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1067,
+  "sesion_id": 124,
+  "matricula_id": 212,
+  "estado": "presente"
+ },
+ {
+  "id": 1068,
+  "sesion_id": 124,
+  "matricula_id": 233,
+  "estado": "ausente"
+ },
+ {
+  "id": 1069,
+  "sesion_id": 125,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1070,
+  "sesion_id": 125,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1071,
+  "sesion_id": 125,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1072,
+  "sesion_id": 125,
+  "matricula_id": 128,
+  "estado": "ausente"
+ },
+ {
+  "id": 1073,
+  "sesion_id": 125,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1074,
+  "sesion_id": 125,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1075,
+  "sesion_id": 125,
+  "matricula_id": 202,
+  "estado": "ausente"
+ },
+ {
+  "id": 1076,
+  "sesion_id": 125,
+  "matricula_id": 212,
+  "estado": "ausente"
+ },
+ {
+  "id": 1077,
+  "sesion_id": 125,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1078,
+  "sesion_id": 126,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1079,
+  "sesion_id": 126,
+  "matricula_id": 73,
+  "estado": "excusa"
+ },
+ {
+  "id": 1080,
+  "sesion_id": 126,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1081,
+  "sesion_id": 126,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1082,
+  "sesion_id": 126,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1083,
+  "sesion_id": 126,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1084,
+  "sesion_id": 126,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1085,
+  "sesion_id": 126,
+  "matricula_id": 212,
+  "estado": "presente"
+ },
+ {
+  "id": 1086,
+  "sesion_id": 126,
+  "matricula_id": 233,
+  "estado": "ausente"
+ },
+ {
+  "id": 1087,
+  "sesion_id": 127,
+  "matricula_id": 54,
+  "estado": "presente"
+ },
+ {
+  "id": 1088,
+  "sesion_id": 127,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1089,
+  "sesion_id": 127,
+  "matricula_id": 108,
+  "estado": "presente"
+ },
+ {
+  "id": 1090,
+  "sesion_id": 127,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1091,
+  "sesion_id": 127,
+  "matricula_id": 135,
+  "estado": "presente"
+ },
+ {
+  "id": 1092,
+  "sesion_id": 127,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1093,
+  "sesion_id": 127,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1094,
+  "sesion_id": 127,
+  "matricula_id": 212,
+  "estado": "presente"
+ },
+ {
+  "id": 1095,
+  "sesion_id": 127,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1096,
+  "sesion_id": 128,
+  "matricula_id": 54,
+  "estado": "excusa"
+ },
+ {
+  "id": 1097,
+  "sesion_id": 128,
+  "matricula_id": 73,
+  "estado": "presente"
+ },
+ {
+  "id": 1098,
+  "sesion_id": 128,
+  "matricula_id": 108,
+  "estado": "excusa"
+ },
+ {
+  "id": 1099,
+  "sesion_id": 128,
+  "matricula_id": 128,
+  "estado": "presente"
+ },
+ {
+  "id": 1100,
+  "sesion_id": 128,
+  "matricula_id": 135,
+  "estado": "ausente"
+ },
+ {
+  "id": 1101,
+  "sesion_id": 128,
+  "matricula_id": 176,
+  "estado": "presente"
+ },
+ {
+  "id": 1102,
+  "sesion_id": 128,
+  "matricula_id": 202,
+  "estado": "presente"
+ },
+ {
+  "id": 1103,
+  "sesion_id": 128,
+  "matricula_id": 212,
+  "estado": "presente"
+ },
+ {
+  "id": 1104,
+  "sesion_id": 128,
+  "matricula_id": 233,
+  "estado": "presente"
+ },
+ {
+  "id": 1105,
+  "sesion_id": 129,
+  "matricula_id": 43,
+  "estado": "ausente"
+ },
+ {
+  "id": 1106,
+  "sesion_id": 129,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1107,
+  "sesion_id": 129,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1108,
+  "sesion_id": 129,
+  "matricula_id": 101,
+  "estado": "ausente"
+ },
+ {
+  "id": 1109,
+  "sesion_id": 129,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1110,
+  "sesion_id": 129,
+  "matricula_id": 129,
+  "estado": "ausente"
+ },
+ {
+  "id": 1111,
+  "sesion_id": 129,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1112,
+  "sesion_id": 129,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1113,
+  "sesion_id": 129,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1114,
+  "sesion_id": 129,
+  "matricula_id": 245,
+  "estado": "ausente"
+ },
+ {
+  "id": 1115,
+  "sesion_id": 130,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1116,
+  "sesion_id": 130,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1117,
+  "sesion_id": 130,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1118,
+  "sesion_id": 130,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1119,
+  "sesion_id": 130,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1120,
+  "sesion_id": 130,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1121,
+  "sesion_id": 130,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1122,
+  "sesion_id": 130,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1123,
+  "sesion_id": 130,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1124,
+  "sesion_id": 130,
+  "matricula_id": 245,
+  "estado": "presente"
+ },
+ {
+  "id": 1125,
+  "sesion_id": 131,
+  "matricula_id": 43,
+  "estado": "excusa"
+ },
+ {
+  "id": 1126,
+  "sesion_id": 131,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1127,
+  "sesion_id": 131,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1128,
+  "sesion_id": 131,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1129,
+  "sesion_id": 131,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1130,
+  "sesion_id": 131,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1131,
+  "sesion_id": 131,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1132,
+  "sesion_id": 131,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1133,
+  "sesion_id": 131,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1134,
+  "sesion_id": 131,
+  "matricula_id": 245,
+  "estado": "presente"
+ },
+ {
+  "id": 1135,
+  "sesion_id": 132,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1136,
+  "sesion_id": 132,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1137,
+  "sesion_id": 132,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1138,
+  "sesion_id": 132,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1139,
+  "sesion_id": 132,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1140,
+  "sesion_id": 132,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1141,
+  "sesion_id": 132,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1142,
+  "sesion_id": 132,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1143,
+  "sesion_id": 132,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1144,
+  "sesion_id": 132,
+  "matricula_id": 245,
+  "estado": "presente"
+ },
+ {
+  "id": 1145,
+  "sesion_id": 133,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1146,
+  "sesion_id": 133,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1147,
+  "sesion_id": 133,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1148,
+  "sesion_id": 133,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1149,
+  "sesion_id": 133,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1150,
+  "sesion_id": 133,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1151,
+  "sesion_id": 133,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1152,
+  "sesion_id": 133,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1153,
+  "sesion_id": 133,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1154,
+  "sesion_id": 133,
+  "matricula_id": 245,
+  "estado": "presente"
+ },
+ {
+  "id": 1155,
+  "sesion_id": 134,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1156,
+  "sesion_id": 134,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1157,
+  "sesion_id": 134,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1158,
+  "sesion_id": 134,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1159,
+  "sesion_id": 134,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1160,
+  "sesion_id": 134,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1161,
+  "sesion_id": 134,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1162,
+  "sesion_id": 134,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1163,
+  "sesion_id": 134,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1164,
+  "sesion_id": 134,
+  "matricula_id": 245,
+  "estado": "excusa"
+ },
+ {
+  "id": 1165,
+  "sesion_id": 135,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1166,
+  "sesion_id": 135,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1167,
+  "sesion_id": 135,
+  "matricula_id": 68,
+  "estado": "presente"
+ },
+ {
+  "id": 1168,
+  "sesion_id": 135,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1169,
+  "sesion_id": 135,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1170,
+  "sesion_id": 135,
+  "matricula_id": 129,
+  "estado": "presente"
+ },
+ {
+  "id": 1171,
+  "sesion_id": 135,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1172,
+  "sesion_id": 135,
+  "matricula_id": 153,
+  "estado": "presente"
+ },
+ {
+  "id": 1173,
+  "sesion_id": 135,
+  "matricula_id": 190,
+  "estado": "ausente"
+ },
+ {
+  "id": 1174,
+  "sesion_id": 135,
+  "matricula_id": 245,
+  "estado": "presente"
+ },
+ {
+  "id": 1175,
+  "sesion_id": 136,
+  "matricula_id": 43,
+  "estado": "presente"
+ },
+ {
+  "id": 1176,
+  "sesion_id": 136,
+  "matricula_id": 46,
+  "estado": "presente"
+ },
+ {
+  "id": 1177,
+  "sesion_id": 136,
+  "matricula_id": 68,
+  "estado": "ausente"
+ },
+ {
+  "id": 1178,
+  "sesion_id": 136,
+  "matricula_id": 101,
+  "estado": "presente"
+ },
+ {
+  "id": 1179,
+  "sesion_id": 136,
+  "matricula_id": 125,
+  "estado": "presente"
+ },
+ {
+  "id": 1180,
+  "sesion_id": 136,
+  "matricula_id": 129,
+  "estado": "ausente"
+ },
+ {
+  "id": 1181,
+  "sesion_id": 136,
+  "matricula_id": 141,
+  "estado": "presente"
+ },
+ {
+  "id": 1182,
+  "sesion_id": 136,
+  "matricula_id": 153,
+  "estado": "excusa"
+ },
+ {
+  "id": 1183,
+  "sesion_id": 136,
+  "matricula_id": 190,
+  "estado": "presente"
+ },
+ {
+  "id": 1184,
+  "sesion_id": 136,
+  "matricula_id": 245,
+  "estado": "excusa"
+ },
+ {
+  "id": 1185,
+  "sesion_id": 137,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1186,
+  "sesion_id": 137,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1187,
+  "sesion_id": 137,
+  "matricula_id": 60,
+  "estado": "excusa"
+ },
+ {
+  "id": 1188,
+  "sesion_id": 137,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1189,
+  "sesion_id": 137,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1190,
+  "sesion_id": 137,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1191,
+  "sesion_id": 137,
+  "matricula_id": 72,
+  "estado": "ausente"
+ },
+ {
+  "id": 1192,
+  "sesion_id": 137,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1193,
+  "sesion_id": 137,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1194,
+  "sesion_id": 137,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1195,
+  "sesion_id": 137,
+  "matricula_id": 174,
+  "estado": "ausente"
+ },
+ {
+  "id": 1196,
+  "sesion_id": 137,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1197,
+  "sesion_id": 137,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1198,
+  "sesion_id": 137,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1199,
+  "sesion_id": 137,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1200,
+  "sesion_id": 137,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1201,
+  "sesion_id": 137,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1202,
+  "sesion_id": 138,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1203,
+  "sesion_id": 138,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1204,
+  "sesion_id": 138,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1205,
+  "sesion_id": 138,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1206,
+  "sesion_id": 138,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1207,
+  "sesion_id": 138,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1208,
+  "sesion_id": 138,
+  "matricula_id": 72,
+  "estado": "ausente"
+ },
+ {
+  "id": 1209,
+  "sesion_id": 138,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1210,
+  "sesion_id": 138,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1211,
+  "sesion_id": 138,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1212,
+  "sesion_id": 138,
+  "matricula_id": 174,
+  "estado": "ausente"
+ },
+ {
+  "id": 1213,
+  "sesion_id": 138,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1214,
+  "sesion_id": 138,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1215,
+  "sesion_id": 138,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1216,
+  "sesion_id": 138,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1217,
+  "sesion_id": 138,
+  "matricula_id": 237,
+  "estado": "ausente"
+ },
+ {
+  "id": 1218,
+  "sesion_id": 138,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1219,
+  "sesion_id": 139,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1220,
+  "sesion_id": 139,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1221,
+  "sesion_id": 139,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1222,
+  "sesion_id": 139,
+  "matricula_id": 64,
+  "estado": "ausente"
+ },
+ {
+  "id": 1223,
+  "sesion_id": 139,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1224,
+  "sesion_id": 139,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1225,
+  "sesion_id": 139,
+  "matricula_id": 72,
+  "estado": "presente"
+ },
+ {
+  "id": 1226,
+  "sesion_id": 139,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1227,
+  "sesion_id": 139,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1228,
+  "sesion_id": 139,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1229,
+  "sesion_id": 139,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1230,
+  "sesion_id": 139,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1231,
+  "sesion_id": 139,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1232,
+  "sesion_id": 139,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1233,
+  "sesion_id": 139,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1234,
+  "sesion_id": 139,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1235,
+  "sesion_id": 139,
+  "matricula_id": 244,
+  "estado": "ausente"
+ },
+ {
+  "id": 1236,
+  "sesion_id": 140,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1237,
+  "sesion_id": 140,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1238,
+  "sesion_id": 140,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1239,
+  "sesion_id": 140,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1240,
+  "sesion_id": 140,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1241,
+  "sesion_id": 140,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1242,
+  "sesion_id": 140,
+  "matricula_id": 72,
+  "estado": "presente"
+ },
+ {
+  "id": 1243,
+  "sesion_id": 140,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1244,
+  "sesion_id": 140,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1245,
+  "sesion_id": 140,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1246,
+  "sesion_id": 140,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1247,
+  "sesion_id": 140,
+  "matricula_id": 186,
+  "estado": "ausente"
+ },
+ {
+  "id": 1248,
+  "sesion_id": 140,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1249,
+  "sesion_id": 140,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1250,
+  "sesion_id": 140,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1251,
+  "sesion_id": 140,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1252,
+  "sesion_id": 140,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1253,
+  "sesion_id": 141,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1254,
+  "sesion_id": 141,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1255,
+  "sesion_id": 141,
+  "matricula_id": 60,
+  "estado": "ausente"
+ },
+ {
+  "id": 1256,
+  "sesion_id": 141,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1257,
+  "sesion_id": 141,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1258,
+  "sesion_id": 141,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1259,
+  "sesion_id": 141,
+  "matricula_id": 72,
+  "estado": "ausente"
+ },
+ {
+  "id": 1260,
+  "sesion_id": 141,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1261,
+  "sesion_id": 141,
+  "matricula_id": 132,
+  "estado": "excusa"
+ },
+ {
+  "id": 1262,
+  "sesion_id": 141,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1263,
+  "sesion_id": 141,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1264,
+  "sesion_id": 141,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1265,
+  "sesion_id": 141,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1266,
+  "sesion_id": 141,
+  "matricula_id": 224,
+  "estado": "excusa"
+ },
+ {
+  "id": 1267,
+  "sesion_id": 141,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1268,
+  "sesion_id": 141,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1269,
+  "sesion_id": 141,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1270,
+  "sesion_id": 142,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1271,
+  "sesion_id": 142,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1272,
+  "sesion_id": 142,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1273,
+  "sesion_id": 142,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1274,
+  "sesion_id": 142,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1275,
+  "sesion_id": 142,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1276,
+  "sesion_id": 142,
+  "matricula_id": 72,
+  "estado": "presente"
+ },
+ {
+  "id": 1277,
+  "sesion_id": 142,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1278,
+  "sesion_id": 142,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1279,
+  "sesion_id": 142,
+  "matricula_id": 146,
+  "estado": "ausente"
+ },
+ {
+  "id": 1280,
+  "sesion_id": 142,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1281,
+  "sesion_id": 142,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1282,
+  "sesion_id": 142,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1283,
+  "sesion_id": 142,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1284,
+  "sesion_id": 142,
+  "matricula_id": 228,
+  "estado": "ausente"
+ },
+ {
+  "id": 1285,
+  "sesion_id": 142,
+  "matricula_id": 237,
+  "estado": "ausente"
+ },
+ {
+  "id": 1286,
+  "sesion_id": 142,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1287,
+  "sesion_id": 143,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1288,
+  "sesion_id": 143,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1289,
+  "sesion_id": 143,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1290,
+  "sesion_id": 143,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1291,
+  "sesion_id": 143,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1292,
+  "sesion_id": 143,
+  "matricula_id": 70,
+  "estado": "presente"
+ },
+ {
+  "id": 1293,
+  "sesion_id": 143,
+  "matricula_id": 72,
+  "estado": "presente"
+ },
+ {
+  "id": 1294,
+  "sesion_id": 143,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1295,
+  "sesion_id": 143,
+  "matricula_id": 132,
+  "estado": "presente"
+ },
+ {
+  "id": 1296,
+  "sesion_id": 143,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1297,
+  "sesion_id": 143,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1298,
+  "sesion_id": 143,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1299,
+  "sesion_id": 143,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1300,
+  "sesion_id": 143,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1301,
+  "sesion_id": 143,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1302,
+  "sesion_id": 143,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1303,
+  "sesion_id": 143,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1304,
+  "sesion_id": 144,
+  "matricula_id": 31,
+  "estado": "presente"
+ },
+ {
+  "id": 1305,
+  "sesion_id": 144,
+  "matricula_id": 52,
+  "estado": "presente"
+ },
+ {
+  "id": 1306,
+  "sesion_id": 144,
+  "matricula_id": 60,
+  "estado": "presente"
+ },
+ {
+  "id": 1307,
+  "sesion_id": 144,
+  "matricula_id": 64,
+  "estado": "presente"
+ },
+ {
+  "id": 1308,
+  "sesion_id": 144,
+  "matricula_id": 65,
+  "estado": "presente"
+ },
+ {
+  "id": 1309,
+  "sesion_id": 144,
+  "matricula_id": 70,
+  "estado": "ausente"
+ },
+ {
+  "id": 1310,
+  "sesion_id": 144,
+  "matricula_id": 72,
+  "estado": "presente"
+ },
+ {
+  "id": 1311,
+  "sesion_id": 144,
+  "matricula_id": 103,
+  "estado": "presente"
+ },
+ {
+  "id": 1312,
+  "sesion_id": 144,
+  "matricula_id": 132,
+  "estado": "ausente"
+ },
+ {
+  "id": 1313,
+  "sesion_id": 144,
+  "matricula_id": 146,
+  "estado": "presente"
+ },
+ {
+  "id": 1314,
+  "sesion_id": 144,
+  "matricula_id": 174,
+  "estado": "presente"
+ },
+ {
+  "id": 1315,
+  "sesion_id": 144,
+  "matricula_id": 186,
+  "estado": "presente"
+ },
+ {
+  "id": 1316,
+  "sesion_id": 144,
+  "matricula_id": 196,
+  "estado": "presente"
+ },
+ {
+  "id": 1317,
+  "sesion_id": 144,
+  "matricula_id": 224,
+  "estado": "presente"
+ },
+ {
+  "id": 1318,
+  "sesion_id": 144,
+  "matricula_id": 228,
+  "estado": "presente"
+ },
+ {
+  "id": 1319,
+  "sesion_id": 144,
+  "matricula_id": 237,
+  "estado": "presente"
+ },
+ {
+  "id": 1320,
+  "sesion_id": 144,
+  "matricula_id": 244,
+  "estado": "presente"
+ },
+ {
+  "id": 1321,
+  "sesion_id": 145,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1322,
+  "sesion_id": 145,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1323,
+  "sesion_id": 145,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1324,
+  "sesion_id": 145,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1325,
+  "sesion_id": 145,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1326,
+  "sesion_id": 145,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1327,
+  "sesion_id": 145,
+  "matricula_id": 90,
+  "estado": "presente"
+ },
+ {
+  "id": 1328,
+  "sesion_id": 145,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1329,
+  "sesion_id": 145,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1330,
+  "sesion_id": 145,
+  "matricula_id": 127,
+  "estado": "excusa"
+ },
+ {
+  "id": 1331,
+  "sesion_id": 145,
+  "matricula_id": 162,
+  "estado": "ausente"
+ },
+ {
+  "id": 1332,
+  "sesion_id": 145,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1333,
+  "sesion_id": 146,
+  "matricula_id": 2,
+  "estado": "ausente"
+ },
+ {
+  "id": 1334,
+  "sesion_id": 146,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1335,
+  "sesion_id": 146,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1336,
+  "sesion_id": 146,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1337,
+  "sesion_id": 146,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1338,
+  "sesion_id": 146,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1339,
+  "sesion_id": 146,
+  "matricula_id": 90,
+  "estado": "excusa"
+ },
+ {
+  "id": 1340,
+  "sesion_id": 146,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1341,
+  "sesion_id": 146,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1342,
+  "sesion_id": 146,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1343,
+  "sesion_id": 146,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1344,
+  "sesion_id": 146,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1345,
+  "sesion_id": 147,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1346,
+  "sesion_id": 147,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1347,
+  "sesion_id": 147,
+  "matricula_id": 26,
+  "estado": "ausente"
+ },
+ {
+  "id": 1348,
+  "sesion_id": 147,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1349,
+  "sesion_id": 147,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1350,
+  "sesion_id": 147,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1351,
+  "sesion_id": 147,
+  "matricula_id": 90,
+  "estado": "excusa"
+ },
+ {
+  "id": 1352,
+  "sesion_id": 147,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1353,
+  "sesion_id": 147,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1354,
+  "sesion_id": 147,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1355,
+  "sesion_id": 147,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1356,
+  "sesion_id": 147,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1357,
+  "sesion_id": 148,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1358,
+  "sesion_id": 148,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1359,
+  "sesion_id": 148,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1360,
+  "sesion_id": 148,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1361,
+  "sesion_id": 148,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1362,
+  "sesion_id": 148,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1363,
+  "sesion_id": 148,
+  "matricula_id": 90,
+  "estado": "presente"
+ },
+ {
+  "id": 1364,
+  "sesion_id": 148,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1365,
+  "sesion_id": 148,
+  "matricula_id": 123,
+  "estado": "ausente"
+ },
+ {
+  "id": 1366,
+  "sesion_id": 148,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1367,
+  "sesion_id": 148,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1368,
+  "sesion_id": 148,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1369,
+  "sesion_id": 149,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1370,
+  "sesion_id": 149,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1371,
+  "sesion_id": 149,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1372,
+  "sesion_id": 149,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1373,
+  "sesion_id": 149,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1374,
+  "sesion_id": 149,
+  "matricula_id": 83,
+  "estado": "excusa"
+ },
+ {
+  "id": 1375,
+  "sesion_id": 149,
+  "matricula_id": 90,
+  "estado": "presente"
+ },
+ {
+  "id": 1376,
+  "sesion_id": 149,
+  "matricula_id": 111,
+  "estado": "ausente"
+ },
+ {
+  "id": 1377,
+  "sesion_id": 149,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1378,
+  "sesion_id": 149,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1379,
+  "sesion_id": 149,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1380,
+  "sesion_id": 149,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1381,
+  "sesion_id": 150,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1382,
+  "sesion_id": 150,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1383,
+  "sesion_id": 150,
+  "matricula_id": 26,
+  "estado": "ausente"
+ },
+ {
+  "id": 1384,
+  "sesion_id": 150,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1385,
+  "sesion_id": 150,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1386,
+  "sesion_id": 150,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1387,
+  "sesion_id": 150,
+  "matricula_id": 90,
+  "estado": "presente"
+ },
+ {
+  "id": 1388,
+  "sesion_id": 150,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1389,
+  "sesion_id": 150,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1390,
+  "sesion_id": 150,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1391,
+  "sesion_id": 150,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1392,
+  "sesion_id": 150,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1393,
+  "sesion_id": 151,
+  "matricula_id": 2,
+  "estado": "ausente"
+ },
+ {
+  "id": 1394,
+  "sesion_id": 151,
+  "matricula_id": 22,
+  "estado": "ausente"
+ },
+ {
+  "id": 1395,
+  "sesion_id": 151,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1396,
+  "sesion_id": 151,
+  "matricula_id": 33,
+  "estado": "ausente"
+ },
+ {
+  "id": 1397,
+  "sesion_id": 151,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1398,
+  "sesion_id": 151,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1399,
+  "sesion_id": 151,
+  "matricula_id": 90,
+  "estado": "ausente"
+ },
+ {
+  "id": 1400,
+  "sesion_id": 151,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1401,
+  "sesion_id": 151,
+  "matricula_id": 123,
+  "estado": "presente"
+ },
+ {
+  "id": 1402,
+  "sesion_id": 151,
+  "matricula_id": 127,
+  "estado": "presente"
+ },
+ {
+  "id": 1403,
+  "sesion_id": 151,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1404,
+  "sesion_id": 151,
+  "matricula_id": 175,
+  "estado": "presente"
+ },
+ {
+  "id": 1405,
+  "sesion_id": 152,
+  "matricula_id": 2,
+  "estado": "presente"
+ },
+ {
+  "id": 1406,
+  "sesion_id": 152,
+  "matricula_id": 22,
+  "estado": "presente"
+ },
+ {
+  "id": 1407,
+  "sesion_id": 152,
+  "matricula_id": 26,
+  "estado": "presente"
+ },
+ {
+  "id": 1408,
+  "sesion_id": 152,
+  "matricula_id": 33,
+  "estado": "presente"
+ },
+ {
+  "id": 1409,
+  "sesion_id": 152,
+  "matricula_id": 36,
+  "estado": "presente"
+ },
+ {
+  "id": 1410,
+  "sesion_id": 152,
+  "matricula_id": 83,
+  "estado": "presente"
+ },
+ {
+  "id": 1411,
+  "sesion_id": 152,
+  "matricula_id": 90,
+  "estado": "presente"
+ },
+ {
+  "id": 1412,
+  "sesion_id": 152,
+  "matricula_id": 111,
+  "estado": "presente"
+ },
+ {
+  "id": 1413,
+  "sesion_id": 152,
+  "matricula_id": 123,
+  "estado": "ausente"
+ },
+ {
+  "id": 1414,
+  "sesion_id": 152,
+  "matricula_id": 127,
+  "estado": "ausente"
+ },
+ {
+  "id": 1415,
+  "sesion_id": 152,
+  "matricula_id": 162,
+  "estado": "presente"
+ },
+ {
+  "id": 1416,
+  "sesion_id": 152,
+  "matricula_id": 175,
+  "estado": "ausente"
+ },
+ {
+  "id": 1417,
+  "sesion_id": 153,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1418,
+  "sesion_id": 153,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1419,
+  "sesion_id": 153,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1420,
+  "sesion_id": 153,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1421,
+  "sesion_id": 153,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1422,
+  "sesion_id": 153,
+  "matricula_id": 215,
+  "estado": "ausente"
+ },
+ {
+  "id": 1423,
+  "sesion_id": 153,
+  "matricula_id": 222,
+  "estado": "ausente"
+ },
+ {
+  "id": 1424,
+  "sesion_id": 153,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1425,
+  "sesion_id": 153,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1426,
+  "sesion_id": 154,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1427,
+  "sesion_id": 154,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1428,
+  "sesion_id": 154,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1429,
+  "sesion_id": 154,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1430,
+  "sesion_id": 154,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1431,
+  "sesion_id": 154,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1432,
+  "sesion_id": 154,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1433,
+  "sesion_id": 154,
+  "matricula_id": 261,
+  "estado": "ausente"
+ },
+ {
+  "id": 1434,
+  "sesion_id": 154,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1435,
+  "sesion_id": 155,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1436,
+  "sesion_id": 155,
+  "matricula_id": 143,
+  "estado": "excusa"
+ },
+ {
+  "id": 1437,
+  "sesion_id": 155,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1438,
+  "sesion_id": 155,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1439,
+  "sesion_id": 155,
+  "matricula_id": 194,
+  "estado": "excusa"
+ },
+ {
+  "id": 1440,
+  "sesion_id": 155,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1441,
+  "sesion_id": 155,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1442,
+  "sesion_id": 155,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1443,
+  "sesion_id": 155,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1444,
+  "sesion_id": 156,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1445,
+  "sesion_id": 156,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1446,
+  "sesion_id": 156,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1447,
+  "sesion_id": 156,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1448,
+  "sesion_id": 156,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1449,
+  "sesion_id": 156,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1450,
+  "sesion_id": 156,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1451,
+  "sesion_id": 156,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1452,
+  "sesion_id": 156,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1453,
+  "sesion_id": 157,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1454,
+  "sesion_id": 157,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1455,
+  "sesion_id": 157,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1456,
+  "sesion_id": 157,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1457,
+  "sesion_id": 157,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1458,
+  "sesion_id": 157,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1459,
+  "sesion_id": 157,
+  "matricula_id": 222,
+  "estado": "excusa"
+ },
+ {
+  "id": 1460,
+  "sesion_id": 157,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1461,
+  "sesion_id": 157,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1462,
+  "sesion_id": 158,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1463,
+  "sesion_id": 158,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1464,
+  "sesion_id": 158,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1465,
+  "sesion_id": 158,
+  "matricula_id": 157,
+  "estado": "ausente"
+ },
+ {
+  "id": 1466,
+  "sesion_id": 158,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1467,
+  "sesion_id": 158,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1468,
+  "sesion_id": 158,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1469,
+  "sesion_id": 158,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1470,
+  "sesion_id": 158,
+  "matricula_id": 264,
+  "estado": "excusa"
+ },
+ {
+  "id": 1471,
+  "sesion_id": 159,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1472,
+  "sesion_id": 159,
+  "matricula_id": 143,
+  "estado": "presente"
+ },
+ {
+  "id": 1473,
+  "sesion_id": 159,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1474,
+  "sesion_id": 159,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1475,
+  "sesion_id": 159,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1476,
+  "sesion_id": 159,
+  "matricula_id": 215,
+  "estado": "excusa"
+ },
+ {
+  "id": 1477,
+  "sesion_id": 159,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1478,
+  "sesion_id": 159,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1479,
+  "sesion_id": 159,
+  "matricula_id": 264,
+  "estado": "presente"
+ },
+ {
+  "id": 1480,
+  "sesion_id": 160,
+  "matricula_id": 110,
+  "estado": "presente"
+ },
+ {
+  "id": 1481,
+  "sesion_id": 160,
+  "matricula_id": 143,
+  "estado": "ausente"
+ },
+ {
+  "id": 1482,
+  "sesion_id": 160,
+  "matricula_id": 152,
+  "estado": "presente"
+ },
+ {
+  "id": 1483,
+  "sesion_id": 160,
+  "matricula_id": 157,
+  "estado": "presente"
+ },
+ {
+  "id": 1484,
+  "sesion_id": 160,
+  "matricula_id": 194,
+  "estado": "presente"
+ },
+ {
+  "id": 1485,
+  "sesion_id": 160,
+  "matricula_id": 215,
+  "estado": "presente"
+ },
+ {
+  "id": 1486,
+  "sesion_id": 160,
+  "matricula_id": 222,
+  "estado": "presente"
+ },
+ {
+  "id": 1487,
+  "sesion_id": 160,
+  "matricula_id": 261,
+  "estado": "presente"
+ },
+ {
+  "id": 1488,
+  "sesion_id": 160,
+  "matricula_id": 264,
+  "estado": "presente"
+ }
+]

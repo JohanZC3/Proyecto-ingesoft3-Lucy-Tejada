@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block titulo %}Error {{ estado_http }}{% endblock %}
+{% block contenido %}
+<h1 class="h2">Error {{ estado_http }}</h1>
+<p>{{ mensaje }}</p>
+<a class="btn btn-primary" href="/">Volver al inicio</a>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block titulo %}Reportes{% endblock %}
+{% block contenido %}
+<h1 class="h3">Reportes</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<form id="filtros" class="card card-body mb-3" aria-label="Reporte y filtros">
+  <div class="row g-2 align-items-end">
+    <div class="col-12 col-md-4">
+      <label for="f-tipo" class="form-label">Reporte</label>
+      <select id="f-tipo" class="form-select"></select>
+    </div>
+    <div class="col-6 col-md-2" data-filtro="periodo_id">
+      <label for="f-periodo_id" class="form-label">Período</label>
+      <select id="f-periodo_id" class="form-select"><option value="">Todos</option></select>
+    </div>
+    <div class="col-6 col-md-3" data-filtro="programa_id">
+      <label for="f-programa_id" class="form-label">Programa</label>
+      <select id="f-programa_id" class="form-select"><option value="">Todos</option></select>
+    </div>
+    <div class="col-6 col-md-3" data-filtro="grupo_id">
+      <label for="f-grupo_id" class="form-label">Grupo</label>
+      <select id="f-grupo_id" class="form-select"><option value="">Todos</option></select>
+    </div>
+    <div class="col-6 col-md-3" data-filtro="educador_id">
+      <label for="f-educador_id" class="form-label">Docente</label>
+      <select id="f-educador_id" class="form-select"><option value="">Todos</option></select>
+    </div>
+    <div class="col-6 col-md-3" data-filtro="estado">
+      <label for="f-estado" class="form-label" id="etiqueta-estado">Estado</label>
+      <select id="f-estado" class="form-select"><option value="">Todos</option></select>
+    </div>
+    <div class="col-12 col-md-auto">
+      <button type="submit" class="btn btn-primary">Consultar</button>
+    </div>
+  </div>
+</form>
+
+<section aria-labelledby="titulo-reporte">
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+    <div>
+      <h2 class="h5 mb-0" id="titulo-reporte"></h2>
+      <p class="small text-body-secondary mb-0" id="descripcion-reporte"></p>
+    </div>
+    <div class="btn-group" role="group" aria-label="Exportar reporte">
+      <a class="btn btn-outline-success btn-sm" id="exportar-xlsx" href="#">Excel (.xlsx)</a>
+      <a class="btn btn-outline-danger btn-sm" id="exportar-pdf" href="#">PDF</a>
+      <a class="btn btn-outline-secondary btn-sm" id="exportar-csv" href="#">CSV</a>
+    </div>
+  </div>
+  <p id="resumen" class="mt-2 mb-2"></p>
+  <div class="table-responsive">
+    <table class="table table-sm table-striped align-middle">
+      <caption class="visually-hidden" id="caption-reporte"></caption>
+      <thead id="encabezado"></thead>
+      <tbody id="cuerpo"></tbody>
+    </table>
+  </div>
+  <div id="paginador"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/admin/reportes.js') }}"></script>
+{% endblock %}

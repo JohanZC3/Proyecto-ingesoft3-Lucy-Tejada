@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block titulo %}Inscripción{% endblock %}
+{% block contenido %}
+<h1 class="h3">Inscripción a programas formativos</h1>
+<div id="mensaje" aria-live="polite"></div>
+
+<section aria-labelledby="titulo-mias" class="mb-4">
+  <h2 id="titulo-mias" class="h5">Mis matrículas</h2>
+  <div id="mis-matriculas"><p class="text-body-secondary">Cargando…</p></div>
+</section>
+
+<section aria-labelledby="titulo-oferta">
+  <h2 id="titulo-oferta" class="h5">Grupos con inscripciones abiertas</h2>
+  <form id="filtros" class="row g-2 align-items-end mb-3" role="search">
+    <div class="col-12 col-sm-6 col-md-4">
+      <label for="filtro-programa" class="form-label">Programa</label>
+      <select id="filtro-programa" class="form-select"><option value="">Todos</option></select>
+    </div>
+  </form>
+  <div id="oferta" class="row g-3"></div>
+  <div id="paginador" class="mt-3"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='js/estudiante/inscripcion.js') }}"></script>
+{% endblock %}

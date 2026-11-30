@@ -1,0 +1,95 @@
+/* Estilos propios. Bootstrap 5 hace el trabajo pesado (responsivo, CAR-12). */
+
+:root {
+  --lucy-primario: #6a1b4d; /* contraste con blanco > 4.5:1 (WCAG AA) */
+}
+
+.bg-lucy {
+  background-color: var(--lucy-primario);
+}
+
+/* Enlace "saltar al contenido": visible solo al recibir foco con el teclado. */
+.saltar-contenido {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #000;
+}
+.saltar-contenido:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* Foco siempre visible para navegación por teclado. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Barra de asistencia: elemento nativo <progress> (accesible y sin estilos en línea). */
+progress {
+  height: 1rem;
+  accent-color: #0d6efd;
+}
+
+/* Tablas: botones de acción en una línea cuando hay espacio. */
+.acciones {
+  white-space: nowrap;
+}
+@media (max-width: 575.98px) {
+  .acciones {
+    white-space: normal;
+  }
+  .acciones .btn {
+    margin-bottom: 0.25rem;
+  }
+}
+
+/* Dashboard: indicadores (número protagonista, etiqueta y nota en tinta de texto). */
+.indicador-titulo {
+  font-size: 0.875rem;
+  color: #595959;
+  margin-bottom: 0.25rem;
+}
+.indicador-valor {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 0.25rem;
+  font-variant-numeric: tabular-nums;
+}
+.indicador-nota {
+  font-size: 0.8125rem;
+  color: #595959;
+  margin-bottom: 0;
+}
+.contenedor-grafica {
+  position: relative;
+  width: 100%;
+}
+
+/* Auditoría: diferencias antes/después legibles. */
+.diff-antes {
+  color: #a4161a;
+  text-decoration: line-through;
+}
+.diff-despues {
+  color: #0a6b1f;
+}
+
+/* CAR-12: los textos .visually-hidden (position:absolute) dentro de tablas con scroll
+   deben quedar contenidos en la tabla; si no, ensanchan la página en móviles. */
+.table-responsive {
+  position: relative;
+}

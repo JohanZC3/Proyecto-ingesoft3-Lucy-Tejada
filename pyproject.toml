@@ -1,0 +1,28 @@
+# Solo configuracion de herramientas (las dependencias estan en requirements*.txt).
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv", "app/static/vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "S", "SIM"]
+ignore = [
+    "S101",  # assert es normal en pruebas
+    "B008",  # Depends() en argumentos es el patron de FastAPI
+    "N818",  # el plan fija nombres como ErrorNegocio, ErrorNoAutorizado
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not e2e'"
+markers = [
+    "e2e: pruebas end-to-end con navegador (pytest-playwright); ejecutar con -m e2e",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:slowapi.*",
+    "ignore:Session-scoped fixtures defined as instance methods:pytest.PytestRemovedIn10Warning",
+]

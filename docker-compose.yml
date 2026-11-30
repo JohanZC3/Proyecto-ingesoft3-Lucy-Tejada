@@ -1,0 +1,20 @@
+# Instalacion con un solo comando:  docker compose up --build
+services:
+  app:
+    build: .
+    image: lucy-tejada:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # La BD SQLite vive en el volumen, no dentro de la imagen.
+      DATABASE_URL: sqlite:////var/lib/lucy_tejada/lucy_tejada.db
+      WORKERS: ${WORKERS:-2}
+    volumes:
+      - datos_bd:/var/lib/lucy_tejada
+    restart: unless-stopped
+
+volumes:
+  datos_bd:
