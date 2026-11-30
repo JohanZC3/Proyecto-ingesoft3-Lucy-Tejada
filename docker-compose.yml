@@ -1,4 +1,5 @@
-# Instalacion con un solo comando:  docker compose up --build
+# Instalación con un solo comando (red local, HTTP):  docker compose up --build
+# Con dominio y HTTPS automático, use:  docker compose -f docker-compose.produccion.yml up -d --build
 services:
   app:
     build: .

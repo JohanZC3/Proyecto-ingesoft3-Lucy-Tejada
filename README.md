@@ -7,10 +7,19 @@ Sistema web del Centro Cultural Lucy Tejada (Pereira) con el módulo de la
 - **Base de datos:** SQLite (modo WAL) con SQLModel; compatible con PostgreSQL cambiando `DATABASE_URL`.
 - Plan de trabajo: [plan_implementacion_lucy_tejada.md](plan_implementacion_lucy_tejada.md) · Visión: [vision_alcance_lucy_tejada_biblioteca.md](vision_alcance_lucy_tejada_biblioteca.md)
 
-**Estado actual:** Release 3.0 — las 19 características del documento de visión implementadas:
-núcleo académico (CAR-01 a 06, 09), reportes, dashboards, auditoría, carga y responsividad
-(CAR-07, 08, 10, 11, 12) y el módulo de Biblioteca (CAR-13 a 19). Pendiente: fase final de
-aceptación, manuales y despliegue.
+**Estado actual:** versión 3.0.0. Las 19 características del documento de visión implementadas
+(núcleo académico, reportes y dashboards, auditoría, desempeño, responsividad y módulo de Biblioteca),
+con 144 pruebas automatizadas. Documentación de entrega en [docs/](docs/):
+
+| Documento | Para |
+|-----------|------|
+| [Manual de usuario](docs/manual_usuario.md) | Estudiantes, educadores, administración y biblioteca (con capturas) |
+| [Manual de administración](docs/manual_administracion.md) | Instalación, HTTPS, respaldos, auditoría, protección de datos y salida a producción |
+| [Manual técnico](docs/manual_tecnico.md) | Arquitectura (C4), stack, modelo de datos, API y despliegue |
+| [Protocolo de pruebas de aceptación](docs/protocolo_pruebas_aceptacion.md) | 53 casos (19 de la Biblioteca) y firmas |
+| [Matriz de trazabilidad](docs/matriz_trazabilidad.md) | CAR → endpoints → pantallas → pruebas |
+| [Informe de carga](docs/informe_carga.md) · [Revisión de datos y accesibilidad](docs/revision_proteccion_datos_accesibilidad.md) | CAR-11 · ON-5 |
+| [Integración con la Alcaldía](docs/integracion_alcaldia.md) · [OpenAPI](docs/openapi.json) | Adaptador CSV · Especificación de la API |
 
 ---
 
@@ -69,11 +78,13 @@ En Swagger (`/docs`) haga login con `POST /auth/login`, copie `token_acceso` y p
 ## Instalación con Docker (instalación en el Centro)
 
 ```bash
-docker compose up --build
+docker compose up --build                                        # red local, HTTP
+docker compose -f docker-compose.produccion.yml up -d --build     # con dominio y HTTPS (Caddy)
 ```
+Detalles en el [manual de administración](docs/manual_administracion.md). Demo pública: `render.yaml` (Render + Neon).
 
 La base de datos vive en el volumen `datos_bd` (sobrevive a reinicios y actualizaciones de la imagen).
-En el primer arranque se crea la BD y se carga la semilla automáticamente.
+En el primer arranque se crea la BD y se carga la semilla; los arranques siguientes no borran datos.
 Número de procesos: variable `WORKERS` (por defecto 2).
 
 ## Pruebas y calidad
@@ -93,7 +104,7 @@ GitHub Actions ejecuta `ruff check`, `ruff format --check` y `pytest` en cada pu
 
 | Script | Uso |
 |--------|-----|
-| `python scripts/reiniciar_bd.py` | Borra y recrea las tablas y carga `datos/semilla/*.json`. Opciones: `--sin-semilla`, `--si-no-existe`. |
+| `python scripts/reiniciar_bd.py` | Borra y recrea las tablas y carga `datos/semilla/*.json`. Opciones: `--sin-semilla`; `--si-vacia` (no borra: siembra solo si la BD está vacía; lo usan Docker y la demo). |
 | `python scripts/generar_semilla.py` | Regenera los JSON de semilla (determinista). |
 | `python scripts/cargar_semilla.py` | Solo carga la semilla. |
 | `python scripts/respaldo_bd.py` | Copia consistente de la BD SQLite en `datos/respaldos/`. |

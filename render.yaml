@@ -1,0 +1,29 @@
+# Demo pública / staging (sección 3.5): Render (web service gratuito) + Neon (PostgreSQL gratuito).
+# En Render: New > Blueprint > este repositorio. Luego, en el panel del servicio, defina
+# DATABASE_URL (cadena de Neon, formato postgresql+psycopg://...?sslmode=require) y
+# CORS_ORIGENES (["https://<servicio>.onrender.com"]). Verifique las condiciones vigentes del
+# plan gratuito de cada proveedor antes de desplegar.
+services:
+  - type: web
+    name: lucy-tejada-staging
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-postgres.txt
+    # --si-vacia: nunca borra; siembra la demo solo la primera vez (BD vacía).
+    startCommand: python scripts/reiniciar_bd.py --si-vacia && uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /api/v1/salud
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: ENTORNO
+        value: staging
+      - key: COOKIE_SEGURA
+        value: "true"
+      - key: SECRETO_JWT
+        generateValue: true
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGENES
+        sync: false

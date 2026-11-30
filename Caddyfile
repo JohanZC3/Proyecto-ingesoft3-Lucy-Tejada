@@ -1,0 +1,6 @@
+# Proxy inverso con HTTPS automático (certificado de Let's Encrypt) — sección 3.5.
+# El dominio sale de la variable DOMINIO (archivo .env).
+{$DOMINIO} {
+	encode gzip
+	reverse_proxy app:8000
+}

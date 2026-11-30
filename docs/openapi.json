@@ -3,7 +3,7 @@
   "info": {
     "title": "Plataforma de Gestión — Centro Cultural Lucy Tejada",
     "description": "API REST del Centro Cultural Lucy Tejada y del módulo de la Biblioteca Pública Ramón Correa Mejía. Errores con formato `{ error: { codigo, mensaje, detalles? } }`.",
-    "version": "0.1.0"
+    "version": "3.0.0"
   },
   "paths": {
     "/api/v1/salud": {
@@ -11799,7 +11799,7 @@
             "type": "string",
             "title": "Version",
             "examples": [
-              "0.1.0"
+              "3.0.0"
             ]
           },
           "entorno": {

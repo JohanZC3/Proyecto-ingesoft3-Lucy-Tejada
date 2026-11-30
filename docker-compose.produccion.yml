@@ -1,0 +1,44 @@
+# Producción en el Centro con dominio propio y HTTPS automático (Caddy + Let's Encrypt).
+#
+#   1. Apunte el dominio (registro DNS tipo A) a la IP pública del servidor; abra los puertos 80 y 443.
+#   2. Cree el archivo .env a partir de .env.example con ENTORNO=produccion, COOKIE_SEGURA=true,
+#      un SECRETO_JWT aleatorio, DOMINIO=su.dominio.co y CORS_ORIGENES=["https://su.dominio.co"].
+#   3. docker compose -f docker-compose.produccion.yml up -d --build
+#
+# Ver docs/manual_administracion.md.
+services:
+  app:
+    build: .
+    image: lucy-tejada:latest
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////var/lib/lucy_tejada/lucy_tejada.db
+      WORKERS: ${WORKERS:-4}
+      # La app NO se publica: solo Caddy (en esta red interna) le habla, así que se confía en
+      # sus encabezados X-Forwarded-* (esquema https e IP real del cliente).
+      FORWARDED_ALLOW_IPS: "*"
+    expose:
+      - "8000"
+    volumes:
+      - datos_bd:/var/lib/lucy_tejada
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMINIO: ${DOMINIO:?Defina DOMINIO en el archivo .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_datos:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  datos_bd:
+  caddy_datos:
+  caddy_config:

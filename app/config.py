@@ -10,7 +10,7 @@ from typing import Literal
 from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-VERSION = "0.1.0"
+VERSION = "3.0.0"
 
 
 class Configuracion(BaseSettings):
