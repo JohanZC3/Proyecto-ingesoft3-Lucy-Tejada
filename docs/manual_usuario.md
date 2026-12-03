@@ -104,7 +104,7 @@ Solo puede registrar asistencia y evaluaciones de **sus propios grupos**.
 El menú se organiza en **Académico**, **Informes**, **Sistema** y **Biblioteca**. Al ingresar se abre el **Dashboard**.
 
 ### Dashboard
-Muestra los indicadores principales (matrículas, asistencia, ocupación de cupos y deserción) y gráficas por programa, por zona geográfica, por nivel de evaluación y por período. Use los filtros de **Período** y **Programa**. Cada gráfica tiene **Ver tabla de datos** con los valores exactos. Los indicadores se actualizan cada minuto.
+Muestra los indicadores principales (matrículas, asistencia, ocupación de cupos y deserción) y gráficas por programa, por zona geográfica, por nivel de evaluación y por período. Use los filtros de **Período** y **Programa**. Cada gráfica tiene **Ver tabla de datos** con los valores exactos. Los indicadores se actualizan automáticamente cada 5 segundos mientras la página está visible y al volver a ella.
 
 ![Dashboard](capturas/30_admin_dashboard.png)
 

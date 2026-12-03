@@ -71,3 +71,100 @@ def test_prestamo_y_devolucion(page: Page, servidor: str) -> None:
         e["codigo_inventario"] == codigo and e["disponible"]
         for e in disponible["ejemplares_detalle"]
     )
+
+
+def test_indicadores_biblioteca_consultan_periodicamente(page: Page, servidor: str) -> None:
+    page.add_init_script(
+        """(() => {
+          window.estadosCargaDashboard = [];
+          new MutationObserver(() => {
+            const carga = document.querySelector("#carga-inicial");
+            if (carga && !window.estadosCargaDashboard.includes(carga.hidden)) {
+              window.estadosCargaDashboard.push(carga.hidden);
+            }
+          }).observe(document, {
+            subtree: true, childList: true, attributes: true, attributeFilter: ["hidden"]
+          });
+        })()"""
+    )
+    solicitudes: list[str] = []
+    page.on(
+        "request",
+        lambda r: (
+            solicitudes.append(r.url)
+            if r.method == "GET" and "/api/v1/biblioteca/dashboard" in r.url
+            else None
+        ),
+    )
+    page.goto(f"{servidor}/login")
+    page.get_by_label("Correo electrónico").fill("bibliotecario@lucytejada.test")
+    page.get_by_label("Clave", exact=True).fill("Biblioteca2026")
+    page.get_by_role("button", name="Ingresar").click()
+    expect(page).to_have_url(f"{servidor}/biblioteca/prestamos")
+    page.goto(f"{servidor}/biblioteca/informes")
+    expect(page.locator("#kpi-activos")).not_to_have_text("—")
+    expect(page.locator("#carga-inicial")).to_be_hidden()
+    assert page.evaluate("() => window.estadosCargaDashboard") == [False, True]
+    expect(page.locator("#estado-dashboard")).to_have_count(0)
+    expect(page.locator("body")).not_to_contain_text("Indicadores actualizados cada 5 segundos")
+
+    iniciales = len(solicitudes)
+    page.evaluate(
+        """() => {
+          window.mutacionesDashboard = [];
+          window.actualizacionesGraficas = {};
+          for (const canvas of document.querySelectorAll("canvas")) {
+            const grafica = Chart.getChart(canvas);
+            if (!grafica) continue;
+            const actualizar = grafica.update.bind(grafica);
+            grafica.update = (...argumentos) => {
+              window.actualizacionesGraficas[canvas.id] =
+                (window.actualizacionesGraficas[canvas.id] || 0) + 1;
+              return actualizar(...argumentos);
+            };
+          }
+          const observador = new MutationObserver((mutaciones) =>
+            window.mutacionesDashboard.push(...mutaciones)
+          );
+          for (const selector of ["#kpi-activos", "#kpi-vencidos", "#kpi-disponibles",
+                                  "#kpi-ejemplares", "#kpi-lectores", "#kpi-atenciones",
+                                  "#c-mes", "#c-categoria", "#c-actividades", "#c-atenciones",
+                                  "#tabla-mes", "#tabla-categoria", "#tabla-actividades",
+                                  "#tabla-atenciones"]) {
+            observador.observe(document.querySelector(selector), {
+              subtree: true, childList: true, characterData: true, attributes: true
+            });
+          }
+        }"""
+    )
+    page.wait_for_timeout(5500)
+    assert len(solicitudes) == iniciales + 1
+    assert page.evaluate("() => window.mutacionesDashboard.length") == 0
+    assert page.evaluate("() => Object.keys(window.actualizacionesGraficas).length") == 0
+
+
+def test_mutacion_de_otra_pestana_actualiza_indicadores(page: Page, servidor: str) -> None:
+    page.goto(f"{servidor}/login")
+    page.get_by_label("Correo electrónico").fill("bibliotecario@lucytejada.test")
+    page.get_by_label("Clave", exact=True).fill("Biblioteca2026")
+    page.get_by_role("button", name="Ingresar").click()
+    expect(page).to_have_url(f"{servidor}/biblioteca/prestamos")
+    page.goto(f"{servidor}/biblioteca/informes")
+
+    indicador = page.locator("#kpi-atenciones")
+    expect(indicador).to_have_text(re.compile(r"^\d"))
+    total_inicial = int(indicador.inner_text().replace(".", "").replace(",", ""))
+    otra_pestana = page.context.new_page()
+    otra_pestana.goto(f"{servidor}/biblioteca/lectores")
+    lectores = otra_pestana.request.get(f"{servidor}/api/v1/biblioteca/usuarios?limite=1").json()[
+        "datos"
+    ]
+    otra_pestana.evaluate(
+        """async (lectorId) => {
+          const api = await import("/static/js/api_biblioteca.js");
+          return api.registrarAtencion(lectorId, { tipo_atencion: "orientacion" });
+        }""",
+        lectores[0]["id"],
+    )
+    expect(indicador).to_have_text(str(total_inicial + 1), timeout=3000)
+    otra_pestana.close()

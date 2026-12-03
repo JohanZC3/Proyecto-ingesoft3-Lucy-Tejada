@@ -8,6 +8,11 @@
   </div>
 </header>
 <div id="mensaje" aria-live="polite"></div>
+<div id="mensaje-dashboard" aria-live="polite"></div>
+<div id="carga-inicial" class="my-3" role="status">
+  <span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
+  <span class="visually-hidden">Cargando indicadores del dashboard.</span>
+</div>
 
 <!-- Filtros: una sola fila sobre las gráficas -->
 <form id="filtros" class="row g-2 align-items-end mb-3" aria-label="Filtros del dashboard">
@@ -18,9 +23,6 @@
   <div class="col-12 col-sm-6 col-md-4">
     <label for="f-programa" class="form-label">Programa</label>
     <select id="f-programa" class="form-select"><option value="">Todos los programas</option></select>
-  </div>
-  <div class="col-12 col-md-5 small text-body-secondary">
-    Los indicadores se actualizan cada minuto.
   </div>
 </form>
 

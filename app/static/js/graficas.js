@@ -16,17 +16,33 @@ const graficas = new Map();
 const formato = (valor, porcentaje) =>
   porcentaje ? `${valor.toLocaleString("es-CO", { maximumFractionDigits: 1 })} %` : valor.toLocaleString("es-CO");
 
+function pintarTabla(id, etiquetas, series, descripcion, porcentaje) {
+  document.getElementById(`tabla-${id}`).innerHTML = html`<table class="table table-sm mb-0">
+    <caption class="visually-hidden">${descripcion}</caption>
+    <thead><tr><th scope="col">Categoría</th>${crudo(series.map((s) => html`<th scope="col" class="text-end">${s.nombre}</th>`).join(""))}</tr></thead>
+    <tbody>${crudo(
+      etiquetas
+        .map(
+          (e, i) => html`<tr><th scope="row" class="fw-normal">${e}</th>${crudo(
+            series.map((s) => html`<td class="text-end">${formato(s.datos[i], porcentaje)}</td>`).join("")
+          )}</tr>`
+        )
+        .join("")
+    )}</tbody></table>`;
+}
+
 /**
  * Pinta (o repinta) una gráfica de barras.
  * @param {string} id  sufijo de los elementos g-{id}, c-{id}, tabla-{id}
  * @param {{etiquetas: string[], series: {nombre: string, datos: number[]}[], horizontal?: boolean,
  *          porcentaje?: boolean, apilada?: boolean, maximo?: number, descripcion: string}} opciones
  */
-export function pintarBarras(id, opciones) {
+function crearBarras(id, opciones, duracionAnimacion) {
   const { etiquetas, series, horizontal = true, porcentaje = false, apilada = false, maximo, descripcion } = opciones;
   const lienzo = document.getElementById(`g-${id}`);
   const contenedor = document.getElementById(`c-${id}`);
   graficas.get(id)?.destroy();
+  graficas.delete(id);
 
   // Altura según el número de categorías (barras horizontales legibles en móvil).
   contenedor.style.height = horizontal ? `${Math.max(140, etiquetas.length * 30 + 50)}px` : "240px";
@@ -60,6 +76,7 @@ export function pintarBarras(id, opciones) {
     contenedor.style.height = "auto";
     lienzo.hidden = true;
     document.getElementById(`tabla-${id}`).innerHTML = `<p class="small mb-0">Sin datos para estos filtros.</p>`;
+    contenedor.querySelector(".sin-datos")?.remove();
     contenedor.insertAdjacentHTML("beforeend", `<p class="text-body-secondary small sin-datos">Sin datos para estos filtros.</p>`);
     return;
   }
@@ -88,7 +105,7 @@ export function pintarBarras(id, opciones) {
     options: {
       indexAxis: horizontal ? "y" : "x",
       maintainAspectRatio: false,
-      animation: { duration: 250 },
+      animation: { duration: duracionAnimacion },
       interaction: { mode: "index", intersect: false, axis: horizontal ? "y" : "x" },
       scales: horizontal ? { x: ejeValor, y: ejeCategoria } : { x: ejeCategoria, y: ejeValor },
       plugins: {
@@ -102,7 +119,8 @@ export function pintarBarras(id, opciones) {
           backgroundColor: "#191919",
           padding: 8,
           callbacks: {
-            title: (items) => etiquetas[items[0].dataIndex],
+            title: (items) =>
+              graficas.get(id)?.data.labels[items[0].dataIndex] ?? etiquetas[items[0].dataIndex],
             label: (c) => ` ${c.dataset.label}: ${formato(c.parsed[horizontal ? "x" : "y"], porcentaje)}`,
           },
         },
@@ -111,17 +129,36 @@ export function pintarBarras(id, opciones) {
   });
   graficas.set(id, grafica);
 
-  // Tabla equivalente (alternativa accesible y "alivio" de contraste del naranja).
-  document.getElementById(`tabla-${id}`).innerHTML = html`<table class="table table-sm mb-0">
-    <caption class="visually-hidden">${descripcion}</caption>
-    <thead><tr><th scope="col">Categoría</th>${crudo(series.map((s) => html`<th scope="col" class="text-end">${s.nombre}</th>`).join(""))}</tr></thead>
-    <tbody>${crudo(
-      etiquetas
-        .map(
-          (e, i) => html`<tr><th scope="row" class="fw-normal">${e}</th>${crudo(
-            series.map((s) => html`<td class="text-end">${formato(s.datos[i], porcentaje)}</td>`).join("")
-          )}</tr>`
-        )
-        .join("")
-    )}</tbody></table>`;
+  pintarTabla(id, etiquetas, series, descripcion, porcentaje);
+}
+
+export function pintarBarras(id, opciones) {
+  crearBarras(id, opciones, 250);
+}
+
+export function actualizarBarras(id, opciones) {
+  const { etiquetas, series, horizontal = true, porcentaje = false, descripcion } = opciones;
+  const grafica = graficas.get(id);
+  if (!etiquetas.length) {
+    crearBarras(id, opciones, 0);
+    return;
+  }
+  if (!grafica || grafica.data.datasets.length !== series.length) {
+    crearBarras(id, opciones, 180);
+    return;
+  }
+
+  grafica.data.labels = etiquetas;
+  grafica.data.datasets = series.map((serie, indice) => ({
+    ...grafica.data.datasets[indice],
+    label: serie.nombre,
+    data: serie.datos,
+  }));
+  grafica.options.animation.duration = 180;
+  const lienzo = document.getElementById(`g-${id}`);
+  const contenedor = document.getElementById(`c-${id}`);
+  contenedor.style.height = horizontal ? `${Math.max(140, etiquetas.length * 30 + 50)}px` : "240px";
+  lienzo.setAttribute("aria-label", descripcion);
+  grafica.update();
+  pintarTabla(id, etiquetas, series, descripcion, porcentaje);
 }

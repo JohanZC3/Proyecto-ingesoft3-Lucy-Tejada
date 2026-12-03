@@ -34,7 +34,6 @@ from app.modulos.biblioteca.inventario.modelos import (
 )
 from app.modulos.biblioteca.prestamos.modelos import EstadoPrestamo, Prestamo
 from app.modulos.biblioteca.usuarios_biblioteca.modelos import AtencionSala, LectorBiblioteca
-from app.modulos.reportes.dashboards import en_cache
 
 ETIQUETAS_TIPO_ACTIVIDAD = {
     "taller": "Taller",
@@ -316,7 +315,7 @@ def secciones_informe(sesion: Session, desde: date, hasta: date) -> list[dict[st
 
 
 def dashboard(sesion: Session) -> dict[str, Any]:
-    return en_cache(("biblioteca",), lambda: _calcular_dashboard(sesion))
+    return _calcular_dashboard(sesion)
 
 
 def _calcular_dashboard(sesion: Session) -> dict[str, Any]:

@@ -86,7 +86,7 @@ class Estudiante(HttpUser):
 
 
 class Administrador(HttpUser):
-    """Mira el dashboard y reportes (consultas agregadas, con caché de 60 s)."""
+    """Mira el dashboard y reportes (agregaciones consultadas directamente en SQL)."""
 
     weight = 1
     wait_time = between(2, 6)

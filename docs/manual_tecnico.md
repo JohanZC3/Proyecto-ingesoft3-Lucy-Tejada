@@ -201,7 +201,7 @@ En cada arranque, `scripts/reiniciar_bd.py --si-vacia` crea las tablas que falte
 - **Sin migraciones automáticas (sección 3.4).** Un cambio de esquema en producción requiere un script SQL manual y un respaldo previo. `create_all` solo crea tablas nuevas; no modifica las existentes.
 - **SQLite serializa las escrituras.** Con la carga medida no fue cuello de botella. Si el uso crece mucho, se migra a PostgreSQL cambiando `DATABASE_URL` (y llevando los datos con un script de exportación).
 - **Verificaciones pendientes en un entorno real:** Docker, PostgreSQL y los navegadores Firefox, Edge y Safari no se pudieron probar en el equipo de desarrollo (ver el [protocolo de aceptación](protocolo_pruebas_aceptacion.md)).
-- **La caché de dashboards es por proceso:** con varios workers, cada uno calcula sus indicadores como máximo una vez por minuto.
+- **Dashboards sin caché de servidor:** cada consulta lee los datos confirmados en la base de datos, por lo que varios workers no mantienen copias divergentes. El navegador actualiza los indicadores cada 5 segundos mientras la pestaña está visible; al volver a ella consulta de inmediato. Las mutaciones relacionadas en otras pestañas del mismo navegador también disparan una actualización inmediata.
 - **El límite de peticiones es por IP:** si todo el Centro sale a Internet por una sola IP (NAT), ajuste `LIMITE_PETICIONES_DEFECTO`.
 
 ## 11. Cómo agregar un módulo nuevo

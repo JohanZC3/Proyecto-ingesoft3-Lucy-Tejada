@@ -83,10 +83,6 @@ def exportar(
 NivelGeografico = Literal["municipio", "comuna", "barrio"]
 
 
-def _clave(nombre: str, *partes: Any) -> tuple:
-    return (nombre, *partes)
-
-
 @router.get("/dashboards/matricula", summary="Matrícula por programa y período [CAR-08]")
 def dashboard_matricula(
     sesion: SesionBD,
@@ -94,10 +90,7 @@ def dashboard_matricula(
     periodo_id: int | None = None,
     programa_id: int | None = None,
 ) -> dict[str, Any]:
-    return dashboards.en_cache(
-        _clave("matricula", periodo_id, programa_id),
-        lambda: dashboards.matricula(sesion, periodo_id, programa_id),
-    )
+    return dashboards.matricula(sesion, periodo_id, programa_id)
 
 
 @router.get("/dashboards/geografico", summary="Distribución geográfica [CAR-08]")
@@ -109,10 +102,7 @@ def dashboard_geografico(
     nivel: NivelGeografico = "comuna",
 ) -> dict[str, Any]:
     """Por municipio, comuna o barrio, en barras (supuesto S-4: sin mapa)."""
-    return dashboards.en_cache(
-        _clave("geografico", periodo_id, programa_id, nivel),
-        lambda: dashboards.geografico(sesion, periodo_id, programa_id, nivel),
-    )
+    return dashboards.geografico(sesion, periodo_id, programa_id, nivel)
 
 
 @router.get("/dashboards/asistencia", summary="Asistencia promedio por programa [CAR-08]")
@@ -122,10 +112,7 @@ def dashboard_asistencia(
     periodo_id: int | None = None,
     programa_id: int | None = None,
 ) -> dict[str, Any]:
-    return dashboards.en_cache(
-        _clave("asistencia", periodo_id, programa_id),
-        lambda: dashboards.asistencia(sesion, periodo_id, programa_id),
-    )
+    return dashboards.asistencia(sesion, periodo_id, programa_id)
 
 
 @router.get("/dashboards/evaluaciones", summary="Distribución de niveles de evaluación [CAR-08]")
@@ -135,10 +122,7 @@ def dashboard_evaluaciones(
     periodo_id: int | None = None,
     programa_id: int | None = None,
 ) -> dict[str, Any]:
-    return dashboards.en_cache(
-        _clave("evaluaciones", periodo_id, programa_id),
-        lambda: dashboards.evaluaciones(sesion, periodo_id, programa_id),
-    )
+    return dashboards.evaluaciones(sesion, periodo_id, programa_id)
 
 
 @router.get("/dashboards/programas", summary="Ocupación de cupos por programa [CAR-08]")
@@ -148,10 +132,7 @@ def dashboard_programas(
     periodo_id: int | None = None,
     programa_id: int | None = None,
 ) -> dict[str, Any]:
-    return dashboards.en_cache(
-        _clave("programas", periodo_id, programa_id),
-        lambda: dashboards.programas(sesion, periodo_id, programa_id),
-    )
+    return dashboards.programas(sesion, periodo_id, programa_id)
 
 
 @router.get("/dashboards/desercion", summary="Tasa de deserción (RN-08) [CAR-08]")
@@ -161,7 +142,4 @@ def dashboard_desercion(
     periodo_id: int | None = None,
     programa_id: int | None = None,
 ) -> dict[str, Any]:
-    return dashboards.en_cache(
-        _clave("desercion", periodo_id, programa_id),
-        lambda: dashboards.desercion(sesion, periodo_id, programa_id),
-    )
+    return dashboards.desercion(sesion, periodo_id, programa_id)

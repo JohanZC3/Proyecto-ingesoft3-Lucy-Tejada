@@ -9,7 +9,6 @@ from fastapi.testclient import TestClient
 from openpyxl import load_workbook
 from sqlmodel import Session
 
-from app.modulos.reportes.dashboards import limpiar_cache
 from app.modulos.usuarios.modelos import Rol
 from tests.fabricas import (
     crear_educador,
@@ -276,14 +275,13 @@ def test_encuesta_publica_anonima_y_resultados(
 
 
 def test_informe_de_gestion_y_dashboard(cliente: TestClient, sesion: Session, bib: dict) -> None:
-    limpiar_cache()
     lector = crear_lector(sesion)
     _, (ejemplar,) = crear_material(sesion, titulo="El olvido que seremos")
-    cliente.post(
+    prestamo = cliente.post(
         f"{API}/prestamos",
         json={"bib_usuario_id": lector.id, "ejemplar_id": ejemplar.id},
         headers=bib,
-    )
+    ).json()
     hoy = date.today().isoformat()
 
     informe = cliente.get(
@@ -307,6 +305,11 @@ def test_informe_de_gestion_y_dashboard(cliente: TestClient, sesion: Session, bi
 
     tablero = cliente.get(f"{API}/dashboard", headers=bib).json()
     assert tablero["prestamos_activos"] == 1 and tablero["ejemplares_disponibles"] == 0
+    devolucion = cliente.patch(f"{API}/prestamos/{prestamo['id']}/devolucion", headers=bib)
+    assert devolucion.status_code == 200
+    tablero_actualizado = cliente.get(f"{API}/dashboard", headers=bib).json()
+    assert tablero_actualizado["prestamos_activos"] == 0
+    assert tablero_actualizado["ejemplares_disponibles"] == 1
     assert (
         cliente.get(
             f"{API}/informes/gestion", params={"desde": hoy, "hasta": "2000-01-01"}, headers=bib

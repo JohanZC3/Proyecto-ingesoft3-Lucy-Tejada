@@ -13,7 +13,6 @@ from app.base_datos import ahora
 from app.modulos.asistencia.modelos import Asistencia, EstadoAsistencia, SesionClase
 from app.modulos.evaluaciones.modelos import Evaluacion, NivelDesempeno
 from app.modulos.matriculas.modelos import EstadoMatricula, Matricula
-from app.modulos.reportes.dashboards import limpiar_cache
 from app.modulos.usuarios.modelos import Rol
 from tests.fabricas import (
     crear_educador,
@@ -32,7 +31,6 @@ API = "/api/v1"
 def datos(sesion: Session) -> dict:
     """Grupo A (cupo 4): 3 matrículas, 1 retirada. Grupo B (cupo 2): 1 matrícula.
     Asistencia en A: 2 sesiones x 2 activos = 3 presentes y 1 ausente (75 %)."""
-    limpiar_cache()
     periodo = crear_periodo(sesion)
     educador = crear_educador(sesion)
     a = crear_grupo(sesion, periodo=periodo, educador=educador, cupo=4)
@@ -187,16 +185,24 @@ def test_dashboards(cliente: TestClient, admin: dict, datos: dict) -> None:
     assert get("desercion")["global"] == 25.0
 
 
-def test_dashboard_usa_cache(
+def test_dashboard_refleja_cambios_confirmados_sin_cache(
     cliente: TestClient, admin: dict, datos: dict, sesion: Session
 ) -> None:
     url = f"{API}/dashboards/matricula"
     assert cliente.get(url, headers=admin).json()["total"] == 3
-    sesion.add(Matricula(estudiante_id=crear_estudiante(sesion).id, grupo_id=datos["b"].id))
+    nueva = Matricula(estudiante_id=crear_estudiante(sesion).id, grupo_id=datos["b"].id)
+    sesion.add(nueva)
     sesion.commit()
-    assert cliente.get(url, headers=admin).json()["total"] == 3  # valor en caché (60 s)
-    limpiar_cache()
     assert cliente.get(url, headers=admin).json()["total"] == 4
+    nueva.estado = EstadoMatricula.retirada
+    sesion.commit()
+    assert cliente.get(url, headers=admin).json()["total"] == 3
+    nueva.estado = EstadoMatricula.activa
+    sesion.commit()
+    assert cliente.get(url, headers=admin).json()["total"] == 4
+    sesion.delete(nueva)
+    sesion.commit()
+    assert cliente.get(url, headers=admin).json()["total"] == 3
 
 
 def test_solo_administrador(cliente: TestClient, sesion: Session, datos: dict) -> None:

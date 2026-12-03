@@ -7,7 +7,11 @@
     <p class="descripcion">Consulta unificada de préstamos, lectores, atenciones y actividades.</p>
   </div>
 </header>
-<div id="mensaje" aria-live="polite"></div>
+<div id="mensaje-dashboard" aria-live="polite"></div>
+<div id="carga-inicial" class="my-3" role="status">
+  <span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
+  <span class="visually-hidden">Cargando indicadores de biblioteca.</span>
+</div>
 
 <section class="row g-3 mb-4" aria-label="Indicadores principales">
   <div class="col-6 col-lg-3"><div class="card h-100"><div class="card-body">
@@ -44,6 +48,7 @@
 
 <section class="card card-body" aria-labelledby="titulo-informe">
   <h2 class="h5" id="titulo-informe">Informe de gestión</h2>
+  <div id="mensaje-informe" aria-live="polite"></div>
   <form id="form-informe" class="row g-2 align-items-end mb-3">
     <div class="col-6 col-md-3"><label class="form-label" for="desde">Desde</label>
       <input class="form-control" type="date" id="desde"></div>

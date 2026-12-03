@@ -1,16 +1,7 @@
-"""Datos agregados para los dashboards [CAR-08].
+"""Datos agregados para los dashboards [CAR-08]."""
 
-Todas las agregaciones se hacen en SQL. Los resultados se guardan en una caché en
-memoria con vencimiento de 60 s (CAR-11): con 200 usuarios mirando el tablero, la BD
-calcula cada indicador como máximo una vez por minuto y por combinación de filtros.
-Cada proceso (worker) de Uvicorn tiene su propia caché; no se necesita Redis.
-"""
-
-import threading
-from collections.abc import Callable
 from typing import Any
 
-from cachetools import TTLCache
 from sqlalchemy import Select, case, distinct, func, select
 from sqlmodel import Session
 
@@ -21,26 +12,7 @@ from app.modulos.matriculas.modelos import EstadoMatricula, Matricula
 from app.modulos.programas.modelos import Grupo, Periodo, Programa
 from app.modulos.reportes.definiciones import porcentaje
 
-SEGUNDOS_CACHE = 60
 MAX_CATEGORIAS_GEOGRAFICAS = 12  # el resto se agrupa en "Otros"
-
-_cache: TTLCache = TTLCache(maxsize=512, ttl=SEGUNDOS_CACHE)
-_candado = threading.Lock()
-
-
-def en_cache(clave: tuple, calcular: Callable[[], Any]) -> Any:
-    with _candado:
-        if clave in _cache:
-            return _cache[clave]
-    valor = calcular()
-    with _candado:
-        _cache[clave] = valor
-    return valor
-
-
-def limpiar_cache() -> None:
-    with _candado:
-        _cache.clear()
 
 
 def _contar(condicion: Any) -> Any:

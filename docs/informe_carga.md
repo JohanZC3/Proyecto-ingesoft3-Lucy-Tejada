@@ -2,9 +2,13 @@
 
 **Requisito:** soportar al menos 200 usuarios concurrentes con tiempos de respuesta < 4 s.
 **Criterio de terminado (plan, Release 2.0):** Locust con 200 usuarios simulados, p95 < 4 s.
-**Resultado:** ✅ **cumple** — p95 global **0,16 s**, p99 **1,1 s**, 0,01 % de fallas (1 de 10.421).
+**Línea base histórica (antes de quitar la caché):** p95 global **0,16 s**, p99 **1,1 s**, 0,01 % de fallas (1 de 10.421). Esta cifra no representa la versión actual.
 
-## Condiciones de la prueba
+## Línea base anterior (caché TTL de 60 s)
+
+La corrida descrita en esta sección es la medición previa al cambio. Para los resultados actuales, ver [Verificación tras quitar la caché de dashboards](#verificación-tras-quitar-la-caché-de-dashboards-03122026).
+
+## Condiciones de la línea base
 
 | Elemento | Valor |
 |----------|-------|
@@ -31,6 +35,36 @@ Resultados detallados: [carga/resultado_stats.csv](carga/resultado_stats.csv) y 
 | **Total** | **10.421** | **18 ms** | **160 ms** | **1.100 ms** | 2.730 ms |
 
 Rendimiento sostenido: ~87 peticiones/s. El login es lo más lento a propósito: bcrypt con costo 12 (~0,25 s de CPU) es una protección contra ataques de fuerza bruta (sección 11).
+
+## Verificación tras quitar la caché de dashboards (03/12/2026)
+
+Esta corrida complementaria se hizo después de cambiar los dashboards a consultas directas y añadir polling en el navegador. No es una comparación exacta con la corrida anterior: se usaron 2 workers en lugar de 4 y el generador y la aplicación compartieron el equipo.
+
+| Elemento | Valor |
+|----------|-------|
+| Base de datos | SQLite WAL temporal, semilla (265 matrículas, 1.488 asistencias, 373 evaluaciones, 260 préstamos) |
+| Workers | 2 |
+| Usuarios Locust | 200 (20 administradores y 180 estudiantes) |
+| Duración | 2 min |
+| Resultado agregado | 6.968 solicitudes, 69,7 solicitudes/s, p95 1,3 s, p99 1,8 s |
+| Errores de transporte | 2 `ConnectionResetError(10054)` en matrícula (0,03 %); sin respuestas HTTP fallidas adicionales ni errores de aplicación en los logs |
+| Memoria de los workers | 132–135 MiB de working set por proceso en la muestra |
+| CPU de los workers | Aproximadamente 234–236 % de un núcleo por proceso, muestreados durante 25 s de carga |
+
+| Endpoint de dashboard | Solicitudes | p95 |
+|-----------------------|------------:|----:|
+| Matrícula | 234 | 1.000 ms |
+| Asistencia | 236 | 1.100 ms |
+| Evaluaciones | 233 | 1.000 ms |
+| Programas | 230 | 980 ms |
+| Deserción | 228 | 1.100 ms |
+| Geográfico | 226 | 1.000 ms |
+
+Con carga aislada (20 solicitudes por endpoint), los endpoints respondieron en p95 de 15–24 ms; una instrumentación temporal de SQLAlchemy observó entre 4 y 11 sentencias por solicitud y un p95 máximo de 1,28 ms por sentencia. Estas cifras son mediciones de desarrollo, no una garantía de producción.
+
+Las pruebas de navegador verificaron que el dashboard académico genera seis GET por ciclo y el de biblioteca uno; el temporizador se suspende con la pestaña oculta y refresca inmediatamente al volver. También se verificó la actualización cruzada entre pestañas y la recuperación después de interrumpir temporalmente la API.
+
+La corrida anterior de 4 workers mantenía caché de 60 s y obtuvo p95 global de 160 ms; la cifra no describe el código actual. La nueva corrida cumple p95 < 4 s, pero mostró dos reinicios de conexión del cliente Windows que conviene volver a medir en el servidor definitivo con cuatro workers y el navegador real.
 
 ## Hallazgo y corrección (primera corrida)
 

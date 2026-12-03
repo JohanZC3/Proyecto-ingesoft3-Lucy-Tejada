@@ -2,6 +2,46 @@
 // La sesión viaja en cookies HttpOnly (credentials: "same-origin"); el JS nunca ve el token.
 
 const PREFIJO = "/api/v1";
+const CANAL_DASHBOARD =
+  typeof BroadcastChannel === "undefined" ? null : new BroadcastChannel("lucy-dashboard");
+
+CANAL_DASHBOARD?.addEventListener("message", ({ data }) => {
+  if (data?.dominio === "academico" || data?.dominio === "biblioteca") {
+    window.dispatchEvent(new CustomEvent("lucy:dashboard-actualizado", { detail: data }));
+  }
+});
+
+export function escucharActualizacionesDashboard(dominio, callback) {
+  const escuchar = (evento) => {
+    if (evento.detail?.dominio === dominio) callback();
+  };
+  window.addEventListener("lucy:dashboard-actualizado", escuchar);
+  return () => window.removeEventListener("lucy:dashboard-actualizado", escuchar);
+}
+
+function dominioDashboard(ruta) {
+  if (/^\/(?:estudiantes|programas|periodos|grupos|matriculas)(?:\/|$)/.test(ruta)) {
+    return "academico";
+  }
+  if (/^\/sesiones\/\d+\/asistencias$/.test(ruta)) return "academico";
+  if (
+    /^\/biblioteca\/(?:usuarios|prestamos|materiales|ejemplares|donaciones|actividades)(?:\/|$)/.test(
+      ruta
+    )
+  ) {
+    return "biblioteca";
+  }
+  return null;
+}
+
+function notificarDashboard(ruta, metodo) {
+  if (!["POST", "PUT", "PATCH", "DELETE"].includes(metodo)) return;
+  const dominio = dominioDashboard(ruta);
+  if (!dominio) return;
+  const actualizacion = { dominio };
+  window.dispatchEvent(new CustomEvent("lucy:dashboard-actualizado", { detail: actualizacion }));
+  CANAL_DASHBOARD?.postMessage(actualizacion);
+}
 
 export class ErrorApi extends Error {
   constructor(estadoHttp, codigo, mensaje, detalles) {
@@ -22,7 +62,10 @@ async function renovarSesion() {
   return r.ok;
 }
 
-export async function llamarApi(ruta, { metodo = "GET", cuerpo, parametros, reintento = true } = {}) {
+export async function llamarApi(
+  ruta,
+  { metodo = "GET", cuerpo, parametros, reintento = true, signal } = {}
+) {
   let url = PREFIJO + ruta;
   if (parametros) {
     const consulta = new URLSearchParams(
@@ -31,6 +74,7 @@ export async function llamarApi(ruta, { metodo = "GET", cuerpo, parametros, rein
     if ([...consulta].length) url += "?" + consulta;
   }
   const opciones = { method: metodo, credentials: "same-origin", headers: {} };
+  if (signal) opciones.signal = signal;
   if (cuerpo !== undefined) {
     opciones.headers["Content-Type"] = "application/json";
     opciones.body = JSON.stringify(cuerpo);
@@ -45,7 +89,7 @@ export async function llamarApi(ruta, { metodo = "GET", cuerpo, parametros, rein
     // Token de acceso vencido (15 min): se renueva con el refresh token y se reintenta una vez.
     if (respuesta.status === 401 && !esAuth) {
       if (reintento && (await renovarSesion())) {
-        return llamarApi(ruta, { metodo, cuerpo, parametros, reintento: false });
+        return llamarApi(ruta, { metodo, cuerpo, parametros, reintento: false, signal });
       }
       irALogin();
     }
@@ -59,6 +103,7 @@ export async function llamarApi(ruta, { metodo = "GET", cuerpo, parametros, rein
       error.detalles
     );
   }
+  notificarDashboard(ruta, metodo);
   return datos;
 }
 
@@ -144,7 +189,8 @@ export function urlExportarReporte(tipo, filtros, formato) {
   );
   return `${PREFIJO}/reportes/${tipo}/exportar?${consulta}`;
 }
-export const dashboard = (nombre, p) => get(`/dashboards/${nombre}`, p);
+export const dashboard = (nombre, p, signal) =>
+  llamarApi(`/dashboards/${nombre}`, { parametros: p, signal });
 
 // ----- Auditoría [CAR-10]
 export const consultarAuditoria = (p) => get("/auditoria", p);
@@ -165,6 +211,7 @@ export async function importarInscritos(archivo, simular) {
     const e = cuerpo?.error ?? {};
     throw new ErrorApi(respuesta.status, e.codigo, e.mensaje ?? "No fue posible importar el archivo.", e.detalles);
   }
+  if (!simular && cuerpo?.creados?.length) notificarDashboard("/estudiantes", "POST");
   return cuerpo;
 }
 export const URL_EXPORTAR_ESTUDIANTES = `${PREFIJO}/integracion-alcaldia/exportar`;

@@ -66,7 +66,8 @@ export function urlExportarInforme(formato, desde, hasta) {
   if (hasta) p.set("hasta", hasta);
   return `/api/v1${BIB}/informes/gestion/exportar?${p}`;
 }
-export const dashboardBiblioteca = () => get("/dashboard");
+export const dashboardBiblioteca = (signal) =>
+  llamarApi(BIB + "/dashboard", { signal });
 
 // Textos para mostrar
 export const ESTADOS_EJEMPLAR = {
