@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Mi horario{% endblock %}
 {% block contenido %}
-<h1 class="h3">Mi horario semanal</h1>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Mi horario semanal</h1>
+    <p class="descripcion">Clases, docentes, horarios y salones asignados.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 <div id="horario"><p class="text-body-secondary">Cargando…</p></div>
 {% endblock %}

@@ -1,10 +1,15 @@
 {% extends "base.html" %}
 {% block titulo %}Lectores{% endblock %}
 {% block contenido %}
-<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-  <h1 class="h3 mb-0">Lectores y sala Conectando Sentidos</h1>
-  <button class="btn btn-primary" type="button" id="nuevo">Registrar lector</button>
-</div>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Lectores y sala Conectando Sentidos</h1>
+    <p class="descripcion">Gestione lectores y registre atenciones operativas de la biblioteca.</p>
+  </div>
+  <div class="acciones-pagina">
+    <button class="btn btn-primary" type="button" id="nuevo">Registrar lector</button>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <section id="seccion-formulario" class="card mb-4" hidden aria-labelledby="titulo-formulario">

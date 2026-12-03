@@ -1,11 +1,17 @@
 {% extends "base.html" %}
 {% block titulo %}Ingresar{% endblock %}
 {% block contenido %}
-<div class="row justify-content-center">
+<div class="row justify-content-center pagina-acceso">
   <div class="col-12 col-sm-10 col-md-7 col-lg-5">
-    <h1 class="h3 mb-3">Ingresar a la plataforma</h1>
+    <header class="encabezado-pagina pagina-acceso__encabezado">
+      <div>
+        <p class="text-uppercase small fw-bold mb-1">Acceso institucional</p>
+        <h1>Ingresar a la plataforma</h1>
+        <p class="descripcion">Centro Cultural Lucy Tejada</p>
+      </div>
+    </header>
     <div id="mensaje" aria-live="polite"></div>
-    <form id="form-login" class="card card-body" novalidate>
+    <form id="form-login" class="card card-body pagina-acceso__formulario" novalidate>
       <div class="mb-3">
         <label for="email" class="form-label">Correo electrónico</label>
         <input type="email" class="form-control" id="email" name="email" autocomplete="username" required>

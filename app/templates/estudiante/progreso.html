@@ -1,8 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Mi progreso{% endblock %}
 {% block contenido %}
-<h1 class="h3">Mi progreso académico</h1>
-<p class="text-body-secondary">Asistencia registrada por sus educadores y evaluaciones cualitativas por corte.</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Mi progreso académico</h1>
+    <p class="descripcion">Asistencia registrada por sus educadores y evaluaciones cualitativas por corte.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 <div id="progreso"><p class="text-body-secondary">Cargando…</p></div>
 {% endblock %}

@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Reportes{% endblock %}
 {% block contenido %}
-<h1 class="h3">Reportes</h1>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Reportes</h1>
+    <p class="descripcion">Filtre resultados y exporte información en Excel, PDF o CSV.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <form id="filtros" class="card card-body mb-3" aria-label="Reporte y filtros">

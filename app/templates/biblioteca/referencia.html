@@ -1,8 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Servicio de referencia{% endblock %}
 {% block contenido %}
-<h1 class="h3">Servicio de referencia</h1>
-<p class="text-body-secondary">Registro de las consultas de información atendidas.</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Servicio de referencia</h1>
+    <p class="descripcion">Registro de las consultas de información atendidas.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 <form id="formulario" class="card card-body mb-4" novalidate>
   <div class="row g-3">

@@ -1,0 +1,13 @@
+{% macro encabezado(titulo, descripcion='', acciones='') %}
+<header class="encabezado-pagina">
+  <div>
+    <h1>{{ titulo }}</h1>
+    {% if descripcion %}
+    <p class="descripcion">{{ descripcion }}</p>
+    {% endif %}
+  </div>
+  {% if acciones %}
+  <div class="acciones-pagina">{{ acciones | safe }}</div>
+  {% endif %}
+</header>
+{% endmacro %}
