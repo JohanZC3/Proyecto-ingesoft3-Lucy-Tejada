@@ -1,10 +1,15 @@
 {% extends "base.html" %}
 {% block titulo %}Grupos{% endblock %}
 {% block contenido %}
-<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-  <h1 class="h3 mb-0">Grupos y horarios</h1>
-  <button class="btn btn-primary" type="button" id="nuevo">Crear grupo</button>
-</div>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Grupos y horarios</h1>
+    <p class="descripcion">Organice cupos, docentes, horarios e inscritos por período.</p>
+  </div>
+  <div class="acciones-pagina">
+    <button class="btn btn-primary" type="button" id="nuevo">Crear grupo</button>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <section id="seccion-formulario" class="card mb-4" hidden aria-labelledby="titulo-formulario">

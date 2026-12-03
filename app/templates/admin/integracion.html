@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Integración Alcaldía{% endblock %}
 {% block contenido %}
-<h1 class="h3">Integración con la plataforma de la Alcaldía</h1>
-<p class="text-body-secondary">
-  Intercambio por archivos CSV. No incluye migración automática de datos históricos.
-</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Integración con la plataforma de la Alcaldía</h1>
+    <p class="descripcion">Intercambio por archivos CSV sin migración automática de datos históricos.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <div class="row g-4">

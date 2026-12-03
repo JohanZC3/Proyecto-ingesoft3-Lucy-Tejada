@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Mis grupos{% endblock %}
 {% block contenido %}
-<h1 class="h3">Mis grupos</h1>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Mis grupos</h1>
+    <p class="descripcion">Consulte los grupos asignados y acceda a asistencia y evaluaciones.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 <div id="grupos" class="row g-3"><p class="text-body-secondary">Cargando…</p></div>
 {% endblock %}

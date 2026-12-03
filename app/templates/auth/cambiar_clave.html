@@ -1,9 +1,15 @@
 {% extends "base.html" %}
 {% block titulo %}Cambiar clave{% endblock %}
 {% block contenido %}
-<div class="row justify-content-center">
+<div class="row justify-content-center pagina-acceso">
   <div class="col-12 col-sm-10 col-md-7 col-lg-5">
-    <h1 class="h3 mb-3">Cambiar clave</h1>
+    <header class="encabezado-pagina pagina-acceso__encabezado">
+      <div>
+        <p class="text-uppercase small fw-bold mb-1">Seguridad de la cuenta</p>
+        <h1>Cambiar clave</h1>
+        <p class="descripcion">Proteja su acceso a la plataforma.</p>
+      </div>
+    </header>
     {% if usuario.debe_cambiar_clave %}
       <div class="alert alert-info" role="status">
         Está usando una clave temporal. Por seguridad, debe definir una clave nueva antes de continuar.

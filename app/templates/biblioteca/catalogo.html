@@ -1,10 +1,15 @@
 {% extends "base.html" %}
 {% block titulo %}Catálogo de la biblioteca{% endblock %}
 {% block contenido %}
-<h1 class="h3">Catálogo de la Biblioteca Pública Ramón Correa Mejía</h1>
-<p class="text-body-secondary">Consulte el material disponible. No necesita iniciar sesión.</p>
+<header class="encabezado-pagina catalogo-encabezado">
+  <div>
+    <p class="text-uppercase small fw-bold mb-1">Biblioteca Pública Ramón Correa Mejía</p>
+    <h1>Catálogo público</h1>
+    <p class="descripcion">Consulte el material disponible. No necesita iniciar sesión.</p>
+  </div>
+</header>
 
-<form id="buscador" class="card card-body mb-3" role="search" aria-label="Buscar en el catálogo">
+<form id="buscador" class="card card-body mb-3 catalogo-buscador" role="search" aria-label="Buscar en el catálogo">
   <div class="row g-2 align-items-end">
     <div class="col-12 col-md-5">
       <label for="q" class="form-label">Título, autor o ISBN</label>

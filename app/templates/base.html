@@ -6,6 +6,7 @@
   <title>{% block titulo %}Inicio{% endblock %} · Centro Cultural Lucy Tejada</title>
   <link rel="stylesheet" href="{{ url_for('static', path='vendor/bootstrap/bootstrap.min.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', path='css/estilos.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', path='css/tema.css') }}">
   {% block estilos %}{% endblock %}
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -59,7 +60,7 @@
     {% block contenido %}{% endblock %}
   </main>
 
-  <footer class="border-top py-3 bg-light">
+  <footer class="border-top py-3">
     <div class="container small text-body-secondary d-flex flex-wrap justify-content-between gap-2">
       <span>Centro Cultural Lucy Tejada · Biblioteca Pública Ramón Correa Mejía · Pereira</span>
       <span>Versión {{ version }}{% if entorno != "produccion" %} · entorno {{ entorno }}{% endif %}</span>

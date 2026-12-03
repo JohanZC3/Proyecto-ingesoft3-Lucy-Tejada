@@ -1,11 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Auditoría{% endblock %}
 {% block contenido %}
-<h1 class="h3">Auditoría</h1>
-<p class="text-body-secondary">
-  Inicios de sesión y modificaciones de información con usuario, fecha y hora (CAR-10).
-  Las claves nunca se registran.
-</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Auditoría</h1>
+    <p class="descripcion">Inicios de sesión y modificaciones con usuario, fecha y hora. Las claves nunca se registran.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <form id="filtros" class="row g-2 align-items-end mb-3" role="search">

@@ -1,8 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Estado del sistema{% endblock %}
 {% block contenido %}
-<h1 class="h2">Estado del sistema</h1>
-<p>Esta página consulta <code>GET /api/v1/salud</code> desde el navegador.</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Estado del sistema</h1>
+    <p class="descripcion">Esta página consulta <code>GET /api/v1/salud</code> desde el navegador.</p>
+  </div>
+</header>
 
 <div id="estado-mensaje" role="status" aria-live="polite" class="alert alert-secondary">
   Consultando…

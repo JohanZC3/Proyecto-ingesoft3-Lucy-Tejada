@@ -1,11 +1,12 @@
 {% extends "base.html" %}
 {% block titulo %}Cuentas{% endblock %}
 {% block contenido %}
-<h1 class="h3">Cuentas de usuario</h1>
-<p class="text-body-secondary">
-  Las cuentas de estudiantes y educadores se crean al registrarlos. Aquí se crean cuentas del personal
-  (administración y biblioteca) y se pueden generar claves temporales nuevas.
-</p>
+<header class="encabezado-pagina">
+  <div>
+    <h1>Cuentas de usuario</h1>
+    <p class="descripcion">Cree cuentas del personal y gestione claves temporales visibles una sola vez.</p>
+  </div>
+</header>
 <div id="mensaje" aria-live="polite"></div>
 
 <form id="form-usuario" class="card card-body mb-4" novalidate>

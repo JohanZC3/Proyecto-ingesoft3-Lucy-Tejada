@@ -1,0 +1,13 @@
+{% macro vacio(titulo, descripcion='', accion='', etiqueta_accion='') %}
+<div class="estado-vacio" role="status">
+  <h2 class="h5">{{ titulo }}</h2>
+  {% if descripcion %}<p class="text-body-secondary mb-3">{{ descripcion }}</p>{% endif %}
+  {% if accion %}
+  <a class="btn btn-primary" href="{{ accion }}">{{ etiqueta_accion or "Continuar" }}</a>
+  {% endif %}
+</div>
+{% endmacro %}
+
+{% macro cargando(texto='Cargando información…') %}
+<div class="estado-cargando" role="status" aria-live="polite">{{ texto }}</div>
+{% endmacro %}

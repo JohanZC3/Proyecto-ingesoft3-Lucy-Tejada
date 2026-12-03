@@ -1,22 +1,28 @@
 {% extends "base.html" %}
 {% block titulo %}Inicio{% endblock %}
 {% block contenido %}
-<section class="py-3">
-  <h1 class="h2">Plataforma de Gestión del Centro Cultural Lucy Tejada</h1>
-  <p class="lead">
+<section class="encabezado-pagina inicio-portada">
+  <div>
+    <p class="text-uppercase small fw-bold mb-2">Pereira · Valle de Corazón</p>
+    <h1>Plataforma de Gestión del Centro Cultural Lucy Tejada</h1>
+  </div>
+  <p class="descripcion">
     Gestión de estudiantes, educadores y programas formativos, y módulo de la
     Biblioteca Pública Ramón Correa Mejía.
   </p>
-  {% if panel %}
-    <a class="btn btn-primary" href="{{ panel }}">Ir a mi panel</a>
-  {% else %}
-    <a class="btn btn-primary" href="/login">Ingresar</a>
-  {% endif %}
+  <div class="acciones-pagina">
+    {% if panel %}
+      <a class="btn btn-primary" href="{{ panel }}">Ir a mi panel</a>
+    {% else %}
+      <a class="btn btn-primary" href="/login">Ingresar</a>
+      <a class="btn btn-outline-primary" href="/biblioteca/catalogo">Explorar catálogo</a>
+    {% endif %}
+  </div>
 </section>
 
-<div class="row g-3">
+<div class="row g-3 inicio-servicios">
   <div class="col-12 col-md-6 col-lg-4">
-    <article class="card h-100">
+    <article class="card h-100 tarjeta-area area-danza">
       <div class="card-body">
         <h2 class="h5 card-title">Formación artística</h2>
         <p class="card-text">Danza, música, teatro y artes plásticas: inscripciones, horarios, asistencia y progreso.</p>

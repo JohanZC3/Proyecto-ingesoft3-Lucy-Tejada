@@ -2,9 +2,13 @@
 {% block titulo %}Grupo{% endblock %}
 {% block contenido %}
 <div id="pagina-grupo" data-grupo-id="{{ grupo_id }}">
-  <a href="/educador/grupos" class="small">&larr; Mis grupos</a>
-  <h1 class="h3 mt-2" id="titulo-grupo">Grupo</h1>
-  <p id="detalle-grupo" class="text-body-secondary"></p>
+  <header class="encabezado-pagina">
+    <div>
+      <a href="/educador/grupos" class="small">&larr; Mis grupos</a>
+      <h1 class="mt-2" id="titulo-grupo">Grupo</h1>
+      <p id="detalle-grupo" class="descripcion"></p>
+    </div>
+  </header>
   <div id="mensaje" aria-live="polite"></div>
 
   <ul class="nav nav-tabs" role="tablist">
